@@ -1,0 +1,367 @@
+import React, { useState, useEffect } from 'react';
+import { ChevronRight, CheckCircle, Circle } from 'lucide-react';
+
+export default function App() {
+  const [structure, setStructure] = useState([]);
+  const [selectedSeder, setSelectedSeder] = useState(null);
+  const [selectedTractate, setSelectedTractate] = useState(null);
+  
+  const [viewMode, setViewMode] = useState('sedarim'); // 'sedarim' | 'tractates' | 'chapters' | 'reader'
+  const [chapter, setChapter] = useState(1);
+  const [mishna, setMishna] = useState(1);
+  
+  const [mishnaData, setMishnaData] = useState(null);
+  const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    fetch('/api/structure')
+      .then(res => res.json())
+      .then(data => setStructure(data))
+      .catch(err => console.error('Error fetching structure:', err));
+  }, []);
+
+  // Fetch Mishna data when reading
+  useEffect(() => {
+    if (selectedTractate && viewMode === 'reader') {
+      setLoading(true);
+      fetch(`/api/mishna/${selectedTractate.id}/${chapter}/${mishna}`)
+        .then(res => res.json())
+        .then(data => {
+          setMishnaData(data);
+          setLoading(false);
+        })
+        .catch(err => {
+          console.error('Error fetching mishna:', err);
+          setLoading(false);
+        });
+    }
+  }, [selectedTractate, chapter, mishna, viewMode]);
+
+  // Helper: Find next tractate or return to Sedarim home
+  const advanceToNextTractateOrSeder = () => {
+    if (!selectedSeder || !selectedTractate) return;
+
+    const currentTractates = selectedSeder.tractates || [];
+    const currentTrIndex = currentTractates.findIndex(tr => tr.id === selectedTractate.id);
+
+    // Case 1: More tractates exist in this Seder -> Go to Chapter Chooser for next tractate
+    if (currentTrIndex >= 0 && currentTrIndex < currentTractates.length - 1) {
+      const nextTractate = currentTractates[currentTrIndex + 1];
+      setSelectedTractate(nextTractate);
+      setChapter(1);
+      setMishna(1);
+      setViewMode('chapters');
+    } 
+    // Case 2: Completed last tractate of this Seder -> Return to Sedarim/Shas home
+    else {
+      setSelectedSeder(null);
+      setSelectedTractate(null);
+      setViewMode('sedarim');
+    }
+  };
+
+  // Stepper Handlers: Auto-advances chapters and tractates!
+  const handleNextMishna = () => {
+    if (!mishnaData) return;
+    
+    // If current Mishna is empty / end of chapter reached
+    if (!mishnaData.baseMishnaHebrew && mishnaData.comments.length === 0) {
+      if (chapter < selectedTractate.chapters) {
+        setChapter(prev => prev + 1);
+        setMishna(1);
+      } else {
+        // End of final chapter in tractate reached!
+        advanceToNextTractateOrSeder();
+      }
+      return;
+    }
+    
+    // Normal step increment
+    setMishna(prev => prev + 1);
+  };
+
+  // Smart Prev Handler: Jumps back across chapters
+  const handlePrevMishna = () => {
+    if (mishna > 1) {
+      setMishna(prev => prev - 1);
+    } else if (chapter > 1) {
+      const prevChCount = mishnaData?.prevChapterMishnaCount || 1;
+      setChapter(prev => prev - 1);
+      setMishna(prevChCount);
+    }
+  };
+
+  // Auto-detect when Mishna exceeds chapter bounds
+  useEffect(() => {
+    if (mishnaData && !mishnaData.baseMishnaHebrew && mishnaData.comments.length === 0 && mishna > 1) {
+      if (chapter < (selectedTractate?.chapters || 1)) {
+        setChapter(prev => prev + 1);
+        setMishna(1);
+      } else {
+        // End of tractate reached
+        advanceToNextTractateOrSeder();
+      }
+    }
+  }, [mishnaData, mishna, chapter, selectedTractate]);
+
+  const toggleReview = (reviewNum) => {
+    if (!selectedTractate) return;
+    
+    fetch('/api/progress/toggle', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        tractate: selectedTractate.id,
+        chapter,
+        mishna,
+        review_number: reviewNum
+      })
+    })
+      .then(res => res.json())
+      .then(res => {
+        if (res.success) {
+          setMishnaData(prev => ({
+            ...prev,
+            reviews: {
+              ...prev.reviews,
+              [reviewNum]: res.status === 'completed' ? res.dateFormatted : null
+            }
+          }));
+        }
+      });
+  };
+
+  // Breadcrumb Navigation
+  const goToShas = () => {
+    setSelectedSeder(null);
+    setSelectedTractate(null);
+    setViewMode('sedarim');
+  };
+
+  const goToSeder = () => {
+    setSelectedTractate(null);
+    setViewMode('tractates');
+  };
+
+  const goToTractateChapters = () => {
+    setViewMode('chapters');
+  };
+
+  return (
+    <div className="mobile-container">
+      {/* Header with Interactive Breadcrumbs */}
+      <header className="app-header">
+        <div className="breadcrumbs">
+          <span className="breadcrumb-item" onClick={goToShas}>Shas</span>
+          
+          {selectedSeder && (
+            <>
+              <ChevronRight size={14} />
+              <span className="breadcrumb-item" onClick={goToSeder}>
+                {selectedSeder.nameEn}
+              </span>
+            </>
+          )}
+
+          {selectedTractate && (
+            <>
+              <ChevronRight size={14} />
+              <span 
+                className={viewMode === 'chapters' ? 'breadcrumb-active' : 'breadcrumb-item'}
+                onClick={goToTractateChapters}
+              >
+                {selectedTractate.nameEn}
+              </span>
+            </>
+          )}
+
+          {viewMode === 'reader' && (
+            <>
+              <ChevronRight size={14} />
+              <span className="breadcrumb-active">
+                Ch {chapter}:{mishna}
+              </span>
+            </>
+          )}
+        </div>
+      </header>
+
+      <main className="main-content">
+        
+        {/* VIEW 1: 6 Sedarim Screen */}
+        {viewMode === 'sedarim' && (
+          <div>
+            <h2 style={{ fontSize: '1.15rem', color: '#1e293b', marginBottom: '12px' }}>Six Sedarim</h2>
+            <div className="sedarim-grid">
+              {structure.map(seder => (
+                <div 
+                  key={seder.id} 
+                  className="seder-card"
+                  onClick={() => {
+                    setSelectedSeder(seder);
+                    setViewMode('tractates');
+                  }}
+                >
+                  <div className="seder-hebrew">{seder.nameHeb}</div>
+                  <div className="seder-english">{seder.nameEn}</div>
+                  <div className="seder-count">{seder.tractates.length} Tractates</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* VIEW 2: Tractate Selection Screen */}
+        {viewMode === 'tractates' && selectedSeder && (
+          <div>
+            <h2 style={{ fontSize: '1.1rem', color: '#1e293b', marginBottom: '12px' }}>
+              Seder {selectedSeder.nameEn} ({selectedSeder.nameHeb})
+            </h2>
+            <div className="tractate-list">
+              {selectedSeder.tractates.map(tr => (
+                <div 
+                  key={tr.id} 
+                  className="tractate-item"
+                  onClick={() => {
+                    setSelectedTractate(tr);
+                    setViewMode('chapters');
+                  }}
+                >
+                  <div>
+                    <strong style={{ fontSize: '1rem', color: '#0f172a' }}>{tr.nameEn}</strong>
+                    <div style={{ fontSize: '0.8rem', color: '#64748b' }}>{tr.chapters} Chapters</div>
+                  </div>
+                  <span style={{ fontSize: '1.2rem', color: '#d97706', fontWeight: 'bold' }}>{tr.nameHeb}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* VIEW 3: Chapter Chooser Screen */}
+        {viewMode === 'chapters' && selectedTractate && (
+          <div>
+            <h2 style={{ fontSize: '1.1rem', color: '#1e293b', marginBottom: '4px' }}>
+              {selectedTractate.nameEn} ({selectedTractate.nameHeb})
+            </h2>
+            <p style={{ fontSize: '0.85rem', color: '#64748b', marginBottom: '14px' }}>
+              Select a chapter to begin:
+            </p>
+            <div className="chapter-grid">
+              {Array.from({ length: selectedTractate.chapters }, (_, i) => i + 1).map(chNum => (
+                <div 
+                  key={chNum} 
+                  className="chapter-btn"
+                  onClick={() => {
+                    setChapter(chNum);
+                    setMishna(1);
+                    setViewMode('reader');
+                  }}
+                >
+                  Ch {chNum}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* VIEW 4: Reader Screen */}
+        {viewMode === 'reader' && selectedTractate && (
+          <div>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
+              <span style={{ fontWeight: 'bold', color: '#1e293b', fontSize: '1.05rem' }}>
+                Chapter {chapter}, Mishna {mishna}
+              </span>
+              <div style={{ display: 'flex', gap: '8px' }}>
+                <button 
+                  disabled={chapter === 1 && mishna === 1} 
+                  onClick={handlePrevMishna}
+                  style={{ 
+                    padding: '6px 12px', 
+                    borderRadius: '6px', 
+                    border: '1px solid #cbd5e1', 
+                    background: (chapter === 1 && mishna === 1) ? '#f1f5f9' : '#fff',
+                    color: (chapter === 1 && mishna === 1) ? '#94a3b8' : '#0f172a',
+                    fontSize: '0.85rem',
+                    cursor: (chapter === 1 && mishna === 1) ? 'not-allowed' : 'pointer'
+                  }}
+                >
+                  ◄ Prev
+                </button>
+                <button 
+                  onClick={handleNextMishna}
+                  style={{ 
+                    padding: '6px 12px', 
+                    borderRadius: '6px', 
+                    border: '1px solid #cbd5e1', 
+                    background: '#fff',
+                    color: '#0f172a',
+                    fontSize: '0.85rem',
+                    cursor: 'pointer'
+                  }}
+                >
+                  Next ►
+                </button>
+              </div>
+            </div>
+
+            {loading ? (
+              <div style={{ textAlign: 'center', padding: '40px', color: '#64748b' }}>Loading Mishna...</div>
+            ) : mishnaData && (mishnaData.baseMishnaHebrew || mishnaData.comments.length > 0) ? (
+              <>
+                {mishnaData.baseMishnaHebrew && (
+                  <div className="pinned-mishna-card">
+                    <div className="pinned-mishna-title">Mishna Text</div>
+                    <div>{mishnaData.baseMishnaHebrew}</div>
+                  </div>
+                )}
+
+                <div className="chazarah-bar">
+                  {[1, 2, 3, 4].map(num => {
+                    const isDone = Boolean(mishnaData.reviews[num]);
+                    return (
+                      <div 
+                        key={num} 
+                        className={`chazarah-btn ${isDone ? 'active' : ''}`}
+                        onClick={() => toggleReview(num)}
+                      >
+                        {isDone ? <CheckCircle size={14} /> : <Circle size={14} />}
+                        <span>Pass {num}</span>
+                        <span style={{ fontSize: '0.65rem', opacity: 0.8 }}>
+                          {isDone ? mishnaData.reviews[num] : '+ Add'}
+                        </span>
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <h3 style={{ fontSize: '0.82rem', color: '#64748b', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
+                  Bartenura Commentary ({mishnaData.comments.length})
+                </h3>
+
+                {mishnaData.comments.map(c => (
+                  <div key={c.id} className="comment-card-2col">
+                    <div className="col-english">
+                      {c.english_dh && <strong>{c.english_dh} </strong>}
+                      <span>{c.english_body || '(No English translation available)'}</span>
+                    </div>
+
+                    <div className="col-hebrew">
+                      {/* Duplicated hebrew_dh block removed here */}
+                      <div dangerouslySetInnerHTML={{ __html: c.hebrew_body }} />
+                    </div>
+                  </div>
+                ))}
+              </>
+            ) : (
+              <div style={{ textAlign: 'center', padding: '40px', color: '#64748b' }}>
+                Loading Next Tractate...
+              </div>
+            )}
+          </div>
+        )}
+
+      </main>
+    </div>
+  );
+}
