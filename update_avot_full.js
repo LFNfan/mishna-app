@@ -25,17 +25,30 @@ function fetchSefariaText(ref, lang) {
   });
 }
 
-function parseEnglishComment(rawText) {
+function cleanEnglishText(rawText) {
   if (!rawText) return { dh: '', body: '' };
-  
-  const dashMatch = rawText.match(/^([^\u2013\u2014\-]+)[\u2013\u2014\-]\s*(.*)/s);
-  if (dashMatch) {
-    return {
-      dh: dashMatch[1].trim(),
-      body: dashMatch[2].trim()
-    };
+
+  let cleaned = rawText.trim();
+  let extractedDh = '';
+
+  // 1. Extract text inside <b>...</b> as englishDH if present
+  const bTagMatch = cleaned.match(/^<b>(.*?)<\/b>:?\s*(.*)/s);
+  if (bTagMatch) {
+    extractedDh = bTagMatch[1].replace(/<[^>]*>/g, '').replace(/[:\.]/g, '').trim();
+    cleaned = bTagMatch[2].trim();
+  } else {
+    // 2. Fallback to dash separator (— or -)
+    const dashMatch = cleaned.match(/^([^\u2013\u2014\-]+)[\u2013\u2014\-]\s*(.*)/s);
+    if (dashMatch) {
+      extractedDh = dashMatch[1].trim();
+      cleaned = dashMatch[2].trim();
+    }
   }
-  return { dh: '', body: rawText.trim() };
+
+  // Ensure body has no stray raw HTML tags left
+  cleaned = cleaned.replace(/<[^>]*>/g, '').trim();
+
+  return { dh: extractedDh, body: cleaned };
 }
 
 async function processAvot() {
@@ -48,9 +61,10 @@ async function processAvot() {
   for (let ch = 1; ch <= avotChapterMishnayot.length; ch++) {
     const maxM = avotChapterMishnayot[ch - 1];
     for (let m = 1; m <= maxM; m++) {
-      // Use Bartenura for Ch 1-5, fallback to Rashi for Ch 6
-      const commentator = ch === 6 ? 'Rashi_on_Mishnah_Avot' : 'Bartenura_on_Mishnah_Avot';
-      const ref = `${commentator}.${ch}.${m}`;
+      // Use Bartenura for Ch 1-5, fallback to Rashi_on_Avot for Ch 6
+      const ref = ch === 6 
+        ? `Rashi_on_Avot.${ch}.${m}`
+        : `Bartenura_on_Mishnah_Avot.${ch}.${m}`;
 
       try {
         const heData = await fetchSefariaText(ref, 'hebrew');
@@ -71,7 +85,7 @@ async function processAvot() {
             }
 
             const rawEn = enArray[idx] || '';
-            const parsedEn = parseEnglishComment(rawEn);
+            const parsedEn = cleanEnglishText(rawEn);
 
             cleanRecords.push({
               tractate: 'Avot',
@@ -91,7 +105,7 @@ async function processAvot() {
       }
       await new Promise(r => setTimeout(r, 35));
     }
-    console.log(`✅ Completed Chapter ${ch}/6 ${ch === 6 ? '(using Rashi fallback)' : ''}`);
+    console.log(`✅ Completed Chapter ${ch}/6 ${ch === 6 ? '(using Rashi_on_Avot)' : ''}`);
   }
 
   // 1. Save to output/Avot.json
@@ -131,7 +145,7 @@ async function processAvot() {
     });
 
     stmt.finalize(() => {
-      console.log(`\n🎉 Database successfully updated with ${cleanRecords.length} Avot dual-language comments!`);
+      console.log(`\n🎉 Database successfully updated with ${cleanRecords.length} Avot comments!`);
       db.close();
     });
   });
