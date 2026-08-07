@@ -8,9 +8,12 @@ const bavaMetziaChapterMishnayot = [
   8, 11, 12, 12, 11, 8, 11, 9, 13, 6
 ];
 
-function fetchSefariaText(ref, lang) {
+function fetchSefariaText(ref, versionParam = '') {
   return new Promise((resolve, reject) => {
-    const url = `https://www.sefaria.org/api/v3/texts/${encodeURIComponent(ref)}?version=${lang}`;
+    let url = `https://www.sefaria.org/api/v3/texts/${encodeURIComponent(ref)}`;
+    if (versionParam) {
+      url += `?version=${encodeURIComponent(versionParam)}`;
+    }
     https.get(url, (res) => {
       let body = '';
       res.on('data', chunk => body += chunk);
@@ -25,35 +28,27 @@ function fetchSefariaText(ref, lang) {
   });
 }
 
-function cleanEnglishText(rawText) {
+function parseEnglishComment(rawText) {
   if (!rawText) return { dh: '', body: '' };
 
   let cleaned = rawText.trim();
   let extractedDh = '';
 
-  const containsHebrew = /[\u0590-\u05FF]/.test(cleaned);
-
-  // Extract DH from <b> tag if present
+  // 1. Check for <b>...</b> HTML tags
   const bTagMatch = cleaned.match(/^<b>(.*?)<\/b>:?\s*(.*)/s);
   if (bTagMatch) {
     extractedDh = bTagMatch[1].replace(/<[^>]*>/g, '').replace(/[:\.]/g, '').trim();
     cleaned = bTagMatch[2].trim();
   } else {
-    // Fallback to dash separator
+    // 2. Check for dash separators (handles Hebrew DH inside English entries like "שכיר יום גובה כל הלילה – that is...")
     const dashMatch = cleaned.match(/^([^\u2013\u2014\-]+)[\u2013\u2014\-]\s*(.*)/s);
     if (dashMatch) {
-      extractedDh = dashMatch[1].trim();
+      extractedDh = dashMatch[1].replace(/<[^>]*>/g, '').replace(/[:\.]/g, '').trim();
       cleaned = dashMatch[2].trim();
     }
   }
 
-  // Strip stray HTML tags
   cleaned = cleaned.replace(/<[^>]*>/g, '').trim();
-
-  if (containsHebrew && !/[a-zA-Z]/.test(cleaned)) {
-    return { dh: '', body: '' };
-  }
-
   return { dh: extractedDh, body: cleaned };
 }
 
@@ -69,14 +64,22 @@ async function processBavaMetzia() {
     for (let m = 1; m <= maxM; m++) {
       const ref = `Bartenura_on_Mishnah_Bava_Metzia.${ch}.${m}`;
       try {
+        // Fetch explicit Hebrew and primary English versions
         const heData = await fetchSefariaText(ref, 'hebrew');
-        const enData = await fetchSefariaText(ref, 'english');
+        let enData = await fetchSefariaText(ref, 'english');
 
-        const heVersion = (heData.versions && heData.versions.find(v => v.text && v.text.length > 0)) || {};
-        const enVersion = (enData.versions && enData.versions.find(v => v.text && v.text.length > 0)) || {};
+        let heVersion = (heData.versions && heData.versions.find(v => v.text && v.text.length > 0)) || {};
+        let enVersion = (enData.versions && enData.versions.find(v => v.text && v.text.length > 0)) || {};
 
-        const heArray = Array.isArray(heVersion.text) ? heVersion.text : (heVersion.text ? [heVersion.text] : []);
-        const enArray = Array.isArray(enVersion.text) ? enVersion.text : (enVersion.text ? [enVersion.text] : []);
+        let heArray = Array.isArray(heVersion.text) ? heVersion.text : (heVersion.text ? [heVersion.text] : []);
+        let enArray = Array.isArray(enVersion.text) ? enVersion.text : (enVersion.text ? [enVersion.text] : []);
+
+        // Fallback for English if missing (e.g. 9:11-13 using Robert Alpert translation)
+        if (heArray.length > 0 && enArray.length === 0) {
+          const fallbackData = await fetchSefariaText(ref, 'Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020');
+          enVersion = (fallbackData.versions && fallbackData.versions.find(v => v.text && v.text.length > 0)) || {};
+          enArray = Array.isArray(enVersion.text) ? enVersion.text : (enVersion.text ? [enVersion.text] : []);
+        }
 
         if (heArray.length > 0) {
           heArray.forEach((commHtml, idx) => {
@@ -87,10 +90,10 @@ async function processBavaMetzia() {
             }
 
             const rawEn = enArray[idx] || '';
-            const parsedEn = cleanEnglishText(rawEn);
+            const parsedEn = parseEnglishComment(rawEn);
 
             cleanRecords.push({
-              tractate: 'Bava Metzia',
+              tractate: 'Bava_Metzia',
               chapter: ch,
               mishnaSegment: m,
               chunkIndex: idx + 1,
@@ -123,7 +126,7 @@ async function processBavaMetzia() {
   const db = new sqlite3.Database(dbPath);
 
   db.serialize(() => {
-    db.run(`DELETE FROM comments WHERE tractate = 'Bava Metzia'`, (err) => {
+    db.run(`DELETE FROM comments WHERE tractate IN ('Bava Metzia', 'Bava_Metzia')`, (err) => {
       if (err) console.error('Error clearing old comments:', err.message);
     });
 
@@ -147,7 +150,7 @@ async function processBavaMetzia() {
     });
 
     stmt.finalize(() => {
-      console.log(`\n🎉 Database successfully updated with ${cleanRecords.length} Bava Metzia comments!`);
+      console.log(`\n🎉 Database successfully updated with ${cleanRecords.length} Bava_Metzia comments!`);
       db.close();
     });
   });
