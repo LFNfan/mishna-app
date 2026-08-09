@@ -3272,10 +3272,11 @@
     "mishnaSegment": 3,
     "chunkIndex": 8,
     "status": "succeeded",
-    "hebrewDH": "",
+    "hebrewDH": "סתום",
     "hebrewBody": "",
     "englishDH": "סתום",
-    "englishBody": "with stones."
+    "englishBody": "with stones.",
+    "hebrew_dh": "סתום"
   },
   {
     "tractate": "Oholot",

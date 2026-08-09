@@ -2,6 +2,12 @@ import React, { useState, useEffect } from 'react';
 import { ChevronRight, CheckCircle, Circle } from 'lucide-react';
 
 export default function App() {
+  // Helper to remove duplicate opening <b> header from hebrew_body
+  const cleanHebrewBody = (body) => {
+    if (!body) return '';
+    return body.replace(/^\s*<b[^>]*>[\s\S]*?<\/b>\s*[:.]?\s*/i, '');
+  };
+
   const [structure, setStructure] = useState([]);
   const [selectedSeder, setSelectedSeder] = useState(null);
   const [selectedTractate, setSelectedTractate] = useState(null);
@@ -347,8 +353,11 @@ export default function App() {
                     </div>
 
                     <div className="col-hebrew">
-                      {/* Duplicated hebrew_dh block removed here */}
-                      <div dangerouslySetInnerHTML={{ __html: c.hebrew_body }} />
+                      {c.hebrew_dh && <strong>{c.hebrew_dh} - </strong>}
+                      <div 
+                        style={{ display: 'inline' }}
+                        dangerouslySetInnerHTML={{ __html: cleanHebrewBody(c.hebrew_body) }} 
+                      />
                     </div>
                   </div>
                 ))}

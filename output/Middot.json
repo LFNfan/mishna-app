@@ -1391,10 +1391,11 @@
     "mishnaSegment": 6,
     "chunkIndex": 1,
     "status": "succeeded",
-    "hebrewDH": "",
+    "hebrewDH": "הָכִי גָרְסִינַן רוּם מַעֲלָה חֲצִי אַמָּה וְשִׁלְחָהּ אַמָּה",
     "hebrewBody": "הָכִי גָרְסִינַן <b>רוּם מַעֲלָה חֲצִי אַמָּה וְשִׁלְחָהּ אַמָּה, אַמָּה אַמָּה וְרֹבֶד שָׁלֹשׁ, אַמָּה אַמָּה וְרֹבֶד שָׁלֹשׁ, הָעֶלְיוֹנָה אַמָּה אַמָּה וְרֹבֶד אַרְבַּע. רַבִּי יְהוּדָה אוֹמֵר הָעֶלְיוֹנָה אַמָּה אַמָּה וְרֹבֶד חָמֵשׁ.</b> כָּךְ כָּתַב רַבִּי בָּרוּךְ שֶׁמָּצָא בְּנֻסְחָאוֹת יְשָׁנוֹת מְדֻיָּקוֹת. וְהָכִי פֵּרוּשָׁהּ, רוּם, גֹּבַהּ הַמַּעֲלָה, חֲצִי אַמָּה, כְּמוֹ שֶׁהָיוּ כֻּלָּן:",
     "englishDH": "This is our reading The height of each step was one",
-    "englishBody": "half of a cubit and the depth of each step was a cubit (see also Tractate Middot, Chapter 2, Mishnah 3), a cubit and [another] cubit and the terrace was four cubits. Rabbi Yehuda states that the higher was a cubit and [another] cubit, and the terrace was five. Such is what my teacher/Rabbi Baruch wrote when he found exact older versions, and this is its explanation. רום – the height of the step is one-half of a cubit. Like it was for all of them."
+    "englishBody": "half of a cubit and the depth of each step was a cubit (see also Tractate Middot, Chapter 2, Mishnah 3), a cubit and [another] cubit and the terrace was four cubits. Rabbi Yehuda states that the higher was a cubit and [another] cubit, and the terrace was five. Such is what my teacher/Rabbi Baruch wrote when he found exact older versions, and this is its explanation. רום – the height of the step is one-half of a cubit. Like it was for all of them.",
+    "hebrew_dh": "הָכִי גָרְסִינַן רוּם מַעֲלָה חֲצִי אַמָּה וְשִׁלְחָהּ אַמָּה"
   },
   {
     "tractate": "Middot",
