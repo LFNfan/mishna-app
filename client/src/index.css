@@ -347,7 +347,7 @@ body {
   width: 100%;
   height: 100%;
   background: #d97706;
-  animation: splashLoading 1.2s ease-in-out infinite;
+  animation: splashLoading 1.8s ease-out forwards;
   transform-origin: left;
 }
 
