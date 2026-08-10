@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronRight, CheckCircle, Circle } from 'lucide-react';
+import { ChevronRight, BookOpen, CheckCircle, Circle } from 'lucide-react';
 
 export default function App() {
   // Helper to remove duplicate opening <b> header from hebrew_body
@@ -9,6 +9,7 @@ export default function App() {
   };
 
   const [structure, setStructure] = useState([]);
+  const [appLoading, setAppLoading] = useState(true);
   const [selectedSeder, setSelectedSeder] = useState(null);
   const [selectedTractate, setSelectedTractate] = useState(null);
   
@@ -22,7 +23,10 @@ export default function App() {
   useEffect(() => {
     fetch('/api/structure')
       .then(res => res.json())
-      .then(data => setStructure(data))
+      .then(data => {
+        setStructure(data);
+        setTimeout(() => setAppLoading(false), 1800);
+      })
       .catch(err => console.error('Error fetching structure:', err));
   }, []);
 
@@ -152,6 +156,25 @@ export default function App() {
   const goToTractateChapters = () => {
     setViewMode('chapters');
   };
+
+    if (appLoading) {
+    return (
+      <div className="splash-screen">
+        <div className="splash-content">
+          <div className="splash-icon-wrapper">
+            <BookOpen size={48} color="#d97706" />
+          </div>
+          <h1 className="splash-title-hebrew">ברטנורא</h1>
+          <h2 className="splash-title-english">Bartenura on the Mishna</h2>
+          <p className="splash-subtitle">Hebrew & English Commentary</p>
+          <div className="splash-loader-bar">
+            <div className="splash-loader-progress"></div>
+          </div>
+          <span className="splash-footer">Texts & Translation powered by Sefaria</span>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="mobile-container">
