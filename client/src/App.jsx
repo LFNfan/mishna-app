@@ -155,7 +155,7 @@ export default function App() {
 
   return (
     <div className="mobile-container">
-      {/* Header with Interactive Breadcrumbs */}
+      {/* Header with Interactive Breadcrumbs (Pinned to top) */}
       <header className="app-header">
         <div className="breadcrumbs">
           <span className="breadcrumb-item" onClick={goToShas}>Shas</span>
@@ -274,7 +274,8 @@ export default function App() {
         {/* VIEW 4: Reader Screen */}
         {viewMode === 'reader' && selectedTractate && (
           <div>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
+            {/* Sticky Navigation Stepper Bar */}
+            <div className="sticky-nav-bar">
               <span style={{ fontWeight: 'bold', color: '#1e293b', fontSize: '1.05rem' }}>
                 Chapter {chapter}, Mishna {mishna}
               </span>

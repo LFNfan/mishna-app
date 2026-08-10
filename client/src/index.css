@@ -85,7 +85,21 @@ body {
 .main-content {
   flex: 1;
   overflow-y: auto;
-  padding: 14px;
+  padding: 0 14px 14px 14px;
+}
+
+/* Sticky Stepper Bar inside the scrolling .main-content */
+.sticky-nav-bar {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background-color: var(--bg-slate);
+  padding: 10px 0;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 /* Sedarim Grid & Tractate Lists */
