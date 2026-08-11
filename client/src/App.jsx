@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronRight, BookOpen, CheckCircle, Circle, WifiOff, CheckCircle2 } from 'lucide-react';
+import { ChevronRight, BookOpen, CheckCircle, Circle } from 'lucide-react';
 
 export default function App() {
   // Helper to remove duplicate opening <b> header from hebrew_body
@@ -18,61 +18,16 @@ export default function App() {
   const [mishna, setMishna] = useState(1);
   
   const [mishnaData, setMishnaData] = useState(null);
-
-  const [offlineStatus, setOfflineStatus] = useState('idle'); // 'idle' | 'caching' | 'ready'
-  const [cacheProgress, setCacheProgress] = useState(0);
-  const [isOnline, setIsOnline] = useState(navigator.onLine);
-
-  useEffect(() => {
-    const handleOnline = () => setIsOnline(true);
-    const handleOffline = () => setIsOnline(false);
-    window.addEventListener('online', handleOnline);
-    window.addEventListener('offline', handleOffline);
-    return () => {
-      window.removeEventListener('online', handleOnline);
-      window.removeEventListener('offline', handleOffline);
-    };
-  }, []);
-
-// Background Pre-fetch All Tractates for Offline Use
-  useEffect(() => {
-    if (structure && Array.isArray(structure) && structure.length > 0 && navigator.onLine) {
-      const allTractates = structure.flatMap(s => s.tractates || []);
-      if (allTractates.length === 0) return;
-
-      setOfflineStatus('caching');
-      let completedCount = 0;
-
-      const fetchTractateData = async () => {
-        for (const tr of allTractates) {
-          try {
-            await fetch(`/api/mishna/${tr.id}/1/1`);
-          } catch (e) {}
-          completedCount++;
-          const progress = Math.min(100, Math.round((completedCount / allTractates.length) * 100));
-          setCacheProgress(progress);
-        }
-        setOfflineStatus('ready');
-      };
-
-      fetchTractateData();
-    }
-  }, [structure]);
-
   const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     fetch('/api/structure')
       .then(res => res.json())
       .then(data => {
-        const list = Array.isArray(data) ? data : (data.sedarim || data.data || []);
-        setStructure(list);
+        setStructure(Array.isArray(data) ? data : (data.sedarim || data.data || []));
         setTimeout(() => setAppLoading(false), 1800);
       })
-      .catch(err => {
-        console.error('Error fetching structure:', err);
-        setAppLoading(false);
-      });
+      .catch(err => console.error('Error fetching structure:', err));
   }, []);
 
   // Fetch Mishna data when reading
@@ -119,11 +74,9 @@ export default function App() {
   const handleNextMishna = () => {
     if (!mishnaData) return;
     
-    const commentsCount = mishnaData.comments?.length || 0;
-    
     // If current Mishna is empty / end of chapter reached
-    if (!mishnaData.baseMishnaHebrew && commentsCount === 0) {
-      if (chapter < (selectedTractate?.chapters || 1)) {
+    if (!mishnaData.baseMishnaHebrew && mishnaData.comments.length === 0) {
+      if (chapter < selectedTractate.chapters) {
         setChapter(prev => prev + 1);
         setMishna(1);
       } else {
@@ -150,8 +103,7 @@ export default function App() {
 
   // Auto-detect when Mishna exceeds chapter bounds
   useEffect(() => {
-    const commentsCount = mishnaData?.comments?.length || 0;
-    if (mishnaData && !mishnaData.baseMishnaHebrew && commentsCount === 0 && mishna > 1) {
+    if (mishnaData && !mishnaData.baseMishnaHebrew && mishnaData.comments.length === 0 && mishna > 1) {
       if (chapter < (selectedTractate?.chapters || 1)) {
         setChapter(prev => prev + 1);
         setMishna(1);
@@ -181,7 +133,7 @@ export default function App() {
           setMishnaData(prev => ({
             ...prev,
             reviews: {
-              ...(prev?.reviews || {}),
+              ...prev.reviews,
               [reviewNum]: res.status === 'completed' ? res.dateFormatted : null
             }
           }));
@@ -205,7 +157,7 @@ export default function App() {
     setViewMode('chapters');
   };
 
-  if (appLoading) {
+    if (appLoading) {
     return (
       <div className="splash-screen">
         <div className="splash-content">
@@ -260,23 +212,6 @@ export default function App() {
               </span>
             </>
           )}
-        
-          {/* Offline Status Pill */}
-          <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.72rem' }}>
-            {!isOnline ? (
-              <span style={{ color: '#f59e0b', display: 'flex', alignItems: 'center', gap: '4px' }}>
-                <WifiOff size={13} /> Offline Mode
-              </span>
-            ) : offlineStatus === 'caching' ? (
-              <span style={{ color: '#38bdf8' }}>
-                Caching: {cacheProgress}%
-              </span>
-            ) : offlineStatus === 'ready' ? (
-              <span style={{ color: '#4ade80', display: 'flex', alignItems: 'center', gap: '3px' }}>
-                <CheckCircle2 size={13} /> Offline Ready
-              </span>
-            ) : null}
-          </div>
         </div>
       </header>
 
@@ -298,7 +233,7 @@ export default function App() {
                 >
                   <div className="seder-hebrew">{seder.nameHeb}</div>
                   <div className="seder-english">{seder.nameEn}</div>
-                  <div className="seder-count">{(seder.tractates || []).length} Tractates</div>
+                  <div className="seder-count">{seder.tractates.length} Tractates</div>
                 </div>
               ))}
             </div>
@@ -312,7 +247,7 @@ export default function App() {
               Seder {selectedSeder.nameEn} ({selectedSeder.nameHeb})
             </h2>
             <div className="tractate-list">
-              {(selectedSeder.tractates || []).map(tr => (
+              {selectedSeder.tractates.map(tr => (
                 <div 
                   key={tr.id} 
                   className="tractate-item"
@@ -342,7 +277,7 @@ export default function App() {
               Select a chapter to begin:
             </p>
             <div className="chapter-grid">
-              {Array.from({ length: selectedTractate.chapters || 1 }, (_, i) => i + 1).map(chNum => (
+              {Array.from({ length: selectedTractate.chapters }, (_, i) => i + 1).map(chNum => (
                 <div 
                   key={chNum} 
                   className="chapter-btn"
@@ -400,9 +335,9 @@ export default function App() {
               </div>
             </div>
 
-{loading ? (
+            {loading ? (
               <div style={{ textAlign: 'center', padding: '40px', color: '#64748b' }}>Loading Mishna...</div>
-            ) : mishnaData ? (
+            ) : mishnaData && (mishnaData.baseMishnaHebrew || mishnaData.comments.length > 0) ? (
               <>
                 {mishnaData.baseMishnaHebrew && (
                   <div className="pinned-mishna-card">
@@ -413,7 +348,7 @@ export default function App() {
 
                 <div className="chazarah-bar">
                   {[1, 2, 3, 4].map(num => {
-                    const isDone = Boolean(mishnaData.reviews && mishnaData.reviews[num]);
+                    const isDone = Boolean(mishnaData.reviews[num]);
                     return (
                       <div 
                         key={num} 
@@ -431,10 +366,10 @@ export default function App() {
                 </div>
 
                 <h3 style={{ fontSize: '0.82rem', color: '#64748b', marginBottom: '8px', textTransform: 'uppercase', letterSpacing: '0.5px' }}>
-                  Bartenura Commentary ({(mishnaData.comments || []).length})
+                  Bartenura Commentary ({mishnaData.comments.length})
                 </h3>
 
-                {(mishnaData.comments || []).map(c => (
+                {mishnaData.comments.map(c => (
                   <div key={c.id} className="comment-card-2col">
                     <div className="col-english">
                       {c.english_dh && <strong>{c.english_dh} </strong>}
@@ -451,8 +386,7 @@ export default function App() {
                   </div>
                 ))}
               </>
-            ) : null}
-
+            ) : (
               <div style={{ textAlign: 'center', padding: '40px', color: '#64748b' }}>
                 Loading Next Tractate...
               </div>
