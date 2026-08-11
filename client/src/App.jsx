@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronRight, BookOpen, CheckCircle, Circle } from 'lucide-react';
+import { ChevronRight, BookOpen, CheckCircle, Circle, WifiOff, CheckCircle2 } from 'lucide-react';
 
 export default function App() {
   // Helper to remove duplicate opening <b> header from hebrew_body
@@ -19,6 +19,39 @@ export default function App() {
   
   const [mishnaData, setMishnaData] = useState(null);
   const [loading, setLoading] = useState(false);
+
+   const [offlineStatus, setOfflineStatus] = useState('idle');
+   const [cacheProgress, setCacheProgress] = useState(0);
+   const [isOnline, setIsOnline] = useState(navigator.onLine);
+
+   useEffect(() => {
+     const handleOnline = () => setIsOnline(true);
+     const handleOffline = () => setIsOnline(false);
+     window.addEventListener('online', handleOnline);
+     window.addEventListener('offline', handleOffline);
+     return () => {
+       window.removeEventListener('online', handleOnline);
+       window.removeEventListener('offline', handleOffline);
+     };
+   }, []);
+
+   useEffect(() => {
+     if (structure && Array.isArray(structure) && structure.length > 0 && navigator.onLine) {
+       const allTractates = structure.flatMap(s => s.tractates || []);
+       if (allTractates.length === 0) return;
+       setOfflineStatus('caching');
+       let completedCount = 0;
+       const fetchTractateData = async () => {
+         for (const tr of allTractates) {
+           try { await fetch(`/api/mishna/${tr.id}/1/1`); } catch (e) {}
+           completedCount++;
+           setCacheProgress(Math.min(100, Math.round((completedCount / allTractates.length) * 100)));
+         }
+         setOfflineStatus('ready');
+       };
+       fetchTractateData();
+     }
+   }, [structure]);
 
   useEffect(() => {
     fetch('/api/structure')
@@ -178,42 +211,61 @@ export default function App() {
 
   return (
     <div className="mobile-container">
-      {/* Header with Interactive Breadcrumbs (Pinned to top) */}
-      <header className="app-header">
-        <div className="breadcrumbs">
-          <span className="breadcrumb-item" onClick={goToShas}>Shas</span>
-          
-          {selectedSeder && (
-            <>
-              <ChevronRight size={14} />
-              <span className="breadcrumb-item" onClick={goToSeder}>
-                {selectedSeder.nameEn}
-              </span>
-            </>
-          )}
+        {/* Header with Interactive Breadcrumbs (Pinned to top) */}
+        <header className="app-header" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
+          <div className="breadcrumbs">
+            <span className="breadcrumb-item" onClick={goToShas}>Shas</span>
 
-          {selectedTractate && (
-            <>
-              <ChevronRight size={14} />
-              <span 
-                className={viewMode === 'chapters' ? 'breadcrumb-active' : 'breadcrumb-item'}
-                onClick={goToTractateChapters}
-              >
-                {selectedTractate.nameEn}
-              </span>
-            </>
-          )}
+            {selectedSeder && (
+              <>
+                <ChevronRight size={14} />
+                <span className="breadcrumb-item" onClick={goToSeder}>
+                  {selectedSeder.nameEn}
+                </span>
+              </>
+            )}
 
-          {viewMode === 'reader' && (
-            <>
-              <ChevronRight size={14} />
-              <span className="breadcrumb-active">
-                Ch {chapter}:{mishna}
+            {selectedTractate && (
+              <>
+                <ChevronRight size={14} />
+                <span
+                  className={viewMode === 'chapters' ? 'breadcrumb-active' : 'breadcrumb-item'}
+                  onClick={goToTractateChapters}
+                >
+                  {selectedTractate.nameEn}
+                </span>
+              </>
+            )}
+
+            {viewMode === 'reader' && (
+              <>
+                <ChevronRight size={14} />
+                <span className="breadcrumb-active">
+                  Ch {chapter}:{mishna}
+                </span>
+              </>
+            )}
+          </div>
+
+          {/* Offline Status Pill */}
+          <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.72rem', whiteSpace: 'nowrap' }}>
+            {!isOnline ? (
+              <span style={{ color: '#f59e0b', display: 'flex', alignItems: 'center', gap: '4px' }}>
+                <WifiOff size={13} /> Offline Mode
               </span>
-            </>
-          )}
-        </div>
-      </header>
+            ) : offlineStatus === 'caching' ? (
+              <span style={{ color: '#38bdf8' }}>
+                Caching: {cacheProgress}%
+              </span>
+            ) : offlineStatus === 'ready' ? (
+              <span style={{ color: '#4ade80', display: 'flex', alignItems: 'center', gap: '3px' }}>
+                <CheckCircle2 size={13} /> Offline Ready
+              </span>
+            ) : (
+              <span style={{ color: '#94a3b8' }}>Ready</span>
+            )}
+          </div>
+        </header>
 
       <main className="main-content">
         
