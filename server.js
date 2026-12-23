@@ -176,7 +176,15 @@ app.post('/api/progress/toggle', (req, res) => {
   });
 });
 
-const server = app.listen(PORT, () => {
+
+// Serve static frontend files in production
+app.use(express.static(path.join(__dirname, "client/dist")));
+app.get("*", (req, res, next) => {
+  if (req.path.startsWith("/api")) return next();
+  res.sendFile(path.join(__dirname, "client/dist", "index.html"));
+});
+
+const server = app.listen(PORT, "0.0.0.0", () => {
   console.log(`\n🚀 Secure Mishna Server running at http://localhost:${PORT}`);
 });
 
