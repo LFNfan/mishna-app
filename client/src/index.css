@@ -364,3 +364,18 @@ body {
   color: #64748b;
   letter-spacing: 0.3px;
 }
+
+/* Force full edge-to-edge width on all screens (prevents flex shrink-to-fit) */
+html, body, #root {
+  width: 100%;
+  min-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.mobile-container {
+  width: 100% !important;
+  min-width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box;
+}
