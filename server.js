@@ -179,7 +179,7 @@ app.post('/api/progress/toggle', (req, res) => {
 
 // Serve static frontend files in production
 app.use(express.static(path.join(__dirname, "client/dist")));
-app.get("*", (req, res, next) => {
+app.get("/{*splat}", (req, res, next) => {
   if (req.path.startsWith("/api")) return next();
   res.sendFile(path.join(__dirname, "client/dist", "index.html"));
 });
