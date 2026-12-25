@@ -94,7 +94,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "אֵין הָאֹהֶל מִתְחַשֵּׁב",
-    "hebrewBody": "<b>אֵין הָאֹהֶל מִתְחַשֵּׁב.</b> לְפִי שֶׁאֵין הָאֹהֶל מְטַמֵּא הַשַּׁפּוּד, לְפִיכָךְ אֵינוֹ נֶחֱשָׁב בְּמִנְיַן סֵדֶר הַטֻּמְאוֹת, אֶלָּא כָּל הַמֻּנָּח בְּאֹהֶל הַמֵּת כְּנוֹגֵעַ בַּמֵּת עַצְמוֹ, וְאֵין כָּאן אֶלָּא אַרְבָּעָה. אִי נַמִּי, אֲפִלּוּ אֵין הַשַּׁפּוּד בְּתוֹךְ הָאֹהֶל אֶלָּא שֶׁנּוֹגֵעַ בָּאֹהֶל מִבַּחוּץ אֲפִלּוּ הָכִי אֵין הָאֹהֶל מִתְחַשֵּׁב בְּמִנְיַן סֵדֶר מִשְׁנָתֵנוּ. וְהָכִי מוּכָח ��ְקַמָּן בְּפֶרֶק סָגוֹס עָבֶה בְּמִשְׁנַת טַבְלָיוֹת שֶׁל עֵץ:",
+    "hebrewBody": "<b>אֵין הָאֹהֶל מִתְחַשֵּׁב.</b> לְפִי שֶׁאֵין הָאֹהֶל מְטַמֵּא הַשַּׁפּוּד, לְפִיכָךְ אֵינוֹ נֶחֱשָׁב בְּמִנְיַן סֵדֶר הַטֻּמְאוֹת, אֶלָּא כָּל הַמֻּנָּח בְּאֹהֶל הַמֵּת כְּנוֹגֵעַ בַּמֵּת עַצְמוֹ, וְאֵין כָּאן אֶלָּא אַרְבָּעָה. אִי נַמִּי, אֲפִלּוּ אֵין הַשַּׁפּוּד בְּתוֹךְ הָאֹהֶל אֶלָּא שֶׁנּוֹגֵעַ בָּאֹהֶל מִבַּחוּץ אֲפִלּוּ הָכִי אֵין הָאֹהֶל מִתְחַשֵּׁב בְּמִנְיַן סֵדֶר מִשְׁנָתֵנוּ. וְהָכִי מוּכָח לְקַמָּן בְּפֶרֶק סָגוֹס עָבֶה בְּמִשְׁנַת טַבְלָיוֹת שֶׁל עֵץ:",
     "englishDH": "",
     "englishBody": ""
   },
@@ -160,7 +160,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "שֶׁהַבְּגָדִים הַנּוֹשְׂאִין אֶת הַזָּב מְטַמְּאִין אָדָם",
-    "hebrewBody": "<b>שֶׁהַבְּגָדִים הַנּוֹשְׂאִין אֶת הַזָּב מְטַמְּאִין אָדָם.</b> כְּגוֹן מִשְׁכָּב וּמוֹשָׁב שֶׁל זָב מְטַמְּאִין אָדָם, לְפִי שֶׁהֵן נַעֲשִׂים אַב הַטֻּמְאָה כַּזָּב עַצְמוֹ, דִּכְתִיב (שם) וְכָל הַנּוֹגֵעַ בְּכָל אֲש��ֶר יִהְיֶה תַּחְתָּיו יִטְמָא עַד הָעָרֶב<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>:",
+    "hebrewBody": "<b>שֶׁהַבְּגָדִים הַנּוֹשְׂאִין אֶת הַזָּב מְטַמְּאִין אָדָם.</b> כְּגוֹן מִשְׁכָּב וּמוֹשָׁב שֶׁל זָב מְטַמְּאִין אָדָם, לְפִי שֶׁהֵן נַעֲשִׂים אַב הַטֻּמְאָה כַּזָּב עַצְמוֹ, דִּכְתִיב (שם) וְכָל הַנּוֹגֵעַ בְּכָל אֲשֶׁר יִהְיֶה תַּחְתָּיו יִטְמָא עַד הָעָרֶב<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>:",
     "englishDH": "והבגדים הנושאין את הזב מטמאין אדם",
     "englishBody": "as for example, lying and sitting of a person with a discharge/gonorrhea which defile a person because they become a primary source of ritual impurity like the person with a discharge/gonorrhea himself As it is written (Leviticus 15:10): “Whoever touches anything that was under him shall be impure until evening.”"
   },
@@ -435,7 +435,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "רָקָב",
-    "hebrewBody": "<b>רָקָב.</b> גּוּפוֹ שֶׁל מֵת כְּשֶׁכָּלָה לַחוּתוֹ וְנַעֲשָׂה כְמִין עָפָר. וְאֵין מְלֹא תַרְוַד רָקָב מְטַמֵּא אֶלָּא מִן הַמֵּת שֶׁנִּקְבַּר עָרֹם בְּאָרוֹן שֶׁל שַׁיִשׁ וּמְכֻסֶּה בְּכִסּוּי שֶׁל ש��ַיִשׁ, עַד שֶׁנּוֹדַע בְּוַדַּאי שֶׁאֵין בּוֹ תַּעֲרֹבֶת רִקָּבוֹן שֶׁל בֶּגֶד אוֹ שֶׁל עֵץ אוֹ עָפָר אַחֵר. אֲבָל מֵת שֶׁנִּקְבַּר בִּכְסוּתוֹ אוֹ בְאָרוֹן שֶׁל עֵץ אוֹ בֶעָפָר, אֵין לוֹ רָקָב. וְכֵן מֵת שֶׁנִּקְבַּר חֲסַר אֵבָר אֵין לוֹ רָקָב:",
+    "hebrewBody": "<b>רָקָב.</b> גּוּפוֹ שֶׁל מֵת כְּשֶׁכָּלָה לַחוּתוֹ וְנַעֲשָׂה כְמִין עָפָר. וְאֵין מְלֹא תַרְוַד רָקָב מְטַמֵּא אֶלָּא מִן הַמֵּת שֶׁנִּקְבַּר עָרֹם בְּאָרוֹן שֶׁל שַׁיִשׁ וּמְכֻסֶּה בְּכִסּוּי שֶׁל שַׁיִשׁ, עַד שֶׁנּוֹדַע בְּוַדַּאי שֶׁאֵין בּוֹ תַּעֲרֹבֶת רִקָּבוֹן שֶׁל בֶּגֶד אוֹ שֶׁל עֵץ אוֹ עָפָר אַחֵר. אֲבָל מֵת שֶׁנִּקְבַּר בִּכְסוּתוֹ אוֹ בְאָרוֹן שֶׁל עֵץ אוֹ בֶעָפָר, אֵין לוֹ רָקָב. וְכֵן מֵת שֶׁנִּקְבַּר חֲסַר אֵבָר אֵין לוֹ רָקָב:",
     "englishDH": "רקב",
     "englishBody": "the body of a corpse when its moisture has departed and it becomes like a kind of dust. But a handful of a a mass of earth from a grave containing parts of a decaying human body doesn’t defile other than from a corpse that was buried naked in a coffin/bier of marble and covered with a covering of marble, until it is known with certainty that there is combination of decayed matter of cloth or wood or other dirt. But a corpse that was buried in its covering or in a wooden ark or in dust, has no decayed matter. And similarly, a corpse that was buried missing a limb has no decayed matter."
   },
@@ -644,7 +644,7 @@
     "chunkIndex": 14,
     "status": "succeeded",
     "hebrewDH": "עֲפַר קְבָרוֹת",
-    "hebrewBody": "<b>עֲפַר קְבָרוֹת.</b> עָפָר שֶׁמְּעֹרָב בּוֹ דָּם וְלֵחָה שֶׁל מֵת. וּמְלֹא תַרְוָד וְעוֹד טָמֵא, לְפִי שֶׁאִי אֶפְשָׁר לִמְלֹא תַרְוָד וְעוֹד שֶׁלֹּא יִהְיֶה בוֹ מְלֹא תַרְוַ�� רָקָב דְּאָמַר לְעֵיל שֶׁהוּא טָמֵא. וְהָכִי נַמִּי מַיְרֵי בְמֵת שֶׁנִּקְבַּר עָרֹם בְּאָרוֹן שֶׁל שַׁיִשׁ שֶׁאֵין עָפָר אַחֵר מְעֹרָב בּוֹ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>:",
+    "hebrewBody": "<b>עֲפַר קְבָרוֹת.</b> עָפָר שֶׁמְּעֹרָב בּוֹ דָּם וְלֵחָה שֶׁל מֵת. וּמְלֹא תַרְוָד וְעוֹד טָמֵא, לְפִי שֶׁאִי אֶפְשָׁר לִמְלֹא תַרְוָד וְעוֹד שֶׁלֹּא יִהְיֶה בוֹ מְלֹא תַרְוַד רָקָב דְּאָמַר לְעֵיל שֶׁהוּא טָמֵא. וְהָכִי נַמִּי מַיְרֵי בְמֵת שֶׁנִּקְבַּר עָרֹם בְּאָרוֹן שֶׁל שַׁיִשׁ שֶׁאֵין עָפָר אַחֵר מְעֹרָב בּוֹ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>:",
     "englishDH": "עפר קברות",
     "englishBody": "dirt that the blood and moistness of the corpse is mixed in. And a spoonful of dust and a bit more is impure, because it is impossible to fill a spoon and a bit more so that there would not be in it a spoonful (i.e., two handfuls) of the body of a corpse when its moisture has departed, that it stated above (i.e., in Mishnah 1 of this chapter) that this is impure, But here, it also speaks of a corpse that is buried naked in a marble coffin/bier which has other dirt mixed into it."
   },
@@ -743,7 +743,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "בַּקָּטָן שֶׁל רוֹפְאִים",
-    "hebrewBody": "<b>בַּקָּטָן שֶׁל רוֹפְאִים.</b> בְּמַרְצֵ��ַ קָטָן שֶׁהָרוֹפְאִים פּוֹתְחִים בּוֹ הַנְּגָעִים:",
+    "hebrewBody": "<b>בַּקָּטָן שֶׁל רוֹפְאִים.</b> בְּמַרְצֵעַ קָטָן שֶׁהָרוֹפְאִים פּוֹתְחִים בּוֹ הַנְּגָעִים:",
     "englishDH": "בקטן של רופאים",
     "englishBody": "with a small awl that the doctors open up the wounds."
   },
@@ -1029,7 +1029,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "הַנּוֹגֵעַ בְּכַחֲצִי זַיִת וּמַאֲהִיל עַל כַּחֲצִי זַיִת",
-    "hebrewBody": "<b>הַנּוֹגֵעַ בְּכַחֲצִי זַיִת וּמַאֲהִיל עַל כַּחֲצִי זַיִת.</b> שֶׁהַמַּאֲהִיל עַל הַמֵּת, טָמֵא כְּאִלּוּ הָיָה עִם הַמֵּת בָּאֹהֶל. וּבַגְּמָרָא בְּפֶרֶק הָעוֹר וְהָרֹטֶב מוֹקֵי הָנָךְ מַאֲהִיל דְּרֵישָׁא בְטֻמְאָה רְצוּצָה, שֶׁאֵין בֵּין הַטֻּמְאָה וּבֵין הָאֹהֶל פּוֹתֵחַ טֶפַח, וּמִשּׁוּם הָכִי חֲכָמִים מְטַמְּאִין, דְּכֻלָּהּ נְגִיעָה הִיא. וְסֵיפָא דְּאָמַר אֲבָל הַנּוֹגֵעַ בְּכַחֲצִי זַיִת וְדָבָר אַחֵר מַאֲהִיל עָלָיו וֽכוּ'‏ דְּמוֹדוּ רַבָּנָן דְּטָהוֹר, מַיְרֵי כְשֶׁיֵּשׁ פּוֹתֵחַ טֶפַח<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"א\"></i> בֵּין הַטֻּמְאָה וּבֵין הָאֹהֶל, דִּבְהָא מוֹדוּ רַבָּנָן דְּאֵין מִצְטָרְפִין, דִּנְגִיעָה וְאֹהֶל שְׁנֵי שֵׁמוֹת הֵן, וְכָל שֶׁהֵן מִשְּׁנֵי שֵׁמוֹת אֵין מִצְטָרְפִין. וְרַבִּי דוֹסָא סָבַר דַּאֲפִלּוּ בְטֻמְאָה רְצוּצָה אֵין מִצְטָרְפִין, וְלֹא אֲפִ��ּוּ לְמַגָּע וּמַשָּׂא. וְאֵין הֲלָכָה כְּרַבִּי דוֹסָא:",
+    "hebrewBody": "<b>הַנּוֹגֵעַ בְּכַחֲצִי זַיִת וּמַאֲהִיל עַל כַּחֲצִי זַיִת.</b> שֶׁהַמַּאֲהִיל עַל הַמֵּת, טָמֵא כְּאִלּוּ הָיָה עִם הַמֵּת בָּאֹהֶל. וּבַגְּמָרָא בְּפֶרֶק הָעוֹר וְהָרֹטֶב מוֹקֵי הָנָךְ מַאֲהִיל דְּרֵישָׁא בְטֻמְאָה רְצוּצָה, שֶׁאֵין בֵּין הַטֻּמְאָה וּבֵין הָאֹהֶל פּוֹתֵחַ טֶפַח, וּמִשּׁוּם הָכִי חֲכָמִים מְטַמְּאִין, דְּכֻלָּהּ נְגִיעָה הִיא. וְסֵיפָא דְּאָמַר אֲבָל הַנּוֹגֵעַ בְּכַחֲצִי זַיִת וְדָבָר אַחֵר מַאֲהִיל עָלָיו וֽכוּ'‏ דְּמוֹדוּ רַבָּנָן דְּטָהוֹר, מַיְרֵי כְשֶׁיֵּשׁ פּוֹתֵחַ טֶפַח<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"א\"></i> בֵּין הַטֻּמְאָה וּבֵין הָאֹהֶל, דִּבְהָא מוֹדוּ רַבָּנָן דְּאֵין מִצְטָרְפִין, דִּנְגִיעָה וְאֹהֶל שְׁנֵי שֵׁמוֹת הֵן, וְכָל שֶׁהֵן מִשְּׁנֵי שֵׁמוֹת אֵין מִצְטָרְפִין. וְרַבִּי דוֹסָא סָבַר דַּאֲפִלּוּ בְטֻמְאָה רְצוּצָה אֵין מִצְטָרְפִין, וְלֹא אֲפִלּוּ לְמַגָּע וּמַשָּׂא. וְאֵין הֲלָכָה כְּרַבִּי דוֹסָא:",
     "englishDH": "הנוגע בחצי זית ומאהיל על חצי זית (he who touches half an olive’s bulk and overshadows over half an olive’s bulk)",
     "englishBody": "that the person who overshadows over corpse, is impure as if he was with the corpse in the tent. And in the Gemara [Tractate Hullin, chapter 9] in the chapter העור והרוטב/The Hide and the Broth [of the Meat], folio 125b, it maintains that the overshadowing of the tent in the first clause [of the Mishnah] are pressed ritual impurity (I.e., a corpse or part of a corpse located beneath a roof or a covering imparts ritual impurity only to objects beneath that covering; anything above the covering remains ritually pure if there is a handbreadth between the corpse and the roof or covering), for there isn’t between the defiling agent/defilement less than a handbreadth, and because of this the Sages declare it impure, for all of it is touching/contact. But the concluding clause [of the Mishnah] that stated: “But a person who is in contact with half an olive’s bulk and another thing overshadows him”/אבל הנוגע בכחצי זית ודבר אחר מאהיל עליו וכ' -that the Rabbis agree that it is pure, we are speaking of when there is an opening of a handbreadth between the defilement and between the tent. And in this the Rabbis agree that they do not combine, for touching and the tent are two categories, and those things that are from two categories do not combine. But Rabbi Dosa holds that even with pressed ritual impurity/טומאה רצוצה they don’t combine, and not even for contact [with one half of an olive’s bulk] and the contact of the tent [with one half of an olive’s bulk]. But the Halakha is not according to Rabbi Dosa."
   },
@@ -1073,7 +1073,7 @@
     "chunkIndex": 11,
     "status": "succeeded",
     "hebrewDH": "מִשֵּׁם אֶחָד",
-    "hebrewBody": "<b>מִשֵּׁם אֶחָד.</b> כְּגוֹן מַגָּע וּמַ��ָּע, מַשָּׂא וּמַשָּׂא, אֹהֶל וְאֹהֶל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>:",
+    "hebrewBody": "<b>מִשֵּׁם אֶחָד.</b> כְּגוֹן מַגָּע וּמַגָּע, מַשָּׂא וּמַשָּׂא, אֹהֶל וְאֹהֶל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>:",
     "englishDH": "משם אחד",
     "englishBody": "as for example, touching and touching, carrying and carrying, tent and tent."
   },
@@ -1117,7 +1117,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "אִם מִתְכַּבֶּסֶת הַכְּסוּת וְיוֹצֵא מִמֶּנָּה רְבִיעִית דָּם",
-    "hebrewBody": "<b>אִם מִתְכַּבֶּסֶת הַכְּסוּת וְיוֹצֵא מִמֶּנָּה רְבִיעִית דָּם.</b> וְכֵיצַד מְשַׁעֲרִין אוֹתָ��ּ, מֵבִיא מַיִם בְּמִדָּה וּמְכַבְּסָהּ בָּהֶן, וּמֵבִיא מַיִם אֲחֵרִים כְּמִדָּתָן וְנוֹתֵן בָּהֶן רְבִיעִית דָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, אִם הָיָה מַרְאֵיהֶן שָׁוֶה הֲרֵי זוֹ טְמֵאָה, וְאִם לָאו טְהוֹרָה:",
+    "hebrewBody": "<b>אִם מִתְכַּבֶּסֶת הַכְּסוּת וְיוֹצֵא מִמֶּנָּה רְבִיעִית דָּם.</b> וְכֵיצַד מְשַׁעֲרִין אוֹתָהּ, מֵבִיא מַיִם בְּמִדָּה וּמְכַבְּסָהּ בָּהֶן, וּמֵבִיא מַיִם אֲחֵרִים כְּמִדָּתָן וְנוֹתֵן בָּהֶן רְבִיעִית דָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, אִם הָיָה מַרְאֵיהֶן שָׁוֶה הֲרֵי זוֹ טְמֵאָה, וְאִם לָאו טְהוֹרָה:",
     "englishDH": "אם מתכבסת הכסות ויוצא ממנה רביעית דם",
     "englishBody": "and how do we measure it? He brings water in a measure and washes it, and he brings other water according to that measure and places in it a quarter [of a LOG] of blood. If their appearance is equivalent, this is defilement, but if not it is ritually pure."
   },
@@ -1392,7 +1392,7 @@
     "chunkIndex": 1,
     "status": "succeeded",
     "hebrewDH": "כַּזַּיִת מִן הַמֵּת פִּתְחוֹ בְטֶפַח",
-    "hebrewBody": "<b>כַּזַּיִת מִן הַמֵּת פִּתְחוֹ בְטֶפַח.</b> הַמֵּת בְּבַיִת וְלוֹ פְּתָחִים הַרְבֵּה, כָּל הַכֵּלִים הַמֻּנָּחִים בַּחֲלַל הַפְּתָחִים תַּחַת הַמַּשְׁקוֹף שֶׁל פֶּתַח מִבַּחוּץ, אַף עַל פִּי שֶׁהַפְּתָחִים נְעוּלִים וְיֵשׁ הֶפְסֵק בֵּין אֹהֶל הַמֵּת לְאֹהֶל הַכֵּלִים, כֻּלָּן טְמֵאִין. דְּגָזְרוּ חֲכָמִים טֻמְאָה עַל הַמָּקוֹם שֶׁהוּא דֶרֶךְ יְצִיאַת טֻמְאָה שֶׁסּוֹפוֹ שֶׁל מֵת לָצֵאת דֶּרֶךְ שָׁם, וּכְשֶׁאֵין יוֹדְעִים בְּאֵיזֶה מָקוֹם יוֹצִיאוּהוּ, כֻּלָּן טְמֵאִין. וְאִם יֵשׁ כַּזַּיִת מִן הַמֵּת בְּבַיִת וְחָשַׁב לְהוֹצִיאוֹ בְּחַלּוֹן שֶׁיֵּשׁ בּוֹ פּוֹתֵחַ טֶפַח, מַצִּיל עַל כָּל הַפְּתָחִים הַנְּעוּלִים, כֵּיוָן שֶׁיּוֹדֵעַ הַמָּקוֹם שֶׁסּוֹפ��הּ שֶׁל טֻמְאָה לָצֵאת דֶּרֶךְ שָׁם. וְאִם הוּא מֵת שָׁלֵם וְחָשַׁב לְהוֹצִיא דֶּרֶךְ חַלּוֹן שֶׁיֵּשׁ בּוֹ אַרְבָּעָה, מַצִּיל עַל כָּל הַפְּתָחִים הַנְּעוּלִים, דִּבְשִׁעוּר אַרְבָּעָה טְפָחִים שִׁעֲרוּ חֲכָמִים שֶׁרָאוּי לְהוֹצָאַת הַמֵּת:",
+    "hebrewBody": "<b>כַּזַּיִת מִן הַמֵּת פִּתְחוֹ בְטֶפַח.</b> הַמֵּת בְּבַיִת וְלוֹ פְּתָחִים הַרְבֵּה, כָּל הַכֵּלִים הַמֻּנָּחִים בַּחֲלַל הַפְּתָחִים תַּחַת הַמַּשְׁקוֹף שֶׁל פֶּתַח מִבַּחוּץ, אַף עַל פִּי שֶׁהַפְּתָחִים נְעוּלִים וְיֵשׁ הֶפְסֵק בֵּין אֹהֶל הַמֵּת לְאֹהֶל הַכֵּלִים, כֻּלָּן טְמֵאִין. דְּגָזְרוּ חֲכָמִים טֻמְאָה עַל הַמָּקוֹם שֶׁהוּא דֶרֶךְ יְצִיאַת טֻמְאָה שֶׁסּוֹפוֹ שֶׁל מֵת לָצֵאת דֶּרֶךְ שָׁם, וּכְשֶׁאֵין יוֹדְעִים בְּאֵיזֶה מָקוֹם יוֹצִיאוּהוּ, כֻּלָּן טְמֵאִין. וְאִם יֵשׁ כַּזַּיִת מִן הַמֵּת בְּבַיִת וְחָשַׁב לְהוֹצִיאוֹ בְּחַלּוֹן שֶׁיֵּשׁ בּוֹ פּוֹתֵחַ טֶפַח, מַצִּיל עַל כָּל הַפְּתָחִים הַנְּעוּלִים, כֵּיוָן שֶׁיּוֹדֵעַ הַמָּקוֹם שֶׁסּוֹפָהּ שֶׁל טֻמְאָה לָצֵאת דֶּרֶךְ שָׁם. וְאִם הוּא מֵת שָׁלֵם וְחָשַׁב לְהוֹצִיא דֶּרֶךְ חַלּוֹן שֶׁיֵּשׁ בּוֹ אַרְבָּעָה, מַצִּיל עַל כָּל הַפְּתָחִים הַנְּעוּלִים, דִּבְשִׁעוּר אַרְבָּעָה טְפָחִים שִׁעֲרוּ חֲכָמִים שֶׁרָאוּי לְהוֹצָאַת הַמֵּת:",
     "englishDH": "כזית מן המת פתחו בטפח",
     "englishBody": "the corpse that is in the house and it has many openings, all the vessels that are placed in the cavity of the openings underneath the lintel/cross-piece of the opening from the outside, even though the openings are locked, and there is an interruption between the tent of the corpse and the tent of the vessels, all of them are impure. For the Sages decreed that defilement on a place which is the exit path of defilement that ultimately is of a corpse to exit there, and when we don’t know which path he will remove it, all of them are impure. But if there is an olive’s bulk from a corpse in the house and he intended to remove it through the window that has an opening of a handbreadth, he protects all of the locked openings since he knows the place that ultimately the defilement will leave in that path, but if it is entire corpse and he intended to remove it through the window that has four [handbreadths], he protects all of the locked openings for with the measure of four handbreadths, the Sages estimated that it is appropriate for the removal of the corpse."
   },
@@ -1469,7 +1469,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "בִּיב שֶׁהוּא קָמוּר",
-    "hebrewBody": "<b>בִּיב שֶׁהוּא קָמוּר.</b> חֲפִירָה בַּקַּרְקַע וּמְקֹרָה, וְהַיְנוּ קָמוּר, וְשָׁם יוֹרְדִים שְׁפָכִים שֶׁבַּבַּי��ת וּמִשָּׁם יוֹצְאִים לִרְשׁוּת הָרַבִּים:",
+    "hebrewBody": "<b>בִּיב שֶׁהוּא קָמוּר.</b> חֲפִירָה בַּקַּרְקַע וּמְקֹרָה, וְהַיְנוּ קָמוּר, וְשָׁם יוֹרְדִים שְׁפָכִים שֶׁבַּבַּיִת וּמִשָּׁם יוֹצְאִים לִרְשׁוּת הָרַבִּים:",
     "englishDH": "ביב שהוא קמור (a drain/pipe/gutter which is arched)",
     "englishBody": "digging in the ground and its foundation, that is arched and there the waste-water (i.e., that which is poured in the gutter) that is in the house descends and from there exits to the public domain."
   },
@@ -1534,8 +1534,8 @@
     "mishnaSegment": 7,
     "chunkIndex": 10,
     "status": "succeeded",
-    "hebrewDH": "וְאֵין בִּיצִיאָתוֹ פּוֹתֵחַ טֶפַח טֻמְאָה בְתו��כוֹ הַבַּיִת טָמֵא",
-    "hebrewBody": "<b>וְאֵין בִּיצִיאָתוֹ פּוֹתֵחַ טֶפַח טֻמְאָה בְתו��כוֹ הַבַּיִת טָמֵא.</b> דְּטֻמְאָה עוֹלָה מִן הַבִּיב לַבַּיִת כֵּיוָן שֶׁאֵין לָהּ דֶּרֶךְ לָצֵאת דֶּרֶךְ פֶּתַח הַבִּיב הַיּוֹצֵא לִרְשׁוּת הָרַבִּים, דְּכָל פָּחוּת מִטֶּפַח אֵין הַטֻּמְאָה יוֹצְאָה:",
+    "hebrewDH": "וְאֵין בִּיצִיאָתוֹ פּוֹתֵחַ טֶפַח טֻמְאָה בְתוֹכוֹ הַבַּיִת טָמֵא",
+    "hebrewBody": "<b>וְאֵין בִּיצִיאָתוֹ פּוֹתֵחַ טֶפַח טֻמְאָה בְתוֹכוֹ הַבַּיִת טָמֵא.</b> דְּטֻמְאָה עוֹלָה מִן הַבִּיב לַבַּיִת כֵּיוָן שֶׁאֵין לָהּ דֶּרֶךְ לָצֵאת דֶּרֶךְ פֶּתַח הַבִּיב הַיּוֹצֵא לִרְשׁוּת הָרַבִּים, דְּכָל פָּחוּת מִטֶּפַח אֵין הַטֻּמְאָה יוֹצְאָה:",
     "englishDH": "ואין ביציאתו פותח טפח טומאה בתוכו הבית טמא",
     "englishBody": "for the uncleanness/defilement goes up from the drain to the house since it lacks a path to leave through the opening of the drain that goes out to the public domain, for all that is less than a handbreadth the defilement/uncleanness does not leave."
   },
@@ -1623,7 +1623,7 @@
     "chunkIndex": 18,
     "status": "succeeded",
     "hebrewDH": "וּבִסְלָעִים",
-    "hebrewBody": "<b>וּבִסְלָעִים.</b> בִּנְקִיקֵי הַסְּלָעִים. וּשְׁקִיפֵי וּנְקִיקֵי הַסְּלָעִים אֶחָד הֵן, אֶלָּא שֶׁזֶּה נַעֲשָׂה עַל יְדֵי מָטָר וְזֶה נַעֲשָׂה מֵאֵלָיו. וְאַף עַל גַּב דְּלֹא נַעֲשׂוּ בִידֵי אָדָם מוֹדֶה בָהֶם רַבִּי יְהוּדָה, דְּלֹא יָלֵיף גְּזֵרָה שָׁוָה דְּאֹהֶל אֹהֶל מִמִּשְׁכָּן אֶלָּא לְפוֹתֵחַ טֶפַח בִּלְבַד, אֲבָל בְּיוֹתֵר מִטֶּפַח, כְּגוֹן מְלֹא אֶגְרוֹף, אָמְרִינַן בְּסֻכָּה [רֵישׁ] פֶּרֶק הַיָּשֵׁן דְּמוֹדֶה רַבִּי יְהוּדָה שֶׁאֲפִלּוּ נַעֲשָׂה מֵאֵלָיו מֵבִיא אֶת הַטֻּמְאָה. וְכֵן בִּשְׁקִיפִים וּבִסְלָעִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"לא\"></i>. וְאֵין הֲלָכָה כְּרַבִּי יְהוּ��ָה:",
+    "hebrewBody": "<b>וּבִסְלָעִים.</b> בִּנְקִיקֵי הַסְּלָעִים. וּשְׁקִיפֵי וּנְקִיקֵי הַסְּלָעִים אֶחָד הֵן, אֶלָּא שֶׁזֶּה נַעֲשָׂה עַל יְדֵי מָטָר וְזֶה נַעֲשָׂה מֵאֵלָיו. וְאַף עַל גַּב דְּלֹא נַעֲשׂוּ בִידֵי אָדָם מוֹדֶה בָהֶם רַבִּי יְהוּדָה, דְּלֹא יָלֵיף גְּזֵרָה שָׁוָה דְּאֹהֶל אֹהֶל מִמִּשְׁכָּן אֶלָּא לְפוֹתֵחַ טֶפַח בִּלְבַד, אֲבָל בְּיוֹתֵר מִטֶּפַח, כְּגוֹן מְלֹא אֶגְרוֹף, אָמְרִינַן בְּסֻכָּה [רֵישׁ] פֶּרֶק הַיָּשֵׁן דְּמוֹדֶה רַבִּי יְהוּדָה שֶׁאֲפִלּוּ נַעֲשָׂה מֵאֵלָיו מֵבִיא אֶת הַטֻּמְאָה. וְכֵן בִּשְׁקִיפִים וּבִסְלָעִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"לא\"></i>. וְאֵין הֲלָכָה כְּרַבִּי יְהוּדָה:",
     "englishDH": "ובסלעים",
     "englishBody": "in the clefts of the stones/rocks, and the שקיפי and נקיקי הסלעים are one and the same, but one was made through the rain and the other was made on its own. But even though they were not made at the hands of man Rabbi Yehuda agrees/accepts them, for he does not derive the Gezerah Shavah/analogy of “tent”/”tent” from the Tabernacle (see above) but rather for an opening to be handbreadth alone, but more than a handbreadth, such as a fistful, we stated in [Tractate] Sukkah [at the beginning of] the chapter \"הישן\"/He who sleeps (Chapter 2 – folio 20b at the bottom and folio 22a at the top). For Rabbi Yehuda agrees that even if it was made of its own, it brings the uncleanness. And similarly with clefts and rocks. But the Halakha is not according to Rabbi Yehuda."
   },
@@ -1678,7 +1678,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "מֶחֱצָה לְמֶחֱצָה",
-    "hebrewBody": "<b>מֶחֱצָה לְמֶחֱצָה.</b> מֵחֶצְיוֹ שֶׁל עֳבִי מִגְדָּל וְלִפְנִים כִּלְפָנִים, מֵחֶצְיוֹ וְלַחוּץ כְּלַחוּץ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>. בֵּין שֶׁהַטֻּמְאָה בַּמִּ��ְדָּל וְכֵלִים בְּעָבְיוֹ, בֵּין שֶׁהַטֻּמְאָה בְּעָבְיוֹ וְכֵלִים בַּמִּגְדָּל. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewBody": "<b>מֶחֱצָה לְמֶחֱצָה.</b> מֵחֶצְיוֹ שֶׁל עֳבִי מִגְדָּל וְלִפְנִים כִּלְפָנִים, מֵחֶצְיוֹ וְלַחוּץ כְּלַחוּץ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>. בֵּין שֶׁהַטֻּמְאָה בַּמִּגְדָּל וְכֵלִים בְּעָבְיוֹ, בֵּין שֶׁהַטֻּמְאָה בְּעָבְיוֹ וְכֵלִים בַּמִּגְדָּל. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "מחצה למחצה",
     "englishBody": "from its half of the thickness of the cupboard/turret and towards the inside is like the inside, from its half [of the thickness] towards the outside is like the outside. Whether the defilement is in the turret/cupboard and the vessels are in its thickness, or whether the defilement is in its thickness and the vessels are in the turret/cupboard. But the Halakha is not according to Rabbi Yossi."
   },
@@ -1876,7 +1876,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "מְשׁוּכָה לַאֲחוֹרָיו",
-    "hebrewBody": "<b>מְשׁוּכָה לַאֲחוֹרָיו.</b> מְרֻחֶקֶת מֵאֲחוֹרֵי הַמִּגְדָּל לְצַד הַבַּיִת. שֶׁהַמִּגְדָּל עוֹמֵד עַל הַ��ֶּתַח וְהַמּוּכְנִי מְשׁוּכָה מֵאַחֲרָיו לְצַד הַבַּיִת בִּפְנִים, וְטֻמְאָה שָׁם בְּתוֹךְ הַמּוּכְנִי כְּנֶגֶד קוֹרוֹת הַבַּיִת. אַף עַל פִּי שֶׁהַבַּיִת מַאֲהִיל עָלָיו:",
+    "hebrewBody": "<b>מְשׁוּכָה לַאֲחוֹרָיו.</b> מְרֻחֶקֶת מֵאֲחוֹרֵי הַמִּגְדָּל לְצַד הַבַּיִת. שֶׁהַמִּגְדָּל עוֹמֵד עַל הַפֶּתַח וְהַמּוּכְנִי מְשׁוּכָה מֵאַחֲרָיו לְצַד הַבַּיִת בִּפְנִים, וְטֻמְאָה שָׁם בְּתוֹךְ הַמּוּכְנִי כְּנֶגֶד קוֹרוֹת הַבַּיִת. אַף עַל פִּי שֶׁהַבַּיִת מַאֲהִיל עָלָיו:",
     "englishDH": "",
     "englishBody": ""
   },
@@ -1919,8 +1919,8 @@
     "mishnaSegment": 3,
     "chunkIndex": 9,
     "status": "succeeded",
-    "hebrewDH": "וְהַמִּגְדָּל ב��ָא בְמִדָּה",
-    "hebrewBody": "<b>וְהַמִּגְדָּל ב��ָא בְמִדָּה.</b> שֶׁמַּחֲזִיק אַרְבָּעִים סְאָה בַּלַּח שֶׁהֵם כּוֹרַיִם בַּיָּבֵשׁ. שֶׁכְּשֶׁהוּא בְמִדָּה זוֹ אֵינוֹ מְקַבֵּל טֻמְאָה, וְחוֹצֵץ בִּפְנֵי הַטֻּמְאָה. אֲבָל בְּפָחוֹת מִמִּדָּה זוֹ, הָוֵי כִשְׁאָר כֵּלִים הַמְקַבְּלִים טֻמְאָה, וְאֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה. וְכָל מִגְדָּל דִּתְנִינַן בְּפִרְקִין, בְּמִגְדָּל הַבָּא בְמִדָּה מַיְרֵי:",
+    "hebrewDH": "וְהַמִּגְדָּל בָּא בְמִדָּה",
+    "hebrewBody": "<b>וְהַמִּגְדָּל בָּא בְמִדָּה.</b> שֶׁמַּחֲזִיק אַרְבָּעִים סְאָה בַּלַּח שֶׁהֵם כּוֹרַיִם בַּיָּבֵשׁ. שֶׁכְּשֶׁהוּא בְמִדָּה זוֹ אֵינוֹ מְקַבֵּל טֻמְאָה, וְחוֹצֵץ בִּפְנֵי הַטֻּמְאָה. אֲבָל בְּפָחוֹת מִמִּדָּה זוֹ, הָוֵי כִשְׁאָר כֵּלִים הַמְקַבְּלִים טֻמְאָה, וְאֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה. וְכָל מִגְדָּל דִּתְנִינַן בְּפִרְקִין, בְּמִגְדָּל הַבָּא בְמִדָּה מַיְרֵי:",
     "englishDH": "והמגדל בא במדה (and the cupboard comes in requisite size)",
     "englishBody": "that it holds forty Se’ah in moist with are two Kors in dry. And when it is in requisite size it is not susceptible to receive defilement and it interposes before the defilement. But less than this measure, it is like the rest of the vessels that are susceptible to receive defilement and it does not interpose before the defilement. And every turret/cupboard that is taught in this chapter [of Mishnah], is a cupboard that comes in requisite size."
   },
@@ -1975,7 +1975,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "רַבִּי עֲקִיבָא אוֹמֵר אַף הַתַּנּוּר טָהוֹר",
-    "hebrewBody": "<b>רַבִּי עֲקִיבָא אוֹמֵר אַף הַתַּנּוּר טָהוֹר.</b> דְּכֵיוָן דְּלֹא הֶאֱהִיל עַל הַתַּנּוּר אֶלָּא עַל ה��עַיִן הַיּוֹצֵא מִמֶּנּוּ, אֵין הַתַּנּוּר טָמֵא. וַהֲלָכָה כְּבֵית הִלֵּל:",
+    "hebrewBody": "<b>רַבִּי עֲקִיבָא אוֹמֵר אַף הַתַּנּוּר טָהוֹר.</b> דְּכֵיוָן דְּלֹא הֶאֱהִיל עַל הַתַּנּוּר אֶלָּא עַל הָעַיִן הַיּוֹצֵא מִמֶּנּוּ, אֵין הַתַּנּוּר טָמֵא. וַהֲלָכָה כְּבֵית הִלֵּל:",
     "englishDH": "ר' עקיבא אומר אף התנור טהור",
     "englishBody": "for since it (i.e., the corpse) did not overshadow over the oven but only on the “eye” (i.e., fire-place) that comes out from it, the oven is not impure. But the Halakha is according to the School of Hillel."
   },
@@ -2041,7 +2041,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "אֵינָהּ מַצֶּלֶת אֶלָּא עַל הָאֳכָלִים וְעַל הַמַּשְׁקִים וְעַל כְּלֵי חָרֶס",
-    "hebrewBody": "<b>אֵינָהּ מַצֶּלֶת אֶלָּא עַל הָאֳכָלִים וְעַל הַמַּשְׁקִים וְעַל כְּלֵי חָרֶס.</b> בִּקְדֵרָה שֶׁל עַם הָאָרֶץ מַיְרֵי. וְטַעֲמַיְהוּ דְבֵית שַׁמַּאי מִשּׁוּם דְּכֵלָיו שֶׁל עַם הָאָרֶץ טְמֵאִין הֵם אֵצֶל חָבֵר, וְכָל כְּלִי טָמֵא אֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה. וּלְפִי שֶׁעַם הָאָרֶץ מַחֲזִיק הַכֵּלִים שֶׁלּוֹ בְטָהוֹר, אָמְרִינַן לֵיהּ שֶׁהוּא מַצִּיל עַל אֳכָלִים וּמַשְׁקִין וּכְלֵי חֶרֶס שֶׁבָּעֲלִיָּה, דִּלְנַפְשֵׁיהּ בִּלְבַד הוּא דִּמְטַהֲרִינַן לְהוּ, שֶׁהֲרֵי הַחֲבֵרִים בְּדֵלִים מֵהֶם וּמִמַּגָּעָם וּבְלָאו הָכִי נַמִּי כָל מַאֲכָלָם טָמֵא. אֲבָ�� שְׁאָר כֵּלִים שֶׁיֵּשׁ לָהֶם טָהֳרָה בְּמִקְוֶה, אִם תְּטַהֲרֵם הֲרֵי הוּא מַשְׁאִילָם לְחָבֵר וְיִשְׁתַּמֵּשׁ בָּהֶם בִּטְבִילָה לְחוֹדַהּ בְּלֹא הַזָּאָה שְׁלִישִׁי וּשְׁבִיעִי:",
+    "hebrewBody": "<b>אֵינָהּ מַצֶּלֶת אֶלָּא עַל הָאֳכָלִים וְעַל הַמַּשְׁקִים וְעַל כְּלֵי חָרֶס.</b> בִּקְדֵרָה שֶׁל עַם הָאָרֶץ מַיְרֵי. וְטַעֲמַיְהוּ דְבֵית שַׁמַּאי מִשּׁוּם דְּכֵלָיו שֶׁל עַם הָאָרֶץ טְמֵאִין הֵם אֵצֶל חָבֵר, וְכָל כְּלִי טָמֵא אֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה. וּלְפִי שֶׁעַם הָאָרֶץ מַחֲזִיק הַכֵּלִים שֶׁלּוֹ בְטָהוֹר, אָמְרִינַן לֵיהּ שֶׁהוּא מַצִּיל עַל אֳכָלִים וּמַשְׁקִין וּכְלֵי חֶרֶס שֶׁבָּעֲלִיָּה, דִּלְנַפְשֵׁיהּ בִּלְבַד הוּא דִּמְטַהֲרִינַן לְהוּ, שֶׁהֲרֵי הַחֲבֵרִים בְּדֵלִים מֵהֶם וּמִמַּגָּעָם וּבְלָאו הָכִי נַמִּי כָל מַאֲכָלָם טָמֵא. אֲבָל שְׁאָר כֵּלִים שֶׁיֵּשׁ לָהֶם טָהֳרָה בְּמִקְוֶה, אִם תְּטַהֲרֵם הֲרֵי הוּא מַשְׁאִילָם לְחָבֵר וְיִשְׁתַּמֵּשׁ בָּהֶם בִּטְבִילָה לְחוֹדַהּ בְּלֹא הַזָּאָה שְׁלִישִׁי וּשְׁבִיעִי:",
     "englishDH": "אינה מצלת אלא על האוכלים ועל המשקים ועל כלי חרס",
     "englishBody": "he (i.e., the School of Shammai) is speaking about the pot of those who are illiterate. And the reason of the School of Shammai is that the vessels of the illiterate/עם הארץ are impure in regard to a person who a חבר/member of the order for the observance of Levitical laws in daily intercourse, and every impure vessel does not interpose in front of the defilement. And because the illiterate holds his vessels as pure, we state to him that he protects over food and drink and earthenware vessels that are in the upper chamber, that for himself alone that we declare them pure, for those who are members of the order for the observance of Levitical laws in daily intercourse are separate/keep aloof from them and from their contact, for without this, all of their food would be impure. But the other vessels that have purification in a ritual bath/Mikveh, if they will purify them, he (the person who is illiterate) can lend them to a חבר and he would use them with immersion [in a Mikveh] alone, without sprinkling [of ashes] on the third and seventh days."
   },
@@ -2217,7 +2217,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "אוֹ כַוֶּרֶת פְּחוּתָה",
-    "hebrewBody": "<b>אוֹ כַוֶּרֶת פְּחוּתָה.</b> כְּגוֹן כַּוֶּרֶת גְּדוֹלָה שֶׁמַּחְזֶקֶת א��רְבָּעִים סְאָה, שֶׁאֵינָהּ מְקַבֶּלֶת טֻמְאָה. וּפְחוּתָה, שֶׁאֵינָהּ פְּקוּקָה בְקַשׁ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>:",
+    "hebrewBody": "<b>אוֹ כַוֶּרֶת פְּחוּתָה.</b> כְּגוֹן כַּוֶּרֶת גְּדוֹלָה שֶׁמַּחְזֶקֶת אַרְבָּעִים סְאָה, שֶׁאֵינָהּ מְקַבֶּלֶת טֻמְאָה. וּפְחוּתָה, שֶׁאֵינָהּ פְּקוּקָה בְקַשׁ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>:",
     "englishDH": "או כוורת פחותה (a broken beehive)",
     "englishBody": "as for example large beehive that holds forty Se’ah, that is not susceptible to receive ritual impurity. But it is broken, and is not stuffed up with straw."
   },
@@ -2272,7 +2272,7 @@
     "chunkIndex": 10,
     "status": "succeeded",
     "hebrewDH": "טָהוֹר",
-    "hebrewBody": "<b>טָהוֹר.</b> אִם נְתוּנִים עַל בְּאֵר חֲלָקָה אוֹ עַל גַּבֵּי כַּוֶּרֶת פְּחוּתָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, מַצִּילִים וְטָהוֹר, דְּדַוְקָא כְפִישָׁה שֶׁהִיא כְלִי אֵינָהּ מַצֶּלֶת אֶלָּא עִם דָּפְנוֹת אֹהָלִים, אֲבָל נֶסֶר וּסְרִידָה שֶׁאֵין לָהּ גַּפַּ��ִם, דְּלָאו כֵּלִים נִינְהוּ, מַצִּילִים בְּלֹא דָפְנוֹת אֹהָלִים. סְרִידָה, כְּמִין עֲרֵבָה קְטַנָּה שֶׁל עֵץ שֶׁהַנַּחְתּוֹם מִשְׁתַּמֵּשׁ בָּהּ. גַּפַּיִם, אֳגָנִים וְאָזְנַיִם:",
+    "hebrewBody": "<b>טָהוֹר.</b> אִם נְתוּנִים עַל בְּאֵר חֲלָקָה אוֹ עַל גַּבֵּי כַּוֶּרֶת פְּחוּתָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, מַצִּילִים וְטָהוֹר, דְּדַוְקָא כְפִישָׁה שֶׁהִיא כְלִי אֵינָהּ מַצֶּלֶת אֶלָּא עִם דָּפְנוֹת אֹהָלִים, אֲבָל נֶסֶר וּסְרִידָה שֶׁאֵין לָהּ גַּפַּיִם, דְּלָאו כֵּלִים נִינְהוּ, מַצִּילִים בְּלֹא דָפְנוֹת אֹהָלִים. סְרִידָה, כְּמִין עֲרֵבָה קְטַנָּה שֶׁל עֵץ שֶׁהַנַּחְתּוֹם מִשְׁתַּמֵּשׁ בָּהּ. גַּפַּיִם, אֳגָנִים וְאָזְנַיִם:",
     "englishDH": "טהור",
     "englishBody": "if they are placed on a smooth well or on a broken beehive, they protect and are ritually pure. For specifically, the inverted vessel divided into two compartments by the bottom between is a vessel but does not protect other than with the walls of tents, but a board and stuffed matting which lack handles, that are not vessels, protect without the walls of tents. A stuffed matting used for stoppers of stoves, is like a small wooden trough that the baker uses. גפניים/handles are anchors and handles."
   },
@@ -2382,7 +2382,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "וְרַבִּי אֱלִיעֶזֶר מְטַהֵר",
-    "hebrewBody": "<b>וְרַבִּי אֱלִיעֶזֶר מְטַהֵר.</b> בְּתַרְוַיְהוּ. דְּסָבַר נַעֲשֶׂה אֹהֶל לְטַהֵר וְחוֹ��ֵץ בִּפְנֵי הַטֻּמְאָה. וְאֵין הֲלָכָה כְּרַבִּי אֱלִיעֶזֶר:",
+    "hebrewBody": "<b>וְרַבִּי אֱלִיעֶזֶר מְטַהֵר.</b> בְּתַרְוַיְהוּ. דְּסָבַר נַעֲשֶׂה אֹהֶל לְטַהֵר וְחוֹצֵץ בִּפְנֵי הַטֻּמְאָה. וְאֵין הֲלָכָה כְּרַבִּי אֱלִיעֶזֶר:",
     "englishDH": "ורבי אליעזר מטהר",
     "englishBody": "in both, for he holds that a tent is made to purify and it interposes in the face of defilement. But the Halakha is not according to Rabbi Eliezer."
   },
@@ -2405,7 +2405,7 @@
     "status": "succeeded",
     "hebrewDH": "עַל אַרְבָּעָה אֲבָנִים",
     "hebrewBody": "<b>עַל אַרְבָּעָה אֲבָנִים.</b> שֶׁאֵינָן כֵּלִים, נֶחְשָׁב אֹהֶל לַחוֹץ בִּפְנֵי הַטֻּמְאָה:",
-    "englishDH": "��תון על ארבעה אבנים",
+    "englishDH": "נתון על ארבעה אבנים",
     "englishBody": "which are not vessels, it is considered as a tent to the outside in the face of the defilement."
   },
   {
@@ -2459,7 +2459,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "וְאִם לָאו טָמֵא",
-    "hebrewBody": "<b>וְאִם לָאו טָמֵא.</b> דְּכָל דָּבָר הַנִּסְמָךְ בְּכֵלִים אֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה, כְּדַאֲמַרַן דְּאֵין אָדָם וְכֵלִים נַעֲש��ִים אֹהָלִים לְטַהֵר. וְהַיְנוּ טַעֲמָא דְתֶבֶן, וְהַיְנוּ טַעֲמָא דִגְרוֹגָרוֹת, וְהַיְנוּ טַעֲמָא דְטִיחַ, מִשּׁוּם דַּעֲמִידָתָן עַל יְדֵי כֵלִים שֶׁהֵם חָבִית וְקֻפָּה וְקַנְקַנִּים:",
+    "hebrewBody": "<b>וְאִם לָאו טָמֵא.</b> דְּכָל דָּבָר הַנִּסְמָךְ בְּכֵלִים אֵינוֹ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה, כְּדַאֲמַרַן דְּאֵין אָדָם וְכֵלִים נַעֲשִׂים אֹהָלִים לְטַהֵר. וְהַיְנוּ טַעֲמָא דְתֶבֶן, וְהַיְנוּ טַעֲמָא דִגְרוֹגָרוֹת, וְהַיְנוּ טַעֲמָא דְטִיחַ, מִשּׁוּם דַּעֲמִידָתָן עַל יְדֵי כֵלִים שֶׁהֵם חָבִית וְקֻפָּה וְקַנְקַנִּים:",
     "englishDH": "ואם לאו טמא",
     "englishBody": "for every thing that is supported by vessels does not interpose in the face of the defilement. For as we stated (see Mishnah 1 of this chapter) a human and vessels are not made tents to purify. And that is the reason of straw, that is the reason of dried figs and that is the reason of plaster, because their standing through [the use of] vessels which are a wine jug, a basket and cylindrical vessels."
   },
@@ -2492,7 +2492,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "טְהוֹרִים",
-    "hebrewBody": "<b>טְהוֹרִים.</b> שֶׁהַכֵּלִים כְּמוֹ שֶׁאֵינָן, וְהַגְּרוֹגָרוֹת וְהַתֶּבֶן מַצִּילִים. וְהוּא שֶׁיִּהְיוּ הַגְּרוֹגָרוֹת שֶׁהִסְרִיחוּ וְאֵינָן רְאוּיוֹת לַאֲכִילָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ז\"></i>, וְכֵן הַתֶּבֶן מֻסְרָח וְאֵינוֹ רָאוּי לַאֲכִילַת בְּהֵמָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i> וּמְבַטֵּל לְהוּ וְאֵין דַּעְתּוֹ לְפַנּוֹתָן, וּמִש��ׁוּם הָכִי חַיְצֵי, דְּכָל הֵיכָא דְאֵין הַתֶּבֶן וְהַגְּרוֹגָרוֹת סוֹתְמִים הַכֹּל, כְּגוֹן הָכָא דְאִיכָּא מְקוֹם קֻפָּה וְחָבִית, אִי לֹא מְבַטֵּל לְהוּ לֹא חַיְצֵי:",
+    "hebrewBody": "<b>טְהוֹרִים.</b> שֶׁהַכֵּלִים כְּמוֹ שֶׁאֵינָן, וְהַגְּרוֹגָרוֹת וְהַתֶּבֶן מַצִּילִים. וְהוּא שֶׁיִּהְיוּ הַגְּרוֹגָרוֹת שֶׁהִסְרִיחוּ וְאֵינָן רְאוּיוֹת לַאֲכִילָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ז\"></i>, וְכֵן הַתֶּבֶן מֻסְרָח וְאֵינוֹ רָאוּי לַאֲכִילַת בְּהֵמָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i> וּמְבַטֵּל לְהוּ וְאֵין דַּעְתּוֹ לְפַנּוֹתָן, וּמִשּׁוּם הָכִי חַיְצֵי, דְּכָל הֵיכָא דְאֵין הַתֶּבֶן וְהַגְּרוֹגָרוֹת סוֹתְמִים הַכֹּל, כְּגוֹן הָכָא דְאִיכָּא מְקוֹם קֻפָּה וְחָבִית, אִי לֹא מְבַטֵּל לְהוּ לֹא חַיְצֵי:",
     "englishDH": "טהורים",
     "englishBody": "that the vessels are like they are not, and the dried figs and straw protect, and this is what will be with the dried figs that decayed and are not appropriate for eating, and similarly, decayed straw which is not appropriate for the eating b cattle and he nullifies them, and it is not his intention to remove them. And because of this, they interpose, for all where the straw and the dried figs close up everything, as for example here where there is a place for a wine jug or a basket, if he doesn’t nullify them, they do not interpose."
   },
@@ -2535,8 +2535,8 @@
     "mishnaSegment": 2,
     "chunkIndex": 11,
     "status": "succeeded",
-    "hebrewDH": "אִם יָכוֹל הַטִּיחַ לַעֲמֹד בִּפְנֵי עַצְמוֹ טָה��ֹר",
-    "hebrewBody": "<b>אִם יָכוֹל הַטִּיחַ לַעֲמֹד בִּפְנֵי עַצְמוֹ טָה��ֹר.</b> שֶׁהַטִּיחַ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
+    "hebrewDH": "אִם יָכוֹל הַטִּיחַ לַעֲמֹד בִּפְנֵי עַצְמוֹ טָהוֹר",
+    "hebrewBody": "<b>אִם יָכוֹל הַטִּיחַ לַעֲמֹד בִּפְנֵי עַצְמוֹ טָהוֹר.</b> שֶׁהַטִּיחַ חוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
     "englishDH": "אם יכול הטיח לעמוד בפני עצמו טהור",
     "englishBody": "that the plaster interposes in the face of the defilement."
   },
@@ -2591,7 +2591,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "טָהוֹר",
-    "hebrewBody": "<b>טָהוֹר.</b> דְּלָאו כְּטֻמְאָה רְצוּצָה חֲשִׁי��ָה, וְאֵינָהּ בּוֹקַעַת וְעוֹלָה, דְּהָא חָשְׁבִינַן לַהּ כְּמֻנַּחַת בָּאֹהֶל:",
+    "hebrewBody": "<b>טָהוֹר.</b> דְּלָאו כְּטֻמְאָה רְצוּצָה חֲשִׁיבָה, וְאֵינָהּ בּוֹקַעַת וְעוֹלָה, דְּהָא חָשְׁבִינַן לַהּ כְּמֻנַּחַת בָּאֹהֶל:",
     "englishDH": "",
     "englishBody": "he is pure, for it is not considered like pressed ritual impurity/טומאה רצוצה, and it doesn’t break through and ascend, for we consider it as it is lying/placed in the tent."
   },
@@ -2625,7 +2625,7 @@
     "status": "succeeded",
     "hebrewDH": "רַבִּי מֵאִיר מְטַמֵּא",
     "hebrewBody": "<b>רַבִּי מֵאִיר מְטַמֵּא.</b> דְּשָׁדִינַן לֵיהּ לַכֹּתֶל בָּתַר בַּיִת וּבָתַר אֲוִיר לְחֻמְרָא:",
-    "englishDH": "רבי מאיר מטמ��",
+    "englishDH": "רבי מאיר מטמא",
     "englishBody": "that we cast it to the wall after the house and after the airspace as a stringency."
   },
   {
@@ -2723,7 +2723,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "רוֹאִים אֶת הַטֻּמְאָה כְּאִלּוּ הִיא אֹטֶם",
-    "hebrewBody": "<b>רוֹאִים אֶת הַטֻּמְאָה כְּאִלּוּ הִיא אֹטֶם.</b> וְאֵין י��ֹצְאָה הַטֻּמְאָה לַבַּיִת אֶלָּא בּוֹקַעַת וְעוֹלָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יז\"></i>:",
+    "hebrewBody": "<b>רוֹאִים אֶת הַטֻּמְאָה כְּאִלּוּ הִיא אֹטֶם.</b> וְאֵין יוֹצְאָה הַטֻּמְאָה לַבַּיִת אֶלָּא בּוֹקַעַת וְעוֹלָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יז\"></i>:",
     "englishDH": "רואים את הטומאה כאילו היא אוטם (we regard the Levitical uncleanness",
     "englishBody": "between the rafters – as if it was locked up/an obstruction) – and the defilement does not descend to the house but rather bursts through and ascends/rises."
   },
@@ -2899,7 +2899,7 @@
     "chunkIndex": 9,
     "status": "succeeded",
     "hebrewDH": "וְרוֹאִין אֶת הַפַּרְדַּסְקִין כְּאִלּוּ הֵן אֹטֶם",
-    "hebrewBody": "<b>וְרוֹאִין אֶת הַפַּרְדַּסְקִין כְּאִלּוּ הֵן אֹטֶם.</b> כְּלוֹמַר אִם הַדֶּלֶת נָעוּל וְלֹא נִפְתָּח רוֹאִין אוֹתָן כְּאִלּוּ אֵין שָׁם חָלָל כְּלָל, וְאִם טֻמְאָה תַחְתֵּיהֶן נִדּוֹן הַכֹּתֶל מֶח��צָה עַל מֶחֱצָה, כְּכָל הָנֵי דִּתְנַן לְעֵיל מֵחֶצְיוֹ וְלִפְנִים הַבַּיִת טָמֵא מֵחֶצְיוֹ וּלְחוּץ הַבַּיִת טָהוֹר:",
+    "hebrewBody": "<b>וְרוֹאִין אֶת הַפַּרְדַּסְקִין כְּאִלּוּ הֵן אֹטֶם.</b> כְּלוֹמַר אִם הַדֶּלֶת נָעוּל וְלֹא נִפְתָּח רוֹאִין אוֹתָן כְּאִלּוּ אֵין שָׁם חָלָל כְּלָל, וְאִם טֻמְאָה תַחְתֵּיהֶן נִדּוֹן הַכֹּתֶל מֶחֱצָה עַל מֶחֱצָה, כְּכָל הָנֵי דִּתְנַן לְעֵיל מֵחֶצְיוֹ וְלִפְנִים הַבַּיִת טָמֵא מֵחֶצְיוֹ וּלְחוּץ הַבַּיִת טָהוֹר:",
     "englishDH": "ורואין את הפרדסקין כאילו הן אוטם",
     "englishBody": "that is to say, if the door is locked and it is not opened, we view it as if there is no cavity there at all, but if the defilement is underneath them, the wall is judged half by half, like all of these that are taught about in the Mishnah above (i.e., in the previous Mishnayot of this chapter), from its middle and inwards, the house is impure; from its middle and outward, the house is pure."
   },
@@ -3086,7 +3086,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "כַּחֲצִי זַיִת מִתּוֹכוֹ וְכַחֲצִי זַיִת מֵאֲחוֹרָיו",
-    "hebrewBody": "<b>כַּחֲצִי זַיִת מִתּוֹכוֹ וְכַחֲצִי זַיִת מֵאֲחוֹרָיו.</b> הָאֹהֶל טָמֵא מִמַּה נַּפְשָׁךְ טֻמְאַת שִׁבְעָה, שֶׁמִּצְטָרֵף חֲצִי זַיִת שֶׁבְּתוֹכוֹ עִם הַחֲצִי זַיִת שֶׁבַּאֲחוֹרָיו. אֲבָל הַנּוֹגֵעַ בֵּין מִתּוֹכוֹ בֵּין מֵאֲחוֹרָיו אֵין בּוֹ אֶלָּא טֻמְאַת עֶרֶב, דְּכֵיוָן דְּלֵיכָּא כַּזַּיִת בְּמָקוֹם אֶחָד אִי אֶפְשָׁר לְכָ�� צַד לֵחָשֵׁב אֶלָּא כְּכֵלִים בְּכֵלִים, הִלְכָּךְ הַנּוֹגֵעַ טָמֵא טֻמְאַת עֶרֶב:",
+    "hebrewBody": "<b>כַּחֲצִי זַיִת מִתּוֹכוֹ וְכַחֲצִי זַיִת מֵאֲחוֹרָיו.</b> הָאֹהֶל טָמֵא מִמַּה נַּפְשָׁךְ טֻמְאַת שִׁבְעָה, שֶׁמִּצְטָרֵף חֲצִי זַיִת שֶׁבְּתוֹכוֹ עִם הַחֲצִי זַיִת שֶׁבַּאֲחוֹרָיו. אֲבָל הַנּוֹגֵעַ בֵּין מִתּוֹכוֹ בֵּין מֵאֲחוֹרָיו אֵין בּוֹ אֶלָּא טֻמְאַת עֶרֶב, דְּכֵיוָן דְּלֵיכָּא כַּזַּיִת בְּמָקוֹם אֶחָד אִי אֶפְשָׁר לְכָל צַד לֵחָשֵׁב אֶלָּא כְּכֵלִים בְּכֵלִים, הִלְכָּךְ הַנּוֹגֵעַ טָמֵא טֻמְאַת עֶרֶב:",
     "englishDH": "כחצי זית מתוכו וכחצי זית מאחוריו",
     "englishBody": "Whichever way you turn, the tent is impure a defilement of seven days, for the half of an olive’s bulk that is inside combines with a half of an olive’s bulk from the outside. But a person who comes in contact/touches whether from the inside or from the outside, he has naught other than ritual impurity until nightfall, for since there isn’t an olive’s bulk in one place, it is impossible for each side to be considered other than vessels [coming into contact] with unclean vessels, therefore, the person who comes in contact is impure until nightfall."
   },
@@ -3164,7 +3164,7 @@
     "status": "succeeded",
     "hebrewDH": "מְרֻדָּד עַל אֲרֻבָּה שֶׁבֵּין בַּיִת לָעֲלִיָּה",
     "hebrewBody": "<b>מְרֻדָּד עַל אֲרֻבָּה שֶׁבֵּין בַּיִת לָעֲלִיָּה.</b> וְטֻמְאָה בַּבַּיִת:",
-    "englishDH": "מ��ודד על ארובה שבית בית לעליה",
+    "englishDH": "מרודד על ארובה שבית בית לעליה",
     "englishBody": "and the defilement is in the house."
   },
   {
@@ -3240,7 +3240,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "יַחְשֹׁב עַד שֶׁלֹּא יָמוּת הַמֵּת",
-    "hebrewBody": "<b>יַחְשֹׁב עַד שֶׁלֹּא יָמוּת הַמֵּת.</b> דְּמִשֶּׁיָּרְדָה תּוֹרַת טֻמְאָה לַפְּתָחִים בְּמִיתַת הַמֵּת שׁוּב אֵינָהּ עוֹלָה מֵהֶן בְּמַחֲשָׁבָ�� אֶלָּא עַל יְדֵי מַעֲשֶׂה כְגוֹן נִפְתַּח:",
+    "hebrewBody": "<b>יַחְשֹׁב עַד שֶׁלֹּא יָמוּת הַמֵּת.</b> דְּמִשֶּׁיָּרְדָה תּוֹרַת טֻמְאָה לַפְּתָחִים בְּמִיתַת הַמֵּת שׁוּב אֵינָהּ עוֹלָה מֵהֶן בְּמַחֲשָׁבָה אֶלָּא עַל יְדֵי מַעֲשֶׂה כְגוֹן נִפְתַּח:",
     "englishDH": "יחשוב עד שלא ימות המת",
     "englishBody": "that from when the designation of defilement descended to the openings through the death of the corpse, it further does not ascend from them through intention but rather through action, such as when it is opened."
   },
@@ -3272,11 +3272,10 @@
     "mishnaSegment": 3,
     "chunkIndex": 8,
     "status": "succeeded",
-    "hebrewDH": "סתום",
+    "hebrewDH": "",
     "hebrewBody": "",
     "englishDH": "סתום",
-    "englishBody": "with stones.",
-    "hebrew_dh": "סתום"
+    "englishBody": "with stones."
   },
   {
     "tractate": "Oholot",
@@ -3351,7 +3350,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "אֵין לַנְּפָלִים פְּתִיחַת הַקֶּבֶר וֽכוּ'",
-    "hebrewBody": "<b>אֵין לַנְּפָלִים פְּתִיחַת הַקֶּבֶר וֽכוּ'.</b> סִיּוּמָא דְמִלְּתָא דְרַבִּי יְהוּדָה הִיא. וְהָכִי קָאָמַר, הָא דְַאֲמַרַן שֶׁמִּשֶּׁנִּפְתַּח הַקֶּבֶר אֵין פְּנַאי לְהַלֵּךְ לֹא אֲמַרַן אֶלָּא בְּנֵפֶל שֶׁעִגֵּל רֹאשׁ כַּפִּיקָה, כְּלוֹמַר שֶׁיֵּשׁ לוֹ עִגּו��ל רֹאשׁ גָּדוֹל כַּפֶּלֶךְ הַזֶּה שֶׁהַנָּשִׁים טוֹוֹת בּוֹ הַחוּט שֶׁל שְׁתִי, אֲבָל אִם לֹא הָיָה לַנֵּפֶל עִגּוּל רֹאשׁ כְּפִיקָה אֶלָּא קָטָן מִזֶּה, אַף עַל פִּי שֶׁנִּפְתַּח הַקֶּבֶר וְיָצָא רֹאשׁ הַוָּלָד לַחוּץ, יֵשׁ לָהּ פְּנַאי לְהַלֵּךְ וְחָיְשִׁינַן שֶׁמָּא יָצָא רֹאשׁוֹ מִן הַבַּיִת הָרִאשׁוֹן. וַהֲלָכָה כְּרַבִּי יְהוּדָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i>:",
+    "hebrewBody": "<b>אֵין לַנְּפָלִים פְּתִיחַת הַקֶּבֶר וֽכוּ'.</b> סִיּוּמָא דְמִלְּתָא דְרַבִּי יְהוּדָה הִיא. וְהָכִי קָאָמַר, הָא דְַאֲמַרַן שֶׁמִּשֶּׁנִּפְתַּח הַקֶּבֶר אֵין פְּנַאי לְהַלֵּךְ לֹא אֲמַרַן אֶלָּא בְּנֵפֶל שֶׁעִגֵּל רֹאשׁ כַּפִּיקָה, כְּלוֹמַר שֶׁיֵּשׁ לוֹ עִגּוּל רֹאשׁ גָּדוֹל כַּפֶּלֶךְ הַזֶּה שֶׁהַנָּשִׁים טוֹוֹת בּוֹ הַחוּט שֶׁל שְׁתִי, אֲבָל אִם לֹא הָיָה לַנֵּפֶל עִגּוּל רֹאשׁ כְּפִיקָה אֶלָּא קָטָן מִזֶּה, אַף עַל פִּי שֶׁנִּפְתַּח הַקֶּבֶר וְיָצָא רֹאשׁ הַוָּלָד לַחוּץ, יֵשׁ לָהּ פְּנַאי לְהַלֵּךְ וְחָיְשִׁינַן שֶׁמָּא יָצָא רֹאשׁוֹ מִן הַבַּיִת הָרִאשׁוֹן. וַהֲלָכָה כְּרַבִּי יְהוּדָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i>:",
     "englishDH": "אין לנפלים פתיחת הקבר וכו'",
     "englishBody": "this is the conclusion of the matter of Rabbi Yehuda. And this is what he said: that which we said that when the womb opened, there is no time to walk we didn’t say this other than regarding a non-viable birth until the fetus is (on leaving the vagina) forms a round head like a coil, meaning to say that he has a large round head like this spindle that the women sew on it a thread of warp/longitudinal direction, but if the non-viable birth/fetus did not have a round head like a coil but rather smaller than this, even though the womb was opened and the head of the fetus exited outside, she has time to walk and we are concerned lest his head came out from the first house. And the Halakha is according to Rabbi Yehuda."
   },
@@ -3395,7 +3394,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "בְּשָׁפִיר אֶחָד טָמֵא",
-    "hebrewBody": "<b>בְּשָׁפִיר אֶחָד טָמֵא.</b> כְּלוֹמַר אִם יָצְאוּ שְׁנֵיהֶם כְּעֵין שָׁפִ��ר אֶחָד<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טז\"></i>, שֶׁיָּצְאוּ בְּבַת אַחַת, טָמֵא. שָׁפִיר, שִׁלְיָא שֶׁהַוָּלָד נָתוּן בָּהּ:",
+    "hebrewBody": "<b>בְּשָׁפִיר אֶחָד טָמֵא.</b> כְּלוֹמַר אִם יָצְאוּ שְׁנֵיהֶם כְּעֵין שָׁפִיר אֶחָד<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טז\"></i>, שֶׁיָּצְאוּ בְּבַת אַחַת, טָמֵא. שָׁפִיר, שִׁלְיָא שֶׁהַוָּלָד נָתוּן בָּהּ:",
     "englishDH": "בשפיר אחד טמא",
     "englishBody": "meaning to say, if both of them came out similar to one membrane (i.e., sack of a fetus), that they came out at the same time, it is impure. שפיר/sack of a fetus is the placenta that the fetus is placed on."
   },
@@ -3571,7 +3570,7 @@
     "chunkIndex": 12,
     "status": "succeeded",
     "hebrewDH": "שֶׁהֵן עֲשׂוּיִין אֹהָלִים",
-    "hebrewBody": "<b>שֶׁהֵן עֲשׂוּיִין אֹהָלִים.</b> נְטוּיִין כְּעֵין אֹהֶל. וְאַף עַל גַּב דִּירִיעָה וּסְקוֹרְטְיָא ��ּקְטָבֹלְיָא וְסָדִין וּמַפָּץ וּמַחֲצֶלֶת כֵּלִים נִינְהוּ וּמְקַבְּלֵי טֻמְאָה, מִכָּל מָקוֹם כְּשֶׁהֵן נְטוּיִין כְּאֹהָלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> חוֹצְצִים בִּפְנֵי טֻמְאָה, דְּאֹהֶל אַף עַל גַּב דִּמְקַבֵּל טֻמְאָה חוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
+    "hebrewBody": "<b>שֶׁהֵן עֲשׂוּיִין אֹהָלִים.</b> נְטוּיִין כְּעֵין אֹהֶל. וְאַף עַל גַּב דִּירִיעָה וּסְקוֹרְטְיָא וּקְטָבֹלְיָא וְסָדִין וּמַפָּץ וּמַחֲצֶלֶת כֵּלִים נִינְהוּ וּמְקַבְּלֵי טֻמְאָה, מִכָּל מָקוֹם כְּשֶׁהֵן נְטוּיִין כְּאֹהָלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> חוֹצְצִים בִּפְנֵי טֻמְאָה, דְּאֹהֶל אַף עַל גַּב דִּמְקַבֵּל טֻמְאָה חוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
     "englishDH": "שהן עשויין אהלים",
     "englishBody": "hanging over similar to a tent. And the leather-bed sheet/סקורטיא and the קטבליא/hide used as a spread and the sheet and the matting and the mat are vessels and susceptible to receive ritual defilement, anyway when they are hanging over like tents they interpose before the defilement, for a tent even though it receives defilement interposes in front of the defilement."
   },
@@ -3625,8 +3624,8 @@
     "mishnaSegment": 1,
     "chunkIndex": 17,
     "status": "succeeded",
-    "hebrewDH": "הָאֵירוּס וְהַקִּסּוֹם וּדְל��עַת יְוָנִית וְיַרְקוֹת חֲמוֹרִים",
-    "hebrewBody": "<b>הָאֵירוּס וְהַקִּסּוֹם וּדְל��עַת יְוָנִית וְיַרְקוֹת חֲמוֹרִים.</b> כָּל אֵלּוּ מִינֵי יְרָקוֹת שֶׁעָלִים שֶׁלָּהֶן רְחָבִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ה\"></i>:",
+    "hebrewDH": "הָאֵירוּס וְהַקִּסּוֹם וּדְלַעַת יְוָנִית וְיַרְקוֹת חֲמוֹרִים",
+    "hebrewBody": "<b>הָאֵירוּס וְהַקִּסּוֹם וּדְלַעַת יְוָנִית וְיַרְקוֹת חֲמוֹרִים.</b> כָּל אֵלּוּ מִינֵי יְרָקוֹת שֶׁעָלִים שֶׁלָּהֶן רְחָבִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ה\"></i>:",
     "englishDH": "האירוס והקיסום ודלעת יונית וירקת חמורים (the lily with an aromatic root, the ivy, the Greek gourd and the ass",
     "englishBody": "herbs) – all these are kinds of vegetables whose leaves are wide."
   },
@@ -3824,7 +3823,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "וְהַסְּרִיגוֹת שֶׁבַּחֲלוֹנוֹת",
-    "hebrewBody": "<b>וְהַסְּרִיגוֹת שֶׁבַּחֲלוֹנוֹת.</b> סְבָכוֹת שֶׁעוֹשִׂים בַּחַלּוֹנוֹת, חוֹצְצִים, שֶׁאֵין הַטֻּמְאָה עוֹבֶרֶת לְצַד אַחֵר. ו��בִלְבַד שֶׁלֹּא יִהְיֶה בְכֻלָּן נֶקֶב כְּפוֹתֵחַ טֶפַח, שֶׁנֶּקֶב פּוֹתֵחַ טֶפַח מֵבִיא אֶת הַטֻּמְאָה:",
+    "hebrewBody": "<b>וְהַסְּרִיגוֹת שֶׁבַּחֲלוֹנוֹת.</b> סְבָכוֹת שֶׁעוֹשִׂים בַּחַלּוֹנוֹת, חוֹצְצִים, שֶׁאֵין הַטֻּמְאָה עוֹבֶרֶת לְצַד אַחֵר. וּבִלְבַד שֶׁלֹּא יִהְיֶה בְכֻלָּן נֶקֶב כְּפוֹתֵחַ טֶפַח, שֶׁנֶּקֶב פּוֹתֵחַ טֶפַח מֵבִיא אֶת הַטֻּמְאָה:",
     "englishDH": "והסריגים שבחלונות (and the window lattices)",
     "englishBody": "network/matting that they make in the windows, interposes, for the defilement does not pass to one side. And as long as there will not be in all of them an incision like is open to a handbreadth, for an incision/hole that is open to a handbreadth brings in the defilement."
   },
@@ -3879,7 +3878,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "וְהַמֶּלַח",
-    "hebrewBody": "<b>וְהַמֶּלַח.</b> כָּל הָנֵי אֵין מְבִיאִים וְלֹא חוֹצְצִים. לְפִי שֶׁהֵ�� נִמּוֹחִים וְאֵינָם מִתְקַיְּמִים:",
+    "hebrewBody": "<b>וְהַמֶּלַח.</b> כָּל הָנֵי אֵין מְבִיאִים וְלֹא חוֹצְצִים. לְפִי שֶׁהֵן נִמּוֹחִים וְאֵינָם מִתְקַיְּמִים:",
     "englishDH": "והמלח",
     "englishBody": "all of these they don’t bring and they don’t interpose. Because they melt and do not endure."
   },
@@ -3934,7 +3933,7 @@
     "chunkIndex": 10,
     "status": "succeeded",
     "hebrewDH": "הַבַּיִת שֶׁבַּסְּפִינָה",
-    "hebrewBody": "<b>הַבַּיִת שֶׁבַּסְּפִינָה.</b> כְּגוֹן שֶׁהַבַּיִת בְּרֹאשׁ הַסְּפִינָה וּמַא��הֶלֶת עַל הַכֵּלִים שֶׁבַּסְּפִינָה וְעַל הַמֵּת שֶׁבַּיָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יד\"></i> בְּשָׁעָה שֶׁהִיא מְהַלֶּכֶת. פֵּרוּשׁ אַחֵר, הַבַּיִת שֶׁבַּסְּפִינָה וְאֵינוֹ יָכוֹל לַעֲמֹד בְּרוּחַ מְצוּיָה, אֲפִלּוּ הֶאֱהִיל עַל הַמֵּת וְהַכֵּלִים שֶׁבַּסְּפִינָה אֵינוֹ מֵבִיא אֶת הַטֻּמְאָה, דְּלָא חֲשִׁיב אֹהֶל. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewBody": "<b>הַבַּיִת שֶׁבַּסְּפִינָה.</b> כְּגוֹן שֶׁהַבַּיִת בְּרֹאשׁ הַסְּפִינָה וּמַאֲהֶלֶת עַל הַכֵּלִים שֶׁבַּסְּפִינָה וְעַל הַמֵּת שֶׁבַּיָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יד\"></i> בְּשָׁעָה שֶׁהִיא מְהַלֶּכֶת. פֵּרוּשׁ אַחֵר, הַבַּיִת שֶׁבַּסְּפִינָה וְאֵינוֹ יָכוֹל לַעֲמֹד בְּרוּחַ מְצוּיָה, אֲפִלּוּ הֶאֱהִיל עַל הַמֵּת וְהַכֵּלִים שֶׁבַּסְּפִינָה אֵינוֹ מֵבִיא אֶת הַטֻּמְאָה, דְּלָא חֲשִׁיב אֹהֶל. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "הבית שבספינה",
     "englishBody": "as for example, that the house at the top of a ship and it overshadows on the vessels that are on the ship and on the corpse that is in the sea at the time that it is travelling. Another explanation, the house that is on the ship and it is not able to withstand the wind that is found, and even if it overshadowed on the corpse and the vessels that are on the ship do not bring the defilement, and it is not considered a tent. But the Halakha is not according to Rabbi Yossi."
   },
@@ -4022,7 +4021,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "תַּחְתֶּיהָ וְגַבָּהּ טָמֵא",
-    "hebrewBody": "<b>תַּחְתֶּיהָ וְגַבָּהּ טָמֵא.</b> אֲבָל מַה שֶּׁבְּתוֹכָהּ טָהוֹר. דְּאַף עַל פִּי שֶׁהַכַּוֶּרֶת מַצֶּלֶת עַל ��ַה שֶּׁבְּתוֹכָהּ, אֵינָהּ מַצֶּלֶת עַל מַה שֶּׁתַּחְתֶּיהָ וְגַבָּהּ כְּנֶגֶד הַזַּיִת שֶׁל טֻמְאָה. דְּעַל מַה שֶּׁבְּתוֹכָהּ דִּין הוּא שֶׁתַּצִּיל, דַּאֲפִלּוּ מֻנַּחַת בְּאֹהֶל הַמֵּת מַצֶּלֶת בְּצָמִיד פָּתִיל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i>, כֵּיוָן שֶׁאֵינָהּ מְקַבֶּלֶת טֻמְאָה, אֲבָל מַה שֶּׁתַּחְתֶּיהָ וְשֶׁעַל גַּבָּהּ אֵינָהּ מַצֶּלֶת כֵּיוָן דִּכְלִי הִיא, כְּדִתְנַן לְעֵיל פֶּרֶק ו'‏<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i> אָדָם וְכֵלִים נַעֲשִׂים אֹהָלִים לְטַמֵּא אֲבָל לֹא לְטַהֵר:",
+    "hebrewBody": "<b>תַּחְתֶּיהָ וְגַבָּהּ טָמֵא.</b> אֲבָל מַה שֶּׁבְּתוֹכָהּ טָהוֹר. דְּאַף עַל פִּי שֶׁהַכַּוֶּרֶת מַצֶּלֶת עַל מַה שֶּׁבְּתוֹכָהּ, אֵינָהּ מַצֶּלֶת עַל מַה שֶּׁתַּחְתֶּיהָ וְגַבָּהּ כְּנֶגֶד הַזַּיִת שֶׁל טֻמְאָה. דְּעַל מַה שֶּׁבְּתוֹכָהּ דִּין הוּא שֶׁתַּצִּיל, דַּאֲפִלּוּ מֻנַּחַת בְּאֹהֶל הַמֵּת מַצֶּלֶת בְּצָמִיד פָּתִיל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i>, כֵּיוָן שֶׁאֵינָהּ מְקַבֶּלֶת טֻמְאָה, אֲבָל מַה שֶּׁתַּחְתֶּיהָ וְשֶׁעַל גַּבָּהּ אֵינָהּ מַצֶּלֶת כֵּיוָן דִּכְלִי הִיא, כְּדִתְנַן לְעֵיל פֶּרֶק ו'‏<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i> אָדָם וְכֵלִים נַעֲשִׂים אֹהָלִים לְטַמֵּא אֲבָל לֹא לְטַהֵר:",
     "englishDH": "תחתיה וגבה טמא",
     "englishBody": "but what is within it is ritually pure. For even though the hive protects over what is within it, it does not protect on what is underneath it or on top of it opposite the olive’s bulk of defilement, for on what is within it, it is the law that it protects, for even if it is placed in the tent of a corpse it protects with a tightly-sealed cover/airtight lid, since it is not susceptible to receive ritual defilement, but what is underneath it and on its back it does not protect since it is a vessel, as is taught in the Mishnah above in Chapter 6 {Mishnah 1]: “Humans and vessels are made into tents to defile, but not to purify.”"
   },
@@ -4033,7 +4032,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "וְכֹל שֶׁאֵינוֹ כְנֶגֶד הַזַּיִת תּוֹכָהּ וְהַבַּיִת טָהוֹר",
-    "hebrewBody": "<b>וְכֹל שֶׁאֵינוֹ כְנֶגֶד הַזַּיִת תּוֹכָהּ וְהַבַּיִת טָהוֹר.</b> הָכִי קָאָמַר, כֵּלִים שֶׁתַּחְתֶּיהָ וְגַבָּהּ שֶׁאֵינָן כְּנֶגֶד הַזַּיִת שֶׁל טֻמְאָה, וְתוֹכָהּ כְּלוֹמַר כֵּלִים שֶׁבְּתוֹכָהּ וַאֲפִלּוּ הֵן כְּנֶגֶד הַזַּיִת, ��ְכֵלִים נַמִּי שֶׁבַּבַּיִת, הַכֹּל טָהוֹר:",
+    "hebrewBody": "<b>וְכֹל שֶׁאֵינוֹ כְנֶגֶד הַזַּיִת תּוֹכָהּ וְהַבַּיִת טָהוֹר.</b> הָכִי קָאָמַר, כֵּלִים שֶׁתַּחְתֶּיהָ וְגַבָּהּ שֶׁאֵינָן כְּנֶגֶד הַזַּיִת שֶׁל טֻמְאָה, וְתוֹכָהּ כְּלוֹמַר כֵּלִים שֶׁבְּתוֹכָהּ וַאֲפִלּוּ הֵן כְּנֶגֶד הַזַּיִת, וְכֵלִים נַמִּי שֶׁבַּבַּיִת, הַכֹּל טָהוֹר:",
     "englishDH": "וכל שאינו כנגד הזית תוכה והבית טהור",
     "englishBody": "this is what he said: vessels that are underneath it and on top of it that are not opposite the olive’s bulk of defilement, and within it, meaning to say, vessels that are within it and even if hey are opposite the olive’s bulk [of defilement], and vessels also that are in the house, everything is ritually pure."
   },
@@ -4055,7 +4054,7 @@
     "chunkIndex": 8,
     "status": "succeeded",
     "hebrewDH": "בְּתוֹכָהּ הַכֹּל טָמֵא",
-    "hebrewBody": "<b>בְּתוֹכָהּ הַכֹּל טָמֵא.</b> אִם הַכַּזַּיִת בְּתוֹךְ הַכַּוֶּרֶת, הַכֹּל טָמֵא. דִּבְכַוֶּרֶת שֶׁהִיא נְקוּבָה מִן הַדְּפָנוֹת בְּפוֹתֵחַ טֶפַח עָסְקִינַן, כִּדְבָעִינַן לְמֵימַר לְקַמָּן [מִשְׁנָה ג'], אֶלָּא שֶׁהַנְּקָבִים פְּקוּקִים בְּקַשׁ וְאֵין הַסְּתִימָה מְהֻדֶּקֶת, וְדֶרֶךְ הַנְּקָבִים יוֹצְאָה הַטֻּמְאָה לַבַּיִת כֵּיוָן דְּלֹא מִהַדְּקֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>, וַאֲפִלּוּ כֵּלִים שֶׁתַּחְתֶּיהָ וְשֶׁעַל גַּבָּהּ מִבַּחוּץ טְמֵאִים, דְּכֵיוָן שֶׁהַזַּיִת בְּתוֹ��ָהּ רוֹאִין אוֹתָהּ כְּאִלּוּ הִיא מְלֵאָה טֻמְאָה, וְאֵין כְּלִי מַצִּיל עַל מַה שֶּׁתַּחְתָּיו וְעַל גַּבָּיו. אֲבָל כְּשֶׁהַטֻּמְאָה בַּבַּיִת, אֲמַרַן לְעֵיל דְּאֵין טָמֵא אֶלָּא הַבַּיִת, שֶׁאֵין הַטֻּמְאָה נִכְנֶסֶת בַּכַּוֶּרֶת דֶּרֶךְ נְקָבִים אַף עַל פִּי שֶׁיֵּשׁ בָּהֶן פּוֹתֵחַ טֶפַח, הוֹאִיל וְהֵן פְּקוּקִים, וְדֶרֶךְ פִּיהָ אֵינָהּ נִכְנֶסֶת שֶׁהֲרֵי פִּיהָ לַחוּץ:",
+    "hebrewBody": "<b>בְּתוֹכָהּ הַכֹּל טָמֵא.</b> אִם הַכַּזַּיִת בְּתוֹךְ הַכַּוֶּרֶת, הַכֹּל טָמֵא. דִּבְכַוֶּרֶת שֶׁהִיא נְקוּבָה מִן הַדְּפָנוֹת בְּפוֹתֵחַ טֶפַח עָסְקִינַן, כִּדְבָעִינַן לְמֵימַר לְקַמָּן [מִשְׁנָה ג'], אֶלָּא שֶׁהַנְּקָבִים פְּקוּקִים בְּקַשׁ וְאֵין הַסְּתִימָה מְהֻדֶּקֶת, וְדֶרֶךְ הַנְּקָבִים יוֹצְאָה הַטֻּמְאָה לַבַּיִת כֵּיוָן דְּלֹא מִהַדְּקֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>, וַאֲפִלּוּ כֵּלִים שֶׁתַּחְתֶּיהָ וְשֶׁעַל גַּבָּהּ מִבַּחוּץ טְמֵאִים, דְּכֵיוָן שֶׁהַזַּיִת בְּתוֹכָהּ רוֹאִין אוֹתָהּ כְּאִלּוּ הִיא מְלֵאָה טֻמְאָה, וְאֵין כְּלִי מַצִּיל עַל מַה שֶּׁתַּחְתָּיו וְעַל גַּבָּיו. אֲבָל כְּשֶׁהַטֻּמְאָה בַּבַּיִת, אֲמַרַן לְעֵיל דְּאֵין טָמֵא אֶלָּא הַבַּיִת, שֶׁאֵין הַטֻּמְאָה נִכְנֶסֶת בַּכַּוֶּרֶת דֶּרֶךְ נְקָבִים אַף עַל פִּי שֶׁיֵּשׁ בָּהֶן פּוֹתֵחַ טֶפַח, הוֹאִיל וְהֵן פְּקוּקִים, וְדֶרֶךְ פִּיהָ אֵינָהּ נִכְנֶסֶת שֶׁהֲרֵי פִּיהָ לַחוּץ:",
     "englishDH": "בתוכה הכל טמא",
     "englishBody": "if the olive’s bulk [of defilement] is within the hive, everything is ritually defiled, for we are dealing with a hive which is perforated from the walls with an opening of a handbreadth, as we are required to state further on [Mishnah 3] but rather that the incisions/holes are stopped up with straw, but the closing is not fastened, and it is the manner of the holes/incisions that the defilement goes out to the house since they are not fastened, and even vessels that are under it and on top of from the outside are ritually impure, for since the olive’s bulk [of defilement] we see it as is if it is filled with defilement, and a vessel cannot protect what is underneath it or on top of it. But when the defilement is in the house, we stated above [in this Mishnah] that there is no defilement other than the house, for the defilement does not enter in the hive through the incisions/holes even though they have an opening of a handbreadth, for since they are stuffed up, but it (i.e., the defilement) does not enter through its mouth for its mouth is towards the outside."
   },
@@ -4374,7 +4373,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "בֵּין אַחַת בֵּין שְׁתָּיִם",
-    "hebrewBody": "<b>בֵּין אַחַת בֵּין שְׁתָּיִם.</b> זוֹ עַל זוֹ וְאֵין בֵּין פִּי הַשְּׁנִיָּה ��ַקּוֹרוֹת פּוֹתֵחַ טֶפַח, וְכֵן אֵין בֵּין שׁוּלֵי הַשְּׁנִיָּה לְפִיהָ שֶׁל רִאשׁוֹנָה פּוֹתֵחַ טֶפַח:",
+    "hebrewBody": "<b>בֵּין אַחַת בֵּין שְׁתָּיִם.</b> זוֹ עַל זוֹ וְאֵין בֵּין פִּי הַשְּׁנִיָּה לַקּוֹרוֹת פּוֹתֵחַ טֶפַח, וְכֵן אֵין בֵּין שׁוּלֵי הַשְּׁנִיָּה לְפִיהָ שֶׁל רִאשׁוֹנָה פּוֹתֵחַ טֶפַח:",
     "englishDH": "בין אחת בין שתים",
     "englishBody": "this over that and there isn’t between the second opening to the beams an opening of a handbreadth, and similarly, there isn’t between the second rim and its mouth of the first an opening of a handbreadth."
   },
@@ -4506,7 +4505,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "הַכֹּל טָמֵא",
-    "hebrewBody": "<b>הַכֹּל טָמֵא.</b> וְאֵין הַכִּסּוּי חָשׁוּב לְהַפְסִיק בֵּין אֲוִיר תּוֹכָהּ לָאֲוִיר שֶׁלְּמַעְלָה, דְּלֹא דָמֵי כְלָל לְמֻטָּה עַל צִדָּהּ. וְדַוְקָא דִמְכֻסָּה בִכְפִישָׁה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"לב\"></i> אוֹ בִשְׁאָר כְּלִי אַף עַל פִּי שֶׁאֵינוֹ מְקַבֵּל טֻמְאָה, אֲבָל מְכֻסָּה בְנֶסֶר, אַף עַל פִּי שֶׁטֻּמְאָה עַל גַּבָּהּ אֵין הַטֻּמְאָה בּוֹקַעַת אֶת הַנֶּסֶר, כְּדִתְנַן לְעֵיל פֶּרֶק ה'‏ [מִשְׁנָה ו'] גַּבֵּי כַוֶּרֶת שֶׁהִיא בְּתו��ךְ הַבַּיִת:",
+    "hebrewBody": "<b>הַכֹּל טָמֵא.</b> וְאֵין הַכִּסּוּי חָשׁוּב לְהַפְסִיק בֵּין אֲוִיר תּוֹכָהּ לָאֲוִיר שֶׁלְּמַעְלָה, דְּלֹא דָמֵי כְלָל לְמֻטָּה עַל צִדָּהּ. וְדַוְקָא דִמְכֻסָּה בִכְפִישָׁה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"לב\"></i> אוֹ בִשְׁאָר כְּלִי אַף עַל פִּי שֶׁאֵינוֹ מְקַבֵּל טֻמְאָה, אֲבָל מְכֻסָּה בְנֶסֶר, אַף עַל פִּי שֶׁטֻּמְאָה עַל גַּבָּהּ אֵין הַטֻּמְאָה בּוֹקַעַת אֶת הַנֶּסֶר, כְּדִתְנַן לְעֵיל פֶּרֶק ה'‏ [מִשְׁנָה ו'] גַּבֵּי כַוֶּרֶת שֶׁהִיא בְּתוֹךְ הַבַּיִת:",
     "englishDH": "הכל טמא",
     "englishBody": "and the covering is not considered to interrupt/form a partition between the airspace within it to the airspace that is above it, and it is not similar at all to lying on its side. And specially when it is covered with an inverted vessel – divided into two vessels by the bottom between or with other vessels even though it is not susceptible to receive ritual impurity, but when it is covered by a board, even though the defilement is above it, the defilement does not break through the board, as is taught in the Mishnah above in Chapter 5 [Mishnah 6] concerning a hive which is within the house."
   },
@@ -4737,7 +4736,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "וְהֶחָבִית טְהוֹרָה",
-    "hebrewBody": "<b>וְהֶחָבִית טְהוֹרָה.</b> הַיְנוּ מַה שֶּׁבְּתוֹךְ הֶחָבִית אֲפִלּוּ כְּנֶגֶד הַזַּיִת. דְּדָפְנֵי הֶחָבִית בּוֹלְטוֹת בָּאֶמְצַע, וּכְשֶׁיֵּשׁ כַּזַּיִת תַּחַת ה��דֹּפֶן דָּמֵי דָפְנָהּ לְכַוֶּרֶת שֶׁהִיא מֻטָּה עַל צִדָּהּ דְּתוֹכָהּ טָהוֹר, לְפִי שֶׁיֵּשׁ הֶפְסֵק בֵּין אֲוִיר תּוֹכָהּ שֶׁכְּנֶגֶד הַזַּיִת לָאֲוִיר שֶׁחוּצָה לָהּ כְּנֶגֶד הַזַּיִת:",
+    "hebrewBody": "<b>וְהֶחָבִית טְהוֹרָה.</b> הַיְנוּ מַה שֶּׁבְּתוֹךְ הֶחָבִית אֲפִלּוּ כְּנֶגֶד הַזַּיִת. דְּדָפְנֵי הֶחָבִית בּוֹלְטוֹת בָּאֶמְצַע, וּכְשֶׁיֵּשׁ כַּזַּיִת תַּחַת הַדֹּפֶן דָּמֵי דָפְנָהּ לְכַוֶּרֶת שֶׁהִיא מֻטָּה עַל צִדָּהּ דְּתוֹכָהּ טָהוֹר, לְפִי שֶׁיֵּשׁ הֶפְסֵק בֵּין אֲוִיר תּוֹכָהּ שֶׁכְּנֶגֶד הַזַּיִת לָאֲוִיר שֶׁחוּצָה לָהּ כְּנֶגֶד הַזַּיִת:",
     "englishDH": "והחבית טהורה",
     "englishBody": "that is, what is within the jar, even opposite the olive’s bulk [of defilement] for the walls of the jar protrude in the middle and when there is an olive’s bulk [of defilement] under the wall, its wall is similar to the hive which is lying on its side, that is inside is pure, because there is an interruption between the airspace of the inside that is opposite the olive’s bulk [of defilement] to the airspace that is outside of opposite the olive’s bulk [of defilement]."
   },
@@ -4760,7 +4759,7 @@
     "status": "succeeded",
     "hebrewDH": "אִם יֵשׁ בַּדְּפָנוֹת פּוֹתֵחַ טֶפַח",
     "hebrewBody": "<b>אִם יֵשׁ בַּדְּפָנוֹת פּוֹתֵחַ טֶפַח.</b> שֶׁבֶּטֶן הֶחָבִית בּוֹלֵט כָּל כָּךְ לַחוּץ שֶׁיֵּשׁ שָׁם בְּמָקוֹם אֶחָד עַד כְּנֶגֶד פִּיהָ שֶׁל חָבִית טֶפַח עַל טֶפַח בְּרוּם טֶפַח:",
-    "englishDH": "אם יש בדפנות פותח טפ��",
+    "englishDH": "אם יש בדפנות פותח טפח",
     "englishBody": "that the belly of jar protrudes so much outward that there is in one place up until corresponding with the mouth of the jar a cubic handbreadth."
   },
   {
@@ -4836,7 +4835,7 @@
     "chunkIndex": 16,
     "status": "succeeded",
     "hebrewDH": "וְטֻמְאָה תַחְתֶּיהָ אוֹ בְתוֹכָהּ אוֹ עַל גַּבָּהּ, הַכֹּל טָמֵא",
-    "hebrewBody": "<b>וְטֻמְאָה תַחְתֶּיהָ אוֹ בְתוֹכָהּ אוֹ עַל גַּבָּהּ, הַכֹּל טָמֵא.</b> דְּאִי בַּת קַבּוֹלֵי טֻמְאָה הִיא וְיוֹשֶׁבֶת עַל שׁוּלֶיהָ וְטֻמְאָה תַחְתֶּיהָ אוֹ בְתוֹכָהּ אוֹ עַל גַּבָּהּ, אַף עַל פִּי שֶׁאֵין כְּלִי חֶרֶס מִטַּמֵּא מִגַּבּוֹ נִטְמֵאת כָּאן הֶחָבִית עַצְמָהּ, מִידִי דַהֲוֵי אַכֵּלִים שֶׁבְּתוֹכָהּ, מֵאַחַר שׁ��אֵינָהּ מֻקֶּפֶת צָמִיד פָּתִיל, דְּאֵין כְּלִי מַצִּיל אֲפִלּוּ עַל מַה שֶּׁבְּתוֹכוֹ אֶלָּא עִם דָּפְנוֹת אֹהָלִים בְּמָקוֹם שֶׁאֵין הֶפְסֵק מֵאֲוִיר תּוֹכוֹ לָאֲוִיר שֶׁחוּצָה לוֹ. וְהַאי תַּחְתֶּיהָ הַיְנוּ תַּחַת שׁוּלֶיהָ, דְּלֹא תָנֵי תַחַת דָּפְנָהּ מִבַּחוּץ. וְנִטְמֵאת הֶחָבִית עַצְמָהּ, וְכֵיוָן דְּחָבִית עַצְמָהּ טְמֵאָה הִיא נִטְמְאוּ כָּל כֵּלִים שֶׁבְּתוֹכָהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה, דְּאַף עַל גַּב דְּקַיְמָא לָן דְּאֵין אָדָם וְכֵלִים מִטַּמְּאִין מֵאֲוִיר כְּלִי חֶרֶס, הָכָא כָּל זְמַן שֶׁהַזַּיִת תַּחְתֶּיהָ מִטַּמְּאִין מִטַּעַם חִבּוּרִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"מד\"></i>, מֵאַחַר דְּחָבִית עַצְמָהּ טְמֵאָה. וְכֵן גְּבוֹהָה מִן הָאָרֶץ טֶפַח אֲפִלּוּ טְהוֹרָה חֲזִינַן תַּחְתֶּיהָ כְּאִלּו�� הוּא מָלֵא טֻמְאָה, וַאֲפִלּוּ טֻמְאָה עַל גַּבָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"מה\"></i>. וְהַשְׁתָּא כָּל הָנֵי אֵין דִּינָם שָׁוֶה, דְּאִם הֶחָבִית מְקַבֶּלֶת טֻמְאָה, מַה שֶּׁבְּתוֹכָהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָמֵא. וְהַמַּאֲהִיל עַל גַּבָּהּ, כְּנֶגֶד הַטֻּמְאָה טָמֵא, שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָהוֹר. אֲבָל גְּבוֹהָה מִן הָאָרֶץ טֶפַח אוֹ מְכֻסָּה אוֹ כְפוּיָה עַל פִּיהָ, הַמַּאֲהִיל עַל גַּבָּהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָמֵא. וְאֵין לִתְמֹהַּ, כְּפוּיָה עַל פִּיהָ וְטֻמְאָה עַל גַּבָּהּ תַּצִּיל מַה שֶּׁבְּתוֹכָהּ כְּכֵלִים טְהוֹרִים הַמֻּקָּפִים צָמִיד פָּתִיל, דְּשָׁאנֵי הָכָא דְלֵיכָּא מֵרוּחַ:",
+    "hebrewBody": "<b>וְטֻמְאָה תַחְתֶּיהָ אוֹ בְתוֹכָהּ אוֹ עַל גַּבָּהּ, הַכֹּל טָמֵא.</b> דְּאִי בַּת קַבּוֹלֵי טֻמְאָה הִיא וְיוֹשֶׁבֶת עַל שׁוּלֶיהָ וְטֻמְאָה תַחְתֶּיהָ אוֹ בְתוֹכָהּ אוֹ עַל גַּבָּהּ, אַף עַל פִּי שֶׁאֵין כְּלִי חֶרֶס מִטַּמֵּא מִגַּבּוֹ נִטְמֵאת כָּאן הֶחָבִית עַצְמָהּ, מִידִי דַהֲוֵי אַכֵּלִים שֶׁבְּתוֹכָהּ, מֵאַחַר שֶׁאֵינָהּ מֻקֶּפֶת צָמִיד פָּתִיל, דְּאֵין כְּלִי מַצִּיל אֲפִלּוּ עַל מַה שֶּׁבְּתוֹכוֹ אֶלָּא עִם דָּפְנוֹת אֹהָלִים בְּמָקוֹם שֶׁאֵין הֶפְסֵק מֵאֲוִיר תּוֹכוֹ לָאֲוִיר שֶׁחוּצָה לוֹ. וְהַאי תַּחְתֶּיהָ הַיְנוּ תַּחַת שׁוּלֶיהָ, דְּלֹא תָנֵי תַחַת דָּפְנָהּ מִבַּחוּץ. וְנִטְמֵאת הֶחָבִית עַצְמָהּ, וְכֵיוָן דְּחָבִית עַצְמָהּ טְמֵאָה הִיא נִטְמְאוּ כָּל כֵּלִים שֶׁבְּתוֹכָהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה, דְּאַף עַל גַּב דְּקַיְמָא לָן דְּאֵין אָדָם וְכֵלִים מִטַּמְּאִין מֵאֲוִיר כְּלִי חֶרֶס, הָכָא כָּל זְמַן שֶׁהַזַּיִת תַּחְתֶּיהָ מִטַּמְּאִין מִטַּעַם חִבּוּרִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"מד\"></i>, מֵאַחַר דְּחָבִית עַצְמָהּ טְמֵאָה. וְכֵן גְּבוֹהָה מִן הָאָרֶץ טֶפַח אֲפִלּוּ טְהוֹרָה חֲזִינַן תַּחְתֶּיהָ כְּאִלּוּ הוּא מָלֵא טֻמְאָה, וַאֲפִלּוּ טֻמְאָה עַל גַּבָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"מה\"></i>. וְהַשְׁתָּא כָּל הָנֵי אֵין דִּינָם שָׁוֶה, דְּאִם הֶחָבִית מְקַבֶּלֶת טֻמְאָה, מַה שֶּׁבְּתוֹכָהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָמֵא. וְהַמַּאֲהִיל עַל גַּבָּהּ, כְּנֶגֶד הַטֻּמְאָה טָמֵא, שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָהוֹר. אֲבָל גְּבוֹהָה מִן הָאָרֶץ טֶפַח אוֹ מְכֻסָּה אוֹ כְפוּיָה עַל פִּיהָ, הַמַּאֲהִיל עַל גַּבָּהּ אֲפִלּוּ שֶׁלֹּא כְנֶגֶד הַטֻּמְאָה טָמֵא. וְאֵין לִתְמֹהַּ, כְּפוּיָה עַל פִּיהָ וְטֻמְאָה עַל גַּבָּהּ תַּצִּיל מַה שֶּׁבְּתוֹכָהּ כְּכֵלִים טְהוֹרִים הַמֻּקָּפִים צָמִיד פָּתִיל, דְּשָׁאנֵי הָכָא דְלֵיכָּא מֵרוּחַ:",
     "englishDH": "וטומאה תחתיה או בתוכה או על גבה, הכל טמא",
     "englishBody": "that if it susceptible to receive ritual impurity and sits on its rims and the defilement is underneath it or within it or on top of it, even though that an earthenware vessel is not defiled from above it, the jar itself is defiled here. Since this refers to vessels that are within after they are not surrounded by a tight-fitting lid, for a vessel does not protect even on wat is ithin it other than with walls of tents in a place where there isn’t an interruption from the airspace within to the airspace outside of it. And that which is below which is under its rims, and it doesn’t teach under its wall from the outside. But the jar itself is defiled, and since the jar itself is impure, all of the vessels that are within are defiled even that which is not opposite the defilement, for even though we hold that humans and vessels are not defiled from the airspace of an earthenware vessel, here, all the while that the olive’s bulk [of defilement] is underneath it, it defiles from the reason of attachments, since after the jar itself is impure. And similarly, something a handbreadth above from the ground even that is pure we view that which is underneath it as if it filled with defilement, and even the defilement above it. But now, all of these, their law is not equivalent (i.e., the same), for if the jar is susceptible to receive ritual defilement, whatever is within it, even if it is not opposite the defilement is impure. And one who overshadows over it from above, opposite the defilement is impure, but that which is not opposite the defilement is pure. But if it is a handbreadth above the ground or it is covered or turned upside down on its mouth, one who overshadows over it even that which is not opposite the defilement is impure. And we should not be astonished, that which is turned upside downs on its mouth and the defilement is above it, whatever is within it is like the pure vessels that are surrounded with a tight-fitting lid, but it is different here for there is no open space."
   },
@@ -5110,8 +5109,8 @@
     "mishnaSegment": 6,
     "chunkIndex": 4,
     "status": "succeeded",
-    "hebrewDH": "��ַּחְתֶּיהָ וְהַבַּיִת טָמֵא",
-    "hebrewBody": "<b>��ַּחְתֶּיהָ וְהַבַּיִת טָמֵא.</b> שֶׁהַקְּדֵרָה מַאֲהֶלֶת עַל הַטֻּמְאָה, הוֹאִיל וּגְבוֹהָה טֶפַח:",
+    "hebrewDH": "תַּחְתֶּיהָ וְהַבַּיִת טָמֵא",
+    "hebrewBody": "<b>תַּחְתֶּיהָ וְהַבַּיִת טָמֵא.</b> שֶׁהַקְּדֵרָה מַאֲהֶלֶת עַל הַטֻּמְאָה, הוֹאִיל וּגְבוֹהָה טֶפַח:",
     "englishDH": "תחתיה והבית טמא",
     "englishBody": "that the pot overshadows over the defilement, since it is a handbreadth higher."
   },
@@ -5551,7 +5550,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "אֵינוֹ מֵבִיא אֶת הַטֻּמְאָה",
-    "hebrewBody": "<b>אֵינוֹ מֵבִיא אֶת הַטֻּמְאָה.</b> דִּלְעִנְיַן הֲבָאַת טֻמְאָה בּ��עִינַן פּוֹתֵחַ טֶפַח:",
+    "hebrewBody": "<b>אֵינוֹ מֵבִיא אֶת הַטֻּמְאָה.</b> דִּלְעִנְיַן הֲבָאַת טֻמְאָה בָּעִינַן פּוֹתֵחַ טֶפַח:",
     "englishDH": "אינו מביא את הטומאה",
     "englishBody": "that concerning the matter of bringing the defilement we require an opening of a handbreadth."
   },
@@ -5616,8 +5615,8 @@
     "mishnaSegment": 7,
     "chunkIndex": 12,
     "status": "succeeded",
-    "hebrewDH": "בֵּין כָּךְ וּבֵין ��ָּךְ",
-    "hebrewBody": "<b>בֵּין כָּךְ וּבֵין ��ָּךְ.</b> בֵּין פִּיו לִפְנִים בֵּין פִּיו לַחוּץ, בֵּין טֻמְאָה מִכְּנֶגֶד הַמַּשְׁקוֹף וְלִפְנִים בֵּין טֻמְאָה לַחוּץ, בֵּין יֵשׁ בְּצַוָּארוֹ טֶפַח בֵּין אֵין בְּצַוָּארוֹ טֶפַח, בְּכָל עִנְיָן הַבַּיִת טָמֵא, דְּטֻמְאָה יוֹצְאָה בֵּין דֶּרֶךְ כְּנִיסָתָהּ בֵּין דֶּרֶךְ יְצִיאָתָהּ:",
+    "hebrewDH": "בֵּין כָּךְ וּבֵין כָּךְ",
+    "hebrewBody": "<b>בֵּין כָּךְ וּבֵין כָּךְ.</b> בֵּין פִּיו לִפְנִים בֵּין פִּיו לַחוּץ, בֵּין טֻמְאָה מִכְּנֶגֶד הַמַּשְׁקוֹף וְלִפְנִים בֵּין טֻמְאָה לַחוּץ, בֵּין יֵשׁ בְּצַוָּארוֹ טֶפַח בֵּין אֵין בְּצַוָּארוֹ טֶפַח, בְּכָל עִנְיָן הַבַּיִת טָמֵא, דְּטֻמְאָה יוֹצְאָה בֵּין דֶּרֶךְ כְּנִיסָתָהּ בֵּין דֶּרֶךְ יְצִיאָתָהּ:",
     "englishDH": "בין כך ובין כך",
     "englishBody": "whether its (i.e., the dog’s) mouth is inside or whether its mouth is outside, whether the defilement is opposite the lintel and inside or whether the defilement is outside, whether there is in its neck a handbreadth or whether there isn’t in its neck [the space of] a handbreadth, in every matter the house is impure, for the defilement goes whether through its entrance or whether through its exit."
   },
@@ -5815,7 +5814,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "רְחָבִים מִשֶּׁל בַּיִת",
-    "hebrewBody": "<b>רְחָבִים מִשֶּׁל בַּיִת.</b> כְּגוֹן שֶׁחֲלַל הַדּוּת מַרְחִיב וְהוֹלֵךְ תַּחַת כֹּתֶל הַבַּיִת וְכֹתֶל הַדּוּת בָּנוּי מִחוּץ לְכֹתֶל ה��בַּיִת וְהַכֵּלִים שָׁם:",
+    "hebrewBody": "<b>רְחָבִים מִשֶּׁל בַּיִת.</b> כְּגוֹן שֶׁחֲלַל הַדּוּת מַרְחִיב וְהוֹלֵךְ תַּחַת כֹּתֶל הַבַּיִת וְכֹתֶל הַדּוּת בָּנוּי מִחוּץ לְכֹתֶל הַבַּיִת וְהַכֵּלִים שָׁם:",
     "englishDH": "רחבים משל בית (if the walls of the cistern are wider than the walls of the house)",
     "englishBody": "as for example that the cavity of the cistern is broader/extended continuously underneath the wall of the house and the wall of the cistern is built from outside of the wall of the house and the utensils are there."
   },
@@ -6013,7 +6012,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "הַבְּטַח",
-    "hebrewBody": "<b>הַבְּטַח.</b> יֵשׁ סְפָרִים שֶׁגּוֹרְסִים אַבְּטַח. וְהוּא בִּנְיָן עָשׂוּי כְּעֵין אַמְבַּטִי שֶׁבַּמֶּרְחֲצָאוֹת שֶׁנּוֹתְנִים בָּהֶן מַיִם לְרַחֲצָה, וְנֶסֶר נָתוּן עָלָיו לְתִקְרָה, וְהַנֶּסֶר עו��דֵף מִשְּׁנֵי צְדָדִים. וְאִם הַטֻּמְאָה מִצַּד זֶה אֵין יוֹצְאָה לְצַד אַחֵר, לְפִי שֶׁהַבְּטַח חוֹצֵץ:",
+    "hebrewBody": "<b>הַבְּטַח.</b> יֵשׁ סְפָרִים שֶׁגּוֹרְסִים אַבְּטַח. וְהוּא בִּנְיָן עָשׂוּי כְּעֵין אַמְבַּטִי שֶׁבַּמֶּרְחֲצָאוֹת שֶׁנּוֹתְנִים בָּהֶן מַיִם לְרַחֲצָה, וְנֶסֶר נָתוּן עָלָיו לְתִקְרָה, וְהַנֶּסֶר עוֹדֵף מִשְּׁנֵי צְדָדִים. וְאִם הַטֻּמְאָה מִצַּד זֶה אֵין יוֹצְאָה לְצַד אַחֵר, לְפִי שֶׁהַבְּטַח חוֹצֵץ:",
     "englishDH": "הבטח (a hollow column",
     "englishBody": "like receptacle of rain water near the house; Maimonides holds that it is a projection in front of the window to stand upon in climbing) – There are books that have the reading of אבטח, and it is a building that is made similar to a bathtub in bathhouses that they place water in them for washing, and a board is placed upon it for the ceiling and board has leftover from two sides. But if there is defilement from this side, it doesn’t go out to the other side because the hollow column-like receptacle of rain water near the house interposes."
   },
@@ -6166,8 +6165,8 @@
     "mishnaSegment": 5,
     "chunkIndex": 6,
     "status": "succeeded",
-    "hebrewDH": "כְּבֵין הַתּ��חְתּוֹנוֹת",
-    "hebrewBody": "<b>כְּבֵין הַתּ��חְתּוֹנוֹת.</b> כְּנֶגֶד אֲוִיר הַתַּחְתּוֹנוֹת. וְרָחְבָּן כְּשִׁעוּר אֲוִיר שֶׁבֵּינֵיהֶן, שֶׁאִם תַּעֲלֶה אֶת הַתַּחְתּוֹנוֹת אוֹ תוֹרִיד אֶת הָעֶלְיוֹנוֹת נִמְצָא הַכֹּל סָתוּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i>:",
+    "hebrewDH": "כְּבֵין הַתַּחְתּוֹנוֹת",
+    "hebrewBody": "<b>כְּבֵין הַתַּחְתּוֹנוֹת.</b> כְּנֶגֶד אֲוִיר הַתַּחְתּוֹנוֹת. וְרָחְבָּן כְּשִׁעוּר אֲוִיר שֶׁבֵּינֵיהֶן, שֶׁאִם תַּעֲלֶה אֶת הַתַּחְתּוֹנוֹת אוֹ תוֹרִיד אֶת הָעֶלְיוֹנוֹת נִמְצָא הַכֹּל סָתוּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i>:",
     "englishDH": "כבין התחתונות",
     "englishBody": "opposite the airspace of the lower ones. And their widths is like the measure of the airspace that is between them, for if they should raise up the lower [beams] or lower he upper [beams], it is found that everything is concealed."
   },
@@ -6233,7 +6232,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "הֶקֵּפָהּ שְׁלֹשָׁה טְפָחִים",
-    "hebrewBody": "<b>הֶקֵּפָהּ שְׁלֹשָׁה טְפָחִים.</b> דְּכָל שֶׁיֵּשׁ בְּרָחְבּוֹ טֶפַח יֵשׁ בְּהֶקֵּפוֹ שְׁלֹשָׁה טְפָחִים, שֶׁכֵּן מָצִינוּ בְּדִבְרֵי הַיָּמִים (ב ד) בַּיָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i> שֶׁעָשָׂה שְׁלֹמֹה עֶשֶׂר בָּאַמָּה מִשְּׂפָתוֹ אֶל ��ְׂפָתוֹ עָגוֹל סָבִיב וְקָו שְׁלֹשִׁים בָּאַמָּה יָסֹב אֹתוֹ סָבִיב:",
+    "hebrewBody": "<b>הֶקֵּפָהּ שְׁלֹשָׁה טְפָחִים.</b> דְּכָל שֶׁיֵּשׁ בְּרָחְבּוֹ טֶפַח יֵשׁ בְּהֶקֵּפוֹ שְׁלֹשָׁה טְפָחִים, שֶׁכֵּן מָצִינוּ בְּדִבְרֵי הַיָּמִים (ב ד) בַּיָּם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i> שֶׁעָשָׂה שְׁלֹמֹה עֶשֶׂר בָּאַמָּה מִשְּׂפָתוֹ אֶל שְׂפָתוֹ עָגוֹל סָבִיב וְקָו שְׁלֹשִׁים בָּאַמָּה יָסֹב אֹתוֹ סָבִיב:",
     "englishDH": "היקפה שלשה טפחים",
     "englishBody": "that all that there is in its width a handbreadth, there is in its circumference three handbreadths, for such we found in [The Second Book of] Chronicles [Chapter 4, Verse 2]: “He made the sea of cast metal ten cubits across from brim to brim, perfectly round; it was five cubits high, and its circumference thirty cubits.”"
   },
@@ -6244,7 +6243,7 @@
     "chunkIndex": 1,
     "status": "succeeded",
     "hebrewDH": "עַמּוּד שֶׁהוּא מֻטָּל לָאֲוִיר",
-    "hebrewBody": "<b>עַמּוּד שֶׁהוּא מֻטָּל לָאֲוִיר.</b> עַמּוּד עָגֹל שֶׁמֻּשְׁלָךְ בָּאָרֶץ וְשׁוֹכֵב עַל עִגּוּלוֹ. בָּאֲוִיר, כְּגוֹן בֶּחָצֵר אוֹ בַגִּנָּה. וּבְאֶמְצַע הָעִגּוּל הוּא מַתְחִיל לְהַאֲהִיל עַל הָאָרֶץ וְהוֹלֵךְ וּמִתְקַצֵּר מִכָּאן וּמִכָּאן עַד תַּחְתִּיתוֹ שֶׁסָּמוּךְ לָאָרֶץ, וּלְעִנְיַן הֲבָאַת טֻמְאָה בָּעִינַן טֶפַח עַל טֶפַח בְּרוּם טֶפַח מְרֻבָּע, וְאִם יֵשׁ כָּאן לְצַד הַחוּץ מִתַּחְתָּיו רוּם טֶפַח<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יח\"></i> אַף עַל פִּי שֶׁלְּמַטָּה בְּסָמוּךְ בִּמְקוֹם שְׁכִיבָתוֹ לָאָרֶץ אֵין רוּם טֶפַח כֻּלּוֹ מִטַּמֵּא בְּאֹהֶל, דְּנִדּוֹן כְּשִׁפּוּעֵי אֹהָלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יט\"></i>. וְעַמּוּד עָגֹל כְּשֶׁ��ֵּשׁ בְּהֶקֵּפוֹ עֶשְׂרִים וְאַרְבָּעָה טְפָחִים נִמְצָא רָחְבּוֹ שְׁמֹנָה טְפָחִים, דְּכָל שֶׁיֵּשׁ בְּרָחְבּוֹ טֶפַח יֵשׁ בְּהֶקֵּפוֹ שְׁלֹשָׁה טְפָחִים, וְנִמְצָא דְיָכוֹל אָדָם לְרַבֵּעַ תַּחַת דָּפְנוֹ שֶׁמִּכָּאן וּמִכָּאן טֶפַח עַל טֶפַח בְּרוּם טֶפַח, שֶׁהֲרֵי כְּשֶׁיֵּשׁ כָּאן רִבּוּעַ שֶׁל שְׁמֹנָה עַל שְׁמֹנָה אִם תַּעֲשֶׂה בְּתוֹכוֹ עִגּוּל שֶׁל שְׁמֹנָה, נִמְצָא הַזָּוִיּוֹת עוֹדְפִים שְׁמֹנָה חֳמָשִׁים לְכָל קֶרֶן וְקֶרֶן, דְּכָל אַמְּתָא בְרִבּוּעַ אַמְּתָא וּתְרֵי חֻמְשֵׁי בַאֲלַכְסוֹנָהּ, נִמְצָא הָאֲלַכְסוֹן עוֹדֵף עַל הָרֹחַב שִׁשָּׁה עָשָׂר חֳמָשִׁין, תֵּן מֵהֶם מֶחֱצָה לְקֶרֶן זֶה וּמֶחֱצָה לְקֶרֶן זֶה, הֲרֵי לְכָל אֶחָד שְׁמֹנָה חֳמָשִׁין, וְאִם בָּאתָ לַעֲשׂוֹת בְּקֶרֶן זָוִית שֶׁחוּץ לָעִגּוּל רִבּוּעַ שֶׁל טֶפַח עַל טֶפַח, נִמְצָא אֲלַכְסוֹנוֹ עוֹדֵף עַל רָחְבּוֹ שְׁנֵי חֳמָשִׁים, וְנִמְצָא מִדַּת אֲלַכְסוֹנוֹ שִׁבְעָה חֳמָשִׁים, לֹא נִשְׁתַּיֵּר לָנוּ יוֹתֵר עַל הַצֹּרֶךְ אֶלָּא חֹמֶשׁ אֶחָד, וּמִשּׁוּם חֹמֶשׁ אֶחָד לֹא דָק<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"כ\"></i>. וְעוֹד, דְּכָל אַמְּתָא בְרִבּוּעַ אַמְּתָא וּתְרֵי חֻמְשֵׁי בַאֲלַכְסוֹנָהּ אֵינוֹ מְכֻוָּן לְגַמְרֵי, שֶׁחָסֵר מִמֶּנּוּ מְעַט:",
+    "hebrewBody": "<b>עַמּוּד שֶׁהוּא מֻטָּל לָאֲוִיר.</b> עַמּוּד עָגֹל שֶׁמֻּשְׁלָךְ בָּאָרֶץ וְשׁוֹכֵב עַל עִגּוּלוֹ. בָּאֲוִיר, כְּגוֹן בֶּחָצֵר אוֹ בַגִּנָּה. וּבְאֶמְצַע הָעִגּוּל הוּא מַתְחִיל לְהַאֲהִיל עַל הָאָרֶץ וְהוֹלֵךְ וּמִתְקַצֵּר מִכָּאן וּמִכָּאן עַד תַּחְתִּיתוֹ שֶׁסָּמוּךְ לָאָרֶץ, וּלְעִנְיַן הֲבָאַת טֻמְאָה בָּעִינַן טֶפַח עַל טֶפַח בְּרוּם טֶפַח מְרֻבָּע, וְאִם יֵשׁ כָּאן לְצַד הַחוּץ מִתַּחְתָּיו רוּם טֶפַח<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יח\"></i> אַף עַל פִּי שֶׁלְּמַטָּה בְּסָמוּךְ בִּמְקוֹם שְׁכִיבָתוֹ לָאָרֶץ אֵין רוּם טֶפַח כֻּלּוֹ מִטַּמֵּא בְּאֹהֶל, דְּנִדּוֹן כְּשִׁפּוּעֵי אֹהָלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יט\"></i>. וְעַמּוּד עָגֹל כְּשֶׁיֵּשׁ בְּהֶקֵּפוֹ עֶשְׂרִים וְאַרְבָּעָה טְפָחִים נִמְצָא רָחְבּוֹ שְׁמֹנָה טְפָחִים, דְּכָל שֶׁיֵּשׁ בְּרָחְבּוֹ טֶפַח יֵשׁ בְּהֶקֵּפוֹ שְׁלֹשָׁה טְפָחִים, וְנִמְצָא דְיָכוֹל אָדָם לְרַבֵּעַ תַּחַת דָּפְנוֹ שֶׁמִּכָּאן וּמִכָּאן טֶפַח עַל טֶפַח בְּרוּם טֶפַח, שֶׁהֲרֵי כְּשֶׁיֵּשׁ כָּאן רִבּוּעַ שֶׁל שְׁמֹנָה עַל שְׁמֹנָה אִם תַּעֲשֶׂה בְּתוֹכוֹ עִגּוּל שֶׁל שְׁמֹנָה, נִמְצָא הַזָּוִיּוֹת עוֹדְפִים שְׁמֹנָה חֳמָשִׁים לְכָל קֶרֶן וְקֶרֶן, דְּכָל אַמְּתָא בְרִבּוּעַ אַמְּתָא וּתְרֵי חֻמְשֵׁי בַאֲלַכְסוֹנָהּ, נִמְצָא הָאֲלַכְסוֹן עוֹדֵף עַל הָרֹחַב שִׁשָּׁה עָשָׂר חֳמָשִׁין, תֵּן מֵהֶם מֶחֱצָה לְקֶרֶן זֶה וּמֶחֱצָה לְקֶרֶן זֶה, הֲרֵי לְכָל אֶחָד שְׁמֹנָה חֳמָשִׁין, וְאִם בָּאתָ לַעֲשׂוֹת בְּקֶרֶן זָוִית שֶׁחוּץ לָעִגּוּל רִבּוּעַ שֶׁל טֶפַח עַל טֶפַח, נִמְצָא אֲלַכְסוֹנוֹ עוֹדֵף עַל רָחְבּוֹ שְׁנֵי חֳמָשִׁים, וְנִמְצָא מִדַּת אֲלַכְסוֹנוֹ שִׁבְעָה חֳמָשִׁים, לֹא נִשְׁתַּיֵּר לָנוּ יוֹתֵר עַל הַצֹּרֶךְ אֶלָּא חֹמֶשׁ אֶחָד, וּמִשּׁוּם חֹמֶשׁ אֶחָד לֹא דָק<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"כ\"></i>. וְעוֹד, דְּכָל אַמְּתָא בְרִבּוּעַ אַמְּתָא וּתְרֵי חֻמְשֵׁי בַאֲלַכְסוֹנָהּ אֵינוֹ מְכֻוָּן לְגַמְרֵי, שֶׁחָסֵר מִמֶּנּוּ מְעַט:",
     "englishDH": "עמוד שהוא מוטל לאויר (a column which lay [on the ground] in the open air)",
     "englishBody": "a round column that is cast on the ground and lies on its circle. In the open air, as for example, in the courtyard or in the garden. And from the middle of the circle it begins to overshadow on the ground and gradually becomes shortened from here and there until its bottom is next to/adjacent to the ground, and regarding the mater of bringing defilement we require a handbreadth by a handbreadth at the height of a handbreadth squared, but if there is here to the side that is outward from underneath the height of a handbreadth even though that which is below is adjacent/next to in the place of his lying down on the ground, the height is not a handbreadth completely which defiles in the tent, and it is judged like the sloping of tents. But the round pillar which has in its circumference twenty four handbreadths is found that its width is eight handbreadths, that all that has in its width a handbreadth there is in its circumference twenty-four handbreadths, and it is found that a person is able to make a quadrangle underneath his partition/wall that is from here to and from there a handbreadth by a handbreadth. At the height of a handbreadth, there is here a square of eight [handbreadths] by eight [handbreadths] if you make within it a circle of eight [handbreadths], it is found that the corners overlap eight-fifths [handbreadth] for each and every corner, for each cubit in a square is a cubit and two-fifths crosswise/in a diagonal line, it is found that the diagonal line is in excess of the width by sixteen-fifths, take from them half for this corner and half for that corner, there is for each one eight-fifths, and if you come to make in the corner that is outside of the circle a square of a handbreadth by a handbreadth, it is found that his diagonal line/crosswise is in excess over its width by two-fifths, and it is found that the measure of the diagonal line is seven-fifths, there would not remain for us more than the need other than one-fifth, but because the one-fifth is not exact. And furthermore, that each cubit in a square is a cubit and two-fifths in a diagonal line – which is not completely lying exactly in line, for it is missing a bit from it."
   },
@@ -6298,8 +6297,8 @@
     "mishnaSegment": 8,
     "chunkIndex": 5,
     "status": "succeeded",
-    "hebrewDH": "��ְרַבִּי יוֹסֵי מְטַהֵר",
-    "hebrewBody": "<b>��ְרַבִּי יוֹסֵי מְטַהֵר.</b> דְּלָא חֲשִׁיב לֵיהּ כַּבַּיִת<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"כא\"></i>. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewDH": "וְרַבִּי יוֹסֵי מְטַהֵר",
+    "hebrewBody": "<b>וְרַבִּי יוֹסֵי מְטַהֵר.</b> דְּלָא חֲשִׁיב לֵיהּ כַּבַּיִת<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"כא\"></i>. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "ור' יוסי מטהר",
     "englishBody": "for it is not considered to him like a house. But the Halakha is not according to Rabbi Yossi."
   },
@@ -6419,8 +6418,8 @@
     "mishnaSegment": 1,
     "chunkIndex": 8,
     "status": "succeeded",
-    "hebrewDH": "מְלֹ�� אֶגְרוֹף",
-    "hebrewBody": "<b>מְלֹ�� אֶגְרוֹף.</b> אֶגְרוֹפוֹ שֶׁל בֶּן אֲבַטִּיחַ. אָדָם גָּדוֹל שֶׁהָיָה הָאֶגְרוֹף שֶׁלּוֹ כְרֹאשׁ גָּדוֹל שֶׁל כָּל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> אָדָם:",
+    "hebrewDH": "מְלֹא אֶגְרוֹף",
+    "hebrewBody": "<b>מְלֹא אֶגְרוֹף.</b> אֶגְרוֹפוֹ שֶׁל בֶּן אֲבַטִּיחַ. אָדָם גָּדוֹל שֶׁהָיָה הָאֶגְרוֹף שֶׁלּוֹ כְרֹאשׁ גָּדוֹל שֶׁל כָּל<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> אָדָם:",
     "englishDH": "מלא אגרוף",
     "englishBody": "the fist of Ben Battiah (see Tractate Kelim, Chapter 17, Mishnah 12 – Ben Battiah is the nephew of Rabban Yohanan ben Zakkai, one of the leaders of the terrorists during the siege of Jerusalem by the Romans) – a large person whose fist was like the large head of all people."
   },
@@ -6485,8 +6484,8 @@
     "mishnaSegment": 1,
     "chunkIndex": 14,
     "status": "succeeded",
-    "hebrewDH": "לְהָבִיא אֶת הַט��ֻמְאָה וּלְהוֹצִיא אֶת הַטֻּמְאָה",
-    "hebrewBody": "<b>לְהָבִיא אֶת הַט��ֻמְאָה וּלְהוֹצִיא אֶת הַטֻּמְאָה.</b> לָאו אַפְּלוּגְתָּא דְבֵית שַׁמַּאי וּבֵית הִלֵּל קָאֵי, אֶלָּא אַשִּׁעוּרִים דְּרֵישָׁא קָאֵי. וְהָכִי קָאָמַר, מְלֹא מַקְדֵּחַ וּמְלֹא אֶגְרוֹף וּפוֹתֵחַ טֶפַח דַּאֲמַרַן, כָּל הַשִּׁעוּרִין הַלָּלוּ בֵּין לְהָבִיא אֶת הַטֻּמְאָה לַבַּיִת בֵּין לְהוֹצִיא אֶת הַטֻּמְאָה מִן הַבַּיִת. וְרַבִּי שִׁמְעוֹן פָּלֵיג, וְסָבַר בֵּין לְהָבִיא בֵּין לְהוֹצִיא<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i> כֻּלָּן שִׁעוּרָן בְּפוֹתֵחַ טֶפַח, וְלֵית לֵיהּ לְרַבִּי שִׁמְעוֹן שִׁעוּר שֶׁל מְלֹא מַקְדֵּחַ וּמְלֹא אֶגְרוֹף כְּלָל. וְאֵין הֲלָכָה כְּרַבִּי שִׁמְעוֹן:",
+    "hebrewDH": "לְהָבִיא אֶת הַטֻּמְאָה וּלְהוֹצִיא אֶת הַטֻּמְאָה",
+    "hebrewBody": "<b>לְהָבִיא אֶת הַטֻּמְאָה וּלְהוֹצִיא אֶת הַטֻּמְאָה.</b> לָאו אַפְּלוּגְתָּא דְבֵית שַׁמַּאי וּבֵית הִלֵּל קָאֵי, אֶלָּא אַשִּׁעוּרִים דְּרֵישָׁא קָאֵי. וְהָכִי קָאָמַר, מְלֹא מַקְדֵּחַ וּמְלֹא אֶגְרוֹף וּפוֹתֵחַ טֶפַח דַּאֲמַרַן, כָּל הַשִּׁעוּרִין הַלָּלוּ בֵּין לְהָבִיא אֶת הַטֻּמְאָה לַבַּיִת בֵּין לְהוֹצִיא אֶת הַטֻּמְאָה מִן הַבַּיִת. וְרַבִּי שִׁמְעוֹן פָּלֵיג, וְסָבַר בֵּין לְהָבִיא בֵּין לְהוֹצִיא<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i> כֻּלָּן שִׁעוּרָן בְּפוֹתֵחַ טֶפַח, וְלֵית לֵיהּ לְרַבִּי שִׁמְעוֹן שִׁעוּר שֶׁל מְלֹא מַקְדֵּחַ וּמְלֹא אֶגְרוֹף כְּלָל. וְאֵין הֲלָכָה כְּרַבִּי שִׁמְעוֹן:",
     "englishDH": "להביא את הטומאה ולהוציא את הטומאה",
     "englishBody": "this is not referring to the dispute between the School of Shammai and the School of Hillel, but it refers to the measurements of the first clause of the Mishnah. And this is what he said: The size of the hole of the large drill/borer and the size of the fist [of Ben Battiah] and the opening of a handbreadth that we stated, all of these measurements, whether to bring in the defilement into the house or whether to remove the defilement from the house. But Rabbi Shimon disputes this, and holds, whether to bring in or whether to remove, for all of them their measurement is the opening of a handbreadth, and Shimon does not have the measurement of the size of the hole of the borer or the size of the fist at all. But the Halakha is not according to Rabbi Shimon."
   },
@@ -6717,7 +6716,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "עַל יְדֵי רֹבַע עֲצָמוֹת",
-    "hebrewBody": "<b>עַל יְדֵי רֹבַע עֲצָמוֹת.</b> אִם יֵשׁ בַּבַּיִת רֹבַע עֲצָמוֹת דִּמְטַמֵּא בְאֹהֶל, וּפָחוֹת מִכַּזַּיִת מִבְּשַׂר הַמֵּת מֻנָּח בַּחַלּוֹן, מְמַעֵט. וְדַוְקָא פָּחוֹת מִכַּזַּיִת, דְּאִלּוּ כַּזַּיִת, הוּא עַצְמוֹ מְטַמֵּא בְאֹהֶל. וְדַוְקָא עַל יְדֵי רֹבַע עֲצָמוֹת, אֲבָל אִי אִיכָּא בַּבַּיִת כַּזַּיִת בָּשָׂר מִן הַמֵּת, אֵין פָּחוֹת מִכַּזַּיִת זֶה מְמַעֵט, דְּאַדְּרַבָּה בָּשָׂר מִצְטָרֵף עִם בָּשָׂר. וְהַיְנוּ טַעֲמָא נַמִּי דְדַוְ��ָא בָשָׂר מְמַעֵט עַל יְדֵי עֲצָמוֹת וְלֹא עֲצָמוֹת עַל יְדֵי עֲצָמוֹת, דַּעֲצָמוֹת אַעֲצָמוֹת מִצְטָרְפֵי:",
+    "hebrewBody": "<b>עַל יְדֵי רֹבַע עֲצָמוֹת.</b> אִם יֵשׁ בַּבַּיִת רֹבַע עֲצָמוֹת דִּמְטַמֵּא בְאֹהֶל, וּפָחוֹת מִכַּזַּיִת מִבְּשַׂר הַמֵּת מֻנָּח בַּחַלּוֹן, מְמַעֵט. וְדַוְקָא פָּחוֹת מִכַּזַּיִת, דְּאִלּוּ כַּזַּיִת, הוּא עַצְמוֹ מְטַמֵּא בְאֹהֶל. וְדַוְקָא עַל יְדֵי רֹבַע עֲצָמוֹת, אֲבָל אִי אִיכָּא בַּבַּיִת כַּזַּיִת בָּשָׂר מִן הַמֵּת, אֵין פָּחוֹת מִכַּזַּיִת זֶה מְמַעֵט, דְּאַדְּרַבָּה בָּשָׂר מִצְטָרֵף עִם בָּשָׂר. וְהַיְנוּ טַעֲמָא נַמִּי דְדַוְקָא בָשָׂר מְמַעֵט עַל יְדֵי עֲצָמוֹת וְלֹא עֲצָמוֹת עַל יְדֵי עֲצָמוֹת, דַּעֲצָמוֹת אַעֲצָמוֹת מִצְטָרְפֵי:",
     "englishDH": "על ידי רובע עצמות",
     "englishBody": "if there is in the house a quarter [KAB] of bones that defile in a tent, and less than an olive’s bulk from the flesh of a corpse that is placed in the window, it lessens it. And specifically, less than an olive’s bulk, for if it were an olive’s bulk, it itself defiles in a tent. And specifically, through a quarter [Kab] of bones. But if there is in the house an olive’s bulk of flesh from a corpse, nothing less than this olive’s bulk can lessen it, for on the contrary, flesh combines with flesh. And that is the reason also that specifically flesh reduces through bones, but not bones through bones, for bones with bones combine."
   },
@@ -6761,7 +6760,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "וּפָחוֹת מִכַּבֵּיצָה אֳכָלִים",
-    "hebrewBody": "<b>וּפָחוֹת מִכַּבֵּיצָה אֳכָלִים.</b> שֶׁאֵין אֹכֶל פָּחוֹת מִכַּבֵּיצָה מְ��ַמֵּא אֲחֵרִים וְלֹא מְקַבֵּל טֻמְאָה מִן הַתּוֹרָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, הִלְכָּךְ מְמַעֵט וְחוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
+    "hebrewBody": "<b>וּפָחוֹת מִכַּבֵּיצָה אֳכָלִים.</b> שֶׁאֵין אֹכֶל פָּחוֹת מִכַּבֵּיצָה מְטַמֵּא אֲחֵרִים וְלֹא מְקַבֵּל טֻמְאָה מִן הַתּוֹרָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, הִלְכָּךְ מְמַעֵט וְחוֹצֵץ בִּפְנֵי הַטֻּמְאָה:",
     "englishDH": "ופחות מכביצה אוכלים",
     "englishBody": "that foods less than an egg’s bulk do not defile others and are not susceptible to receive ritual defilement from the Torah, therefore it reduces and interposes in the face of the defilement."
   },
@@ -6794,7 +6793,7 @@
     "chunkIndex": 9,
     "status": "succeeded",
     "hebrewDH": "וְנִבְלַת עוֹף טָהוֹר שֶׁלֹּא חִשַּׁב עָלֶיהָ",
-    "hebrewBody": "<b>וְנִבְלַת עוֹף טָהוֹר שֶׁלֹּא חִשַּׁב עָלֶיהָ.</b> שֶׁנִּבְלַת עוֹף טָהוֹר אֵינָהּ מְטַמְּאָה עַד שֶׁיַּחֲשֹׁב עָלֶיהָ לַאֲכִילָה, וְ��ָז מְטַמְּאָה טֻמְאַת אֳכָלִים בְּכַבֵּיצָה וְאֵינָהּ צְרִיכָה הֶכְשֵׁר:",
+    "hebrewBody": "<b>וְנִבְלַת עוֹף טָהוֹר שֶׁלֹּא חִשַּׁב עָלֶיהָ.</b> שֶׁנִּבְלַת עוֹף טָהוֹר אֵינָהּ מְטַמְּאָה עַד שֶׁיַּחֲשֹׁב עָלֶיהָ לַאֲכִילָה, וְאָז מְטַמְּאָה טֻמְאַת אֳכָלִים בְּכַבֵּיצָה וְאֵינָהּ צְרִיכָה הֶכְשֵׁר:",
     "englishDH": "ונבלת עוף טהור שלא חישב עליה",
     "englishBody": "that the carcass of fowl/birds is ritually pure and doesn’t defile until one considers it/given it thought for eating, and then it defiles with the ritual impurity of foods like an egg’s bulk and does not require certification [to be susceptible to ritual uncleanness]."
   },
@@ -6838,7 +6837,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְלֹא לְבֵנָה מִבֵּית הַפְּרָס",
-    "hebrewBody": "<b>וְלֹא לְבֵנָה מִבֵּית הַפְּרָס.</b> הַלְּבֵנָה הָעֲשׂוּיָה מֵעֲפַר בֵּית הַפְּרָס. רַבִּי מֵאִיר סָבַר שֶׁהִיא טְמֵאָה כְּמוֹ שֶׁעֲפַר בֵּית הַפְּרָס טָמֵא, הִלְכָּךְ אֵינָהּ מְמַעֶטֶת בַּחַלּוֹן. וְרַבָּנָן סָבְרֵי לֹא טִמְּאוּ אֶלָּא גו��שׁ כִּבְרִיָּתוֹ הַבָּא מִבֵּית הַפְּרָס, וְלֹא הֶעָפָר אֲפִלּוּ לְאַחַר שֶׁגִּבְּלוֹ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i>. וַהֲלָכָה כַּחֲכָמִים. וְשִׁעוּר הַגּוּשׁ, כְּפִיקָה גְדוֹלָה שֶׁל סַקָּאִים, שֶׁהוּא כְּחוֹתַם הַמַּרְצוּפִין:",
+    "hebrewBody": "<b>וְלֹא לְבֵנָה מִבֵּית הַפְּרָס.</b> הַלְּבֵנָה הָעֲשׂוּיָה מֵעֲפַר בֵּית הַפְּרָס. רַבִּי מֵאִיר סָבַר שֶׁהִיא טְמֵאָה כְּמוֹ שֶׁעֲפַר בֵּית הַפְּרָס טָמֵא, הִלְכָּךְ אֵינָהּ מְמַעֶטֶת בַּחַלּוֹן. וְרַבָּנָן סָבְרֵי לֹא טִמְּאוּ אֶלָּא גוּשׁ כִּבְרִיָּתוֹ הַבָּא מִבֵּית הַפְּרָס, וְלֹא הֶעָפָר אֲפִלּוּ לְאַחַר שֶׁגִּבְּלוֹ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i>. וַהֲלָכָה כַּחֲכָמִים. וְשִׁעוּר הַגּוּשׁ, כְּפִיקָה גְדוֹלָה שֶׁל סַקָּאִים, שֶׁהוּא כְּחוֹתַם הַמַּרְצוּפִין:",
     "englishDH": "ולא לבינה מבית הפרס",
     "englishBody": "the brick is made from the dust of the an area in which uncertainty exists concerning the location of a grave or a corpse [surrounded by one-hundred cubits]. Rabbi Meir holds that it is impure just as the dust of an area in which uncertainty exists concerning the location of a grave or a corpse, therefore, it does not lessen in the window. But the Rabbis hold that they only defiled a clod/lump-like creature that comes from an area where in which uncertainty exists concerning the location of a grave or a corpse, and not the dust even after it was kneaded. And the Halakha is according to the Sages. And the measure of a clod/lump is like a large lump of sacks which is like the sealing clay as required for a seal on bags."
   },
@@ -6992,7 +6991,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "וְכֵן בְּחָצֵר שֶׁהִיא מֻקֶּפֶת אַכְסַדְרָה",
-    "hebrewBody": "<b>וְכֵן בְּחָצֵר שֶׁהִיא מֻקֶּפֶת אַכְסַדְרָה.</b> וְהָאַכְסַדְרָה אוֹכֶלֶת בַּפֶּתַח שָׁלֹשׁ אֶצְבָּעוֹת, טֻמְאָה בַּבַּיִת, כֵּלִים שׁ��בָּאַכְסַדְרָה טְמֵאִים. טֻמְאָה בָאַכְסַדְרָה, רַבִּי אֱלִיעֶזֶר מְטַמֵּא הַבַּיִת, וְרַבִּי יְהוֹשֻׁעַ מְטַהֵר. וַהֲלָכָה כְּרַבִּי יְהוֹשֻׁעַ:",
+    "hebrewBody": "<b>וְכֵן בְּחָצֵר שֶׁהִיא מֻקֶּפֶת אַכְסַדְרָה.</b> וְהָאַכְסַדְרָה אוֹכֶלֶת בַּפֶּתַח שָׁלֹשׁ אֶצְבָּעוֹת, טֻמְאָה בַּבַּיִת, כֵּלִים שֶׁבָּאַכְסַדְרָה טְמֵאִים. טֻמְאָה בָאַכְסַדְרָה, רַבִּי אֱלִיעֶזֶר מְטַמֵּא הַבַּיִת, וְרַבִּי יְהוֹשֻׁעַ מְטַהֵר. וַהֲלָכָה כְּרַבִּי יְהוֹשֻׁעַ:",
     "englishDH": "וכן בחצר שהיא מוקפת אכסדרה",
     "englishBody": "but the covered place in front of the house/parlor extends three finger breadths, [if] defilement is in the house, vessels that are in the parlor are impure. [If] defilement is in the parlor, Rabbi Eliezer declares the house to be impure. But Rabbi Yehoshua declares it to be pure. And the Halakha is according to Rabbi Yehoshua."
   },
@@ -7113,7 +7112,7 @@
     "chunkIndex": 11,
     "status": "succeeded",
     "hebrewDH": "בֵּינֵיהֶן",
-    "hebrewBody": "<b>בֵּינֵיהֶן.</b> אִם הַטֻּמְאָה בֵּינֵיהֶן אוֹ לְמַטָּה בָּאָרֶץ תַּחַת הַמּוֹתָר, דְּהַיְנוּ כְנֶגֶד הָעֹדֶף וְלֹא תַחַת ה��תַּחְתּוֹן:",
+    "hebrewBody": "<b>בֵּינֵיהֶן.</b> אִם הַטֻּמְאָה בֵּינֵיהֶן אוֹ לְמַטָּה בָּאָרֶץ תַּחַת הַמּוֹתָר, דְּהַיְנוּ כְנֶגֶד הָעֹדֶף וְלֹא תַחַת הַתַּחְתּוֹן:",
     "englishDH": "ביניהן",
     "englishBody": "if the defilement is between them or blow on the ground underneath the supplement, that is opposite the excess/surplus but not below the lower [projection]."
   },
@@ -7245,7 +7244,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "הַנּוֹגֵעַ בַּשְּׁנִיָּה טָמֵא טֻמְאַת שִׁבְעָה",
-    "hebrewBody": "<b>הַנּוֹגֵעַ בַּשְּׁנִיָּה טָמֵא טֻמְאַת שִׁבְעָה.</b> וְאַף עַל גַּב דִּתְנַן בְּפֶרֶק קַמָּא כֵּלִים הַנּוֹגְעִים בְּמֵת וְכֵלִים בְּכֵלִים טְמֵאִים טֻמְאַת שִׁבְעָה, הַשְּׁלִישִׁי בֵּין אָדָם בֵּין כֵּלִים טְמֵאִים טֻמְאַת עֶרֶב<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>, הָא תְנַן הָתָם אֵין הָאֹהֶל מִתְחַשֵּׁב, ה��לְכָּךְ טַבְלָא שֶׁהַטֻּמְאָה תַחְתֶּיהָ אֵינָהּ מִן הַמִּנְיָן:",
+    "hebrewBody": "<b>הַנּוֹגֵעַ בַּשְּׁנִיָּה טָמֵא טֻמְאַת שִׁבְעָה.</b> וְאַף עַל גַּב דִּתְנַן בְּפֶרֶק קַמָּא כֵּלִים הַנּוֹגְעִים בְּמֵת וְכֵלִים בְּכֵלִים טְמֵאִים טֻמְאַת שִׁבְעָה, הַשְּׁלִישִׁי בֵּין אָדָם בֵּין כֵּלִים טְמֵאִים טֻמְאַת עֶרֶב<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>, הָא תְנַן הָתָם אֵין הָאֹהֶל מִתְחַשֵּׁב, הִלְכָּךְ טַבְלָא שֶׁהַטֻּמְאָה תַחְתֶּיהָ אֵינָהּ מִן הַמִּנְיָן:",
     "englishDH": "הנוגע בשניה טמא טומאת שבעה",
     "englishBody": "and even though it is taught in the Mishnah in the first chapter [Mishnah 2] that: “Utensils which touch the corpse and utensils [which touch other] utensils are unclean with the uncleanness of seven [days]. The third, whether man or utensils, is unclean with the uncleanness [that passes at] evening.” But it is taught in the Mishnah there (i.e., at the conclusion of Mishnah 3): “The tent does not come under consideration.” Therefore, the board that the defilement is underneath it is not part of the count (i.e., is not included)."
   },
@@ -7542,7 +7541,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "אִם יֵשׁ בִּמְקוֹמָן טֶפַח עַל טֶפַח בְּרוּם טֶפַח טְהוֹרִים וְאִם לָאו טְמֵאִים",
-    "hebrewBody": "<b>אִם יֵשׁ בִּמְקוֹמָן טֶפַח עַל טֶפַח בְּרוּם טֶפַח טְהוֹרִים וְאִם לָאו טְמֵאִים.</b> דְּבַחֲצָץ נַמִּי אִם טֻמְאָה בַּבַּיִת כֵּלִים שֶׁבַּחֲצָץ שֶׁאֵין בִּמְקוֹמָן טֶפַח טְמֵאִי��:",
+    "hebrewBody": "<b>אִם יֵשׁ בִּמְקוֹמָן טֶפַח עַל טֶפַח בְּרוּם טֶפַח טְהוֹרִים וְאִם לָאו טְמֵאִים.</b> דְּבַחֲצָץ נַמִּי אִם טֻמְאָה בַּבַּיִת כֵּלִים שֶׁבַּחֲצָץ שֶׁאֵין בִּמְקוֹמָן טֶפַח טְמֵאִים:",
     "englishDH": "אם יש במקומן טפח על טפח ברום טפח טהורים ואם לאו טמאים",
     "englishBody": "that is in the space between two partitions/in the vacuum also if defilement is in the house, vessels that are in the vacuum where there isn’t in their place a handbreadth are impure."
   },
@@ -7608,7 +7607,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "טָהוֹר עַד שֶׁיְהֵא בָהּ אַרְבַּע אַמּוֹת",
-    "hebrewBody": "<b>טָהוֹר עַד שֶׁיְהֵא בָהּ אַרְבַּע אַמּוֹת.</b> כָּל זְמַן שֶׁיֵּשׁ בָּהּ אַרְבַּע אַמּוֹת טָהוֹר הָעוֹמֵד בָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ז\"></i>. אֲבָל פְּחוּתָה מֵאַרְבַּע אַמּוֹת, טָמֵא הָעוֹמֵד בָּהּ. וְאִם אֵין שָׁם אֶלָּא שָׁלֹשׁ מְעָרוֹת מִשָּׁלֹשׁ רוּחוֹת וְרוּחַ רְבִיעִית שֶׁל חָצֵר פְּתוּחָה לַאֲוִיר הָעוֹלָם, אֲפִלּוּ אֵינוֹ מְרֻחָק מִפֶּתַח הַמְּעָרָה אֶלָּא כָּל שֶׁהוּא, טָהוֹר, וּבִלְבַד שֶׁלֹּא יִגַּע לַמַּשְׁקוֹף שֶׁל פֶּתַח הַמְּעָרָה. וְהָנֵי מִלֵּי חֲצַר הַקֶּבֶר דִּמְסַיְּמָא מְחִצָּתָהּ, אֲבָל מֵת בְּעָלְמָא תּוֹפֵס אַרְבַּע אַמּוֹת ל��טֻמְאָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>:",
+    "hebrewBody": "<b>טָהוֹר עַד שֶׁיְהֵא בָהּ אַרְבַּע אַמּוֹת.</b> כָּל זְמַן שֶׁיֵּשׁ בָּהּ אַרְבַּע אַמּוֹת טָהוֹר הָעוֹמֵד בָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ז\"></i>. אֲבָל פְּחוּתָה מֵאַרְבַּע אַמּוֹת, טָמֵא הָעוֹמֵד בָּהּ. וְאִם אֵין שָׁם אֶלָּא שָׁלֹשׁ מְעָרוֹת מִשָּׁלֹשׁ רוּחוֹת וְרוּחַ רְבִיעִית שֶׁל חָצֵר פְּתוּחָה לַאֲוִיר הָעוֹלָם, אֲפִלּוּ אֵינוֹ מְרֻחָק מִפֶּתַח הַמְּעָרָה אֶלָּא כָּל שֶׁהוּא, טָהוֹר, וּבִלְבַד שֶׁלֹּא יִגַּע לַמַּשְׁקוֹף שֶׁל פֶּתַח הַמְּעָרָה. וְהָנֵי מִלֵּי חֲצַר הַקֶּבֶר דִּמְסַיְּמָא מְחִצָּתָהּ, אֲבָל מֵת בְּעָלְמָא תּוֹפֵס אַרְבַּע אַמּוֹת לְטֻמְאָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>:",
     "englishDH": "טהור עד שיהא בה ארבע אמות",
     "englishBody": "all the while that there are four cubits the person who stands in its midst is ritually pure. But less than four cubits, the person who stands in its midst is impure, but if there aren’t there other than three caves from three directions and the fourth direction of the courtyard is open to the airspace of the world, even if he isn’t is not distanced from the opening of the cave other than whatever the amount, he is pure, as long as he doesn’t touch the lintel of the opening of the cave. And these words [apply] when the courtyard of the grave is marked with a partition, but for a mere corpse [it takes only] four cubits for defilement."
   },
@@ -7707,7 +7706,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "רַבִּי מֵאִיר אוֹמֵר וֽכוּ'",
-    "hebrewBody": "<b>רַבִּי מֵאִיר אוֹמֵר וֽכוּ'.</b> וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר, אֶלָּא אַף עַל פִּי שֶׁאֵין לְךָ דָּבָר שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים וּמְטַמּ��א, חוּץ מֵאָדָם, מִכָּל מָקוֹם מְטַמְּאִים הֵן מִשּׁוּם גּוֹלֵל כָּל זְמַן שֶׁהֵן גּוֹלֵל לַקֶּבֶר:",
+    "hebrewBody": "<b>רַבִּי מֵאִיר אוֹמֵר וֽכוּ'.</b> וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר, אֶלָּא אַף עַל פִּי שֶׁאֵין לְךָ דָּבָר שֶׁיֵּשׁ בּוֹ רוּחַ חַיִּים וּמְטַמֵּא, חוּץ מֵאָדָם, מִכָּל מָקוֹם מְטַמְּאִים הֵן מִשּׁוּם גּוֹלֵל כָּל זְמַן שֶׁהֵן גּוֹלֵל לַקֶּבֶר:",
     "englishDH": "רבי מאיר אומר וכו'",
     "englishBody": "But the Halakha is not according to Rabbi Meir, but rather even though you don’t have a thing that is a living, breathing creature and it defiles, outside of a human being, nevertheless, they defile because of the top-fitting cover all the while that they are top-fitting covers for a burial cave."
   },
@@ -7806,7 +7805,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "שֶׁשָּׁמַע הַשּׁוֹמֵעַ",
-    "hebrewBody": "<b>שֶׁשָּׁמַע הַשּׁוֹמֵעַ.</b> כְּשֶׁנִּשְׁאֲלָה שְׁאֵלָה עַל יְדֵי מַעֲשֶׂה בְּבֵית הַמִּדְרָשׁ וְשָׁמַע ש��ֶטִּמְּאוּהוּ וְלֹא יָדַע מִשּׁוּם מָה טִמְּאוּהוּ. הֵם טִמְּאוּ אֶת הַמַּרְדֵּעַ מִשּׁוּם כֵּלִים הַמַּאֲהִילִים עַל הַמֵּת, שֶׁהַכְּלִי עַצְמוֹ הַמַּאֲהִיל עַל הַמֵּת טָמֵא בְּכָל שֶׁהוּא, דְּלֹא בָעִינַן פּוֹתֵחַ טֶפַח אֶלָּא לְהָבִיא אֶת הַטֻּמְאָה תַּחַת רֹאשׁוֹ הַשֵּׁנִי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>, וְטִמְּאוּ אֶת הָאִכָּר אוֹ מִטַּעַם חִבּוּרִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i> אוֹ מִשּׁוּם דַּהֲוֵי לֵיהּ כֵּלִים שֶׁנָּגְעוּ בַמֵּת וְאָדָם בַּכֵּלִים וְטָמֵא טֻמְאַת שִׁבְעָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i>. וְהַשּׁוֹמֵעַ טָעָה לוֹמַר דְּטִמְּאוּהוּ מִטַּעַם שֶׁהַמַּרְדֵּעַ מֵבִיא עָלָיו טֻמְאָה מִדִּין אֹהֶל:",
+    "hebrewBody": "<b>שֶׁשָּׁמַע הַשּׁוֹמֵעַ.</b> כְּשֶׁנִּשְׁאֲלָה שְׁאֵלָה עַל יְדֵי מַעֲשֶׂה בְּבֵית הַמִּדְרָשׁ וְשָׁמַע שֶׁטִּמְּאוּהוּ וְלֹא יָדַע מִשּׁוּם מָה טִמְּאוּהוּ. הֵם טִמְּאוּ אֶת הַמַּרְדֵּעַ מִשּׁוּם כֵּלִים הַמַּאֲהִילִים עַל הַמֵּת, שֶׁהַכְּלִי עַצְמוֹ הַמַּאֲהִיל עַל הַמֵּת טָמֵא בְּכָל שֶׁהוּא, דְּלֹא בָעִינַן פּוֹתֵחַ טֶפַח אֶלָּא לְהָבִיא אֶת הַטֻּמְאָה תַּחַת רֹאשׁוֹ הַשֵּׁנִי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i>, וְטִמְּאוּ אֶת הָאִכָּר אוֹ מִטַּעַם חִבּוּרִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i> אוֹ מִשּׁוּם דַּהֲוֵי לֵיהּ כֵּלִים שֶׁנָּגְעוּ בַמֵּת וְאָדָם בַּכֵּלִים וְטָמֵא טֻמְאַת שִׁבְעָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i>. וְהַשּׁוֹמֵעַ טָעָה לוֹמַר דְּטִמְּאוּהוּ מִטַּעַם שֶׁהַמַּרְדֵּעַ מֵבִיא עָלָיו טֻמְאָה מִדִּין אֹהֶל:",
     "englishDH": "ששמע השומע",
     "englishBody": "when the question was asked through an actual event/incident in the Bet Midrash/academy and he heard that they defiled and he did not know for what reason they defied it. They defiled the ox-goad because of the utensils that overshadow over the corpse, that the vessel itself that overshadows the corpse is impure regardless of the amount, for we don’t require an opening of a handbreadth other than to bring the defilement under its second head, and they defiled the farmer either because of either for the reason of connections or because he had vessels that touched the corpse and a person [who came in contact] with vessels and is impure for a period of seven days. But the listener erred to state that they defiled him for the reason that the ox-goad brings upon him defilement from the law of the tent."
   },
@@ -8048,7 +8047,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "הֲרֵי זֶה שְׁכוּנַת קְבָרוֹת",
-    "hebrewBody": "<b>הֲרֵי זֶה שְׁכוּנַת קְבָרוֹת.</b> וְנִכָּר שֶׁלְּשֵׁם קְבוּרָה נְתָנוּם שָׁם, וְאָסוּר לְפַנּוֹתָם, דְּקָנוּ מְקוֹמָם. וַאֲפִלּוּ מֵת אֶחָד אִם נִכָּר שֶׁלְּשֵׁם קְבוּרָה ��ְתָנוּהוּ שָׁם אָסוּר לְפַנּוֹתוֹ. אֶלָּא שֶׁבְּאֶחָד אוֹ בִשְׁנַיִם אָנוּ תוֹלִים שֶׁלֹּא נִקְבְּרוּ שָׁם אֶלָּא לְפִי שָׁעָה וְהָיָה דַעְתָּם לְפַנּוֹתָם, אֲבָל בִּשְׁלֹשָׁה מוּכָח שֶׁזֶּה מָקוֹם מְיֻחָד לִקְבָרוֹת. וְאֹרֶךְ הַמְּעָרָה דַּרְכָּהּ לִהְיוֹת שֵׁשׁ וְרָחְבָּהּ אַרְבַּע וַאֲלַכְסוֹנָהּ עוֹדֵף שְׁתֵּי אַמּוֹת דְּהַיְנוּ שְׁמֹנֶה, וּמִשּׁוּם הָכִי תְנַן מֵאַרְבָּעָה וְעַד שְׁמֹנֶה:",
+    "hebrewBody": "<b>הֲרֵי זֶה שְׁכוּנַת קְבָרוֹת.</b> וְנִכָּר שֶׁלְּשֵׁם קְבוּרָה נְתָנוּם שָׁם, וְאָסוּר לְפַנּוֹתָם, דְּקָנוּ מְקוֹמָם. וַאֲפִלּוּ מֵת אֶחָד אִם נִכָּר שֶׁלְּשֵׁם קְבוּרָה נְתָנוּהוּ שָׁם אָסוּר לְפַנּוֹתוֹ. אֶלָּא שֶׁבְּאֶחָד אוֹ בִשְׁנַיִם אָנוּ תוֹלִים שֶׁלֹּא נִקְבְּרוּ שָׁם אֶלָּא לְפִי שָׁעָה וְהָיָה דַעְתָּם לְפַנּוֹתָם, אֲבָל בִּשְׁלֹשָׁה מוּכָח שֶׁזֶּה מָקוֹם מְיֻחָד לִקְבָרוֹת. וְאֹרֶךְ הַמְּעָרָה דַּרְכָּהּ לִהְיוֹת שֵׁשׁ וְרָחְבָּהּ אַרְבַּע וַאֲלַכְסוֹנָהּ עוֹדֵף שְׁתֵּי אַמּוֹת דְּהַיְנוּ שְׁמֹנֶה, וּמִשּׁוּם הָכִי תְנַן מֵאַרְבָּעָה וְעַד שְׁמֹנֶה:",
     "englishDH": "הרי זה שכונת קבורות (behold, this is a graveyard)",
     "englishBody": "and it is recognized that to there burial is provided to them there, and it is prohibited to remove them, for they have acquired their place. And even,one corpse if it is known that to there burial was given to him, it is forbidden to remove him. But that for one or two we suspend [this view] that they were not buried there other than on a temporary basis and it was their intention to have them removed, but with three, it is proven that this is a special place for burials. And the length of the cave is its manner to be six [cubits] long and four [cubits] wide with a diagonal line of the surplus of two cubits which is eight. And because of this, it is taught [in our Mishnah]: “from four cubits and until eight.”"
   },
@@ -8070,7 +8069,7 @@
     "chunkIndex": 8,
     "status": "succeeded",
     "hebrewDH": "בּוֹדֵק מִמֶּנּוּ וּלְהַלָּן עֶשְׂרִים אַמָּה",
-    "hebrewBody": "<b>בּוֹדֵק מִמֶּנּוּ וּלְהַלָּן עֶשְׂרִים אַמָּה.</b> שֶׁהַמְּעָרָה אַרְבַּע אַמּוֹת רֹחַב עַל שֵׁשׁ אֹרֶךְ, וְהֶחָצֵר שֶׁהַמְּעָרוֹת פְּתוּחוֹת לוֹ מִכָּאן וּמִכָּאן, שֵׁשׁ עַל שֵׁשׁ, דְּהָכִי סְבִירָא לְהוּ לְרַבָּנָן בְּבָבָא בַתְרָא פֶּרֶק הַמּוֹכֵר פֵּרוֹת [דַּף קא], נִמְצָא אֹרֶךְ שְׁתֵּי מְעָרוֹת וְחָצֵר שֶׁבֵּינֵיהֶן שְׁמֹנֶה עֶשְׂרֵה אַמּוֹת, וּלְפִי שֶׁפְּעָמִים חוֹפְרִים מְעָרָה אַחַת בַּאֲלַכְסוֹנָהּ, וַאֲלַכְסוֹן שֶׁל מְעָרָה עוֹדֵף עַל רִבּוּעָהּ שְׁתֵּי אַמּוֹת, נִמְצְאוּ עֶשְׂרִים אַמָּה, שְׁמֹנֶה דִּמְעָרָה רִאשׁוֹנָה בַאֲלַכְסוֹנָהּ וְשֵׁשׁ דְּחָצֵר שֶׁבֵּין שְׁתֵּי הַמְּעָרוֹת וְשֵׁשׁ דִּמְעָרָה שְׁנִיָּה, דְּחַד אֲלַכְסוֹן אָמְרִינַן תְּרֵי אֲלַכְסוֹנֵי לֹא אָמְרִינַן, וְהַיְנוּ דְקָתָנֵי עֶשְׂרִים. וְעוֹד צָרִיךְ לִבְדֹּק מִלְּמַעְלָה וּמִלְּמַטָּה עֶשְׂרִים אַמָּה, דְּהַיְנוּ אַרְבָּעִים אַמָּה, דְּשֶׁמָּא זוֹ הִיא מְעָרָה שֶׁבְּמִזְרַח הֶחָצֵר וְיֵשׁ עֲדַיִן אַחֶרֶת כְּנֶגְדָּהּ בְּמַעֲרַב הֶחָצֵר, אִי נ��מִּי זוֹ הִיא שֶׁבְּמַעֲרַב הֶחָצֵר וְיֵשׁ עֲדַיִן אַחֶרֶת בְּמִזְרַח הֶחָצֵר:",
+    "hebrewBody": "<b>בּוֹדֵק מִמֶּנּוּ וּלְהַלָּן עֶשְׂרִים אַמָּה.</b> שֶׁהַמְּעָרָה אַרְבַּע אַמּוֹת רֹחַב עַל שֵׁשׁ אֹרֶךְ, וְהֶחָצֵר שֶׁהַמְּעָרוֹת פְּתוּחוֹת לוֹ מִכָּאן וּמִכָּאן, שֵׁשׁ עַל שֵׁשׁ, דְּהָכִי סְבִירָא לְהוּ לְרַבָּנָן בְּבָבָא בַתְרָא פֶּרֶק הַמּוֹכֵר פֵּרוֹת [דַּף קא], נִמְצָא אֹרֶךְ שְׁתֵּי מְעָרוֹת וְחָצֵר שֶׁבֵּינֵיהֶן שְׁמֹנֶה עֶשְׂרֵה אַמּוֹת, וּלְפִי שֶׁפְּעָמִים חוֹפְרִים מְעָרָה אַחַת בַּאֲלַכְסוֹנָהּ, וַאֲלַכְסוֹן שֶׁל מְעָרָה עוֹדֵף עַל רִבּוּעָהּ שְׁתֵּי אַמּוֹת, נִמְצְאוּ עֶשְׂרִים אַמָּה, שְׁמֹנֶה דִּמְעָרָה רִאשׁוֹנָה בַאֲלַכְסוֹנָהּ וְשֵׁשׁ דְּחָצֵר שֶׁבֵּין שְׁתֵּי הַמְּעָרוֹת וְשֵׁשׁ דִּמְעָרָה שְׁנִיָּה, דְּחַד אֲלַכְסוֹן אָמְרִינַן תְּרֵי אֲלַכְסוֹנֵי לֹא אָמְרִינַן, וְהַיְנוּ דְקָתָנֵי עֶשְׂרִים. וְעוֹד צָרִיךְ לִבְדֹּק מִלְּמַעְלָה וּמִלְּמַטָּה עֶשְׂרִים אַמָּה, דְּהַיְנוּ אַרְבָּעִים אַמָּה, דְּשֶׁמָּא זוֹ הִיא מְעָרָה שֶׁבְּמִזְרַח הֶחָצֵר וְיֵשׁ עֲדַיִן אַחֶרֶת כְּנֶגְדָּהּ בְּמַעֲרַב הֶחָצֵר, אִי נַמִּי זוֹ הִיא שֶׁבְּמַעֲרַב הֶחָצֵר וְיֵשׁ עֲדַיִן אַחֶרֶת בְּמִזְרַח הֶחָצֵר:",
     "englishDH": "בודק ממנו ולהלן עשרים אמה",
     "englishBody": "that the cave is four cubits wide by six in length, and the courtyard and the caves are open to him from here and from there, six [cubits] by six [cubits], for this is what the Rabbis hold in [Tractate] Bava Batra, in the chapter: \"המוכר פירות\" /He who sells fruit (Chapter 6) [folio 101a, see also the Gemara on folio 102a], it is found that the length of two caves and a courtyard that is between them is eighteen cubits, and because that sometimes they dig one cave in a diagonal, and the diagonal of a cave has a surplus on its square of two cubits, they are found to be twenty cubits, eighteen of the first cave with a diagonal and six [cubits] of the courtyard that is between the two caves and six [cubits] of the second cave, for one diagonal we have stated, two diagonals we have not stated. And that is what is taught [in the Mishnah] regarding twenty. And further one needs to check from above and below twenty cubits, and that is forty cubits, for perhaps this is a cave that is in the eastern part of the courtyard and there still another [cave] that is opposite on the western side of the courtyard; alternatively, this one is on the western side of the courtyard and there is still another on the eastern part of the courtyard."
   },
@@ -8136,7 +8135,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "אוֹכֵל בְּדִמְעוֹ",
-    "hebrewBody": "<b>אוֹכֵל בְּדִמְעוֹ.</b> אִם כֹּהֵן הוּא אוֹכֵל בִּתְרוּמָתוֹ. לְשׁוֹן מְלֵאָתְךָ וְדִמְעֲךָ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i> לֹא תְאַחֵר (שמות כב). וְאַף עַל גַּב דְּאֵין כֹּהֲנִים רַשָּׁאִין לִבְדֹּק שֶׁהֲרֵי ��ֵן מֻזְהָרִין עַל הַטֻּמְאָה, מִכָּל מָקוֹם אִי אִתְרְמֵי כֹּהֵן<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יד\"></i> וּבָדַק אֵינוֹ אָסוּר לֶאֱכֹל בִּתְרוּמָה הֵיכָא דְּלֹא אִתְחַזַּק שָׁם טֻמְאָה:",
+    "hebrewBody": "<b>אוֹכֵל בְּדִמְעוֹ.</b> אִם כֹּהֵן הוּא אוֹכֵל בִּתְרוּמָתוֹ. לְשׁוֹן מְלֵאָתְךָ וְדִמְעֲךָ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יג\"></i> לֹא תְאַחֵר (שמות כב). וְאַף עַל גַּב דְּאֵין כֹּהֲנִים רַשָּׁאִין לִבְדֹּק שֶׁהֲרֵי הֵן מֻזְהָרִין עַל הַטֻּמְאָה, מִכָּל מָקוֹם אִי אִתְרְמֵי כֹּהֵן<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יד\"></i> וּבָדַק אֵינוֹ אָסוּר לֶאֱכֹל בִּתְרוּמָה הֵיכָא דְּלֹא אִתְחַזַּק שָׁם טֻמְאָה:",
     "englishDH": "אוכל בדמאו",
     "englishBody": "if he is a Kohen, he eats of his heave-offering. It is the language of (Exodus 22:28): “You shall not put off the skimming of the first yield of your vats.” But even though the Kohanim are not permitted to check, they are warned about the defilement, nevertheless, if the Kohen happens by chance to check, he is not forbidden to eat heave-offering where it is not under the presumption of defilement being there."
   },
@@ -8279,7 +8278,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "וּבְמוֹרָד",
-    "hebrewBody": "<b>וּבְמוֹרָד.</b> כְּלוֹמַר, שִׁעוּר זֶה שֶׁאָמַרְנוּ לְתַנָּא קַמָּא וּלְרַבִּי יוֹסֵי לְמַר כִּדְאִית לֵיהּ וּלְמַר כִּדְאִית לֵיהּ, הָנֵי מִלֵּי כְשֶׁמּוֹלִיךְ הַמַּחֲרֵשָׁה בְּמוֹרָד, דִּמְגַלְגַּלְתּוֹ לְמֵרָחוֹק, וְהוּא הַדִּין כְּשֶׁהַקַּרְקַע שָׁוָה בְּמִישׁוֹר. אֲבָל בְּמַעֲלֶה, כְּשֶׁחוֹרֵשׁ וְעוֹלֶה, לְדִבְרֵי תַנָּא קַמָּא נוֹתֵן רֹבַע קַב כַּ��ְשִׁינִין עַל בֹּרֶךְ הַמַּחֲרֵשָׁה, הוּא עֵץ חָלוּל כָּפוּף עָשׂוּי כְעֵין בֶּרֶךְ שֶׁהַמַּחֲרֵשָׁה תְּקוּעָה בוֹ, וְעוֹשֶׂה בְּשׁוּלָיו נֶקֶב קָטָן כְּשִׁעוּר שֶׁיֵּצֵא מִמֶּנּוּ גַּרְעִין אֶחָד מִגַּרְעִינֵי הַכַּרְשִׁינִים, וּמוֹלִיךְ הַמַּחֲרֵשָׁה וְהַגַּרְעִינִים נוֹפְלִים מְעַט מְעַט, וּבְמָקוֹם שֶׁכָּלוּ הַכַּרְשִׁינִים שֶׁאֵין נוֹפֵל מֵהֶם הַרְבֵּה בְּיַחַד אֶלָּא שְׁלֹשָׁה גַרְעִינִים זֶה בְּצַד זֶה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>, שָׁם כָּלֶה בֵּית הַפְּרָס:",
+    "hebrewBody": "<b>וּבְמוֹרָד.</b> כְּלוֹמַר, שִׁעוּר זֶה שֶׁאָמַרְנוּ לְתַנָּא קַמָּא וּלְרַבִּי יוֹסֵי לְמַר כִּדְאִית לֵיהּ וּלְמַר כִּדְאִית לֵיהּ, הָנֵי מִלֵּי כְשֶׁמּוֹלִיךְ הַמַּחֲרֵשָׁה בְּמוֹרָד, דִּמְגַלְגַּלְתּוֹ לְמֵרָחוֹק, וְהוּא הַדִּין כְּשֶׁהַקַּרְקַע שָׁוָה בְּמִישׁוֹר. אֲבָל בְּמַעֲלֶה, כְּשֶׁחוֹרֵשׁ וְעוֹלֶה, לְדִבְרֵי תַנָּא קַמָּא נוֹתֵן רֹבַע קַב כַּרְשִׁינִין עַל בֹּרֶךְ הַמַּחֲרֵשָׁה, הוּא עֵץ חָלוּל כָּפוּף עָשׂוּי כְעֵין בֶּרֶךְ שֶׁהַמַּחֲרֵשָׁה תְּקוּעָה בוֹ, וְעוֹשֶׂה בְּשׁוּלָיו נֶקֶב קָטָן כְּשִׁעוּר שֶׁיֵּצֵא מִמֶּנּוּ גַּרְעִין אֶחָד מִגַּרְעִינֵי הַכַּרְשִׁינִים, וּמוֹלִיךְ הַמַּחֲרֵשָׁה וְהַגַּרְעִינִים נוֹפְלִים מְעַט מְעַט, וּבְמָקוֹם שֶׁכָּלוּ הַכַּרְשִׁינִים שֶׁאֵין נוֹפֵל מֵהֶם הַרְבֵּה בְּיַחַד אֶלָּא שְׁלֹשָׁה גַרְעִינִים זֶה בְּצַד זֶה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ו\"></i>, שָׁם כָּלֶה בֵּית הַפְּרָס:",
     "englishDH": "",
     "englishBody": ""
   },
@@ -8389,7 +8388,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "אוֹ שֶׁנִּמְצָא בָהּ קֶבֶר",
-    "hebrewBody": "<b>אוֹ שֶׁנִּמְצָא בָהּ קֶבֶר.</b> שֶׁחָרַשׁ וְאַחַר ��ָּךְ נִמְצָא. דְּבֵית הַפְּרָס דְּרַבָּנָן, וְלֹא קָנְסוּ לֵיהּ כֵּיוָן דְּלֹא יָדַע:",
+    "hebrewBody": "<b>אוֹ שֶׁנִּמְצָא בָהּ קֶבֶר.</b> שֶׁחָרַשׁ וְאַחַר כָּךְ נִמְצָא. דְּבֵית הַפְּרָס דְּרַבָּנָן, וְלֹא קָנְסוּ לֵיהּ כֵּיוָן דְּלֹא יָדַע:",
     "englishDH": "",
     "englishBody": ""
   },
@@ -8653,7 +8652,7 @@
     "chunkIndex": 13,
     "status": "succeeded",
     "hebrewDH": "בַּמֶּה דְבָרִים אֲמוּרִים בְּכֶרֶם הַנַּעֲשָׂה בֵית הַפְּרָס",
-    "hebrewBody": "<b>בַּמֶּה דְבָרִים אֲמוּרִים בְּכֶרֶם הַנַּעֲשָׂה בֵית הַפְּרָס.</b> שֶׁהָיוּ גְּפָנִים וְאִילָנוֹת נְטוּעִים בּוֹ קֹדֶם שֶׁנַּעֲשָׂה בֵּית הַפְּרָס: <b>אֲבָל הַנּוֹטֵעַ.</b> לְכַתְּחִלָּה בְּבֵית הַפְּרָס: <b>יִמָּכֵר לַשּׁוּק.</b> דְּקָנְסִינַן ל��יהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i>, מִפְּנֵי שֶׁלֹּא הָיָה לוֹ לִטַּע בְּבֵית הַפְּרָס. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewBody": "<b>בַּמֶּה דְבָרִים אֲמוּרִים בְּכֶרֶם הַנַּעֲשָׂה בֵית הַפְּרָס.</b> שֶׁהָיוּ גְּפָנִים וְאִילָנוֹת נְטוּעִים בּוֹ קֹדֶם שֶׁנַּעֲשָׂה בֵּית הַפְּרָס: <b>אֲבָל הַנּוֹטֵעַ.</b> לְכַתְּחִלָּה בְּבֵית הַפְּרָס: <b>יִמָּכֵר לַשּׁוּק.</b> דְּקָנְסִינַן לֵיהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ג\"></i>, מִפְּנֵי שֶׁלֹּא הָיָה לוֹ לִטַּע בְּבֵית הַפְּרָס. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "במה דברים אמורים כברם הנעשה בית הפרס",
     "englishBody": "that the vines and trees were planted in it prior to it becoming a field declared unclean on account of crushed bones carried over from a ploughed grave. But a person who touches it ab initio in the field declared unclean on account of crushed bones carried over from a ploughed grave [should sell them in the market]. ימכר לשוק – that we fine him, because he should not have planted in a field declared unclean on account of crushed bones carried over from a ploughed grave. But the Halakha is not according to Rabbi Yossi."
   },
@@ -8851,7 +8850,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וַעֲפָרָהּ טָהוֹר",
-    "hebrewBody": "<b>וַעֲפָרָהּ טָהוֹר.</b> דְּלֹא מַחְזְקִינַן בָּהּ טֻמְאָ�� כְּלָל:",
+    "hebrewBody": "<b>וַעֲפָרָהּ טָהוֹר.</b> דְּלֹא מַחְזְקִינַן בָּהּ טֻמְאָה כְּלָל:",
     "englishDH": "ועפרה טהור",
     "englishBody": "for we don’t presume defilement to it at all."
   },
@@ -9027,7 +9026,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "עַל אֲבָנִים שֶׁהוּא יָכוֹל לַהֲסִיטָן",
-    "hebrewBody": "<b>עַל אֲבָנִים שֶׁהוּא יָכוֹל לַהֲסִיטָן.</b> כְּגוֹן עַל גַּבֵּי אֲבָנִים שֶׁאֵינָן תְּקוּעוֹת וּקְבוּעוֹת בָּאָרֶץ וְהֵן נִסָּטוֹת מֵחֲמַת הָעוֹבֵר עֲלֵיהֶן, וְעֶצֶם כַּשְּׂעֹרָה נִסָּט מִכֹּחוֹ. וְרוֹכֵב עַל גַּבֵּי אָדָם אוֹ בְּהֵמָה [שֶׁכֹּחָן] רַע וְהוֹלִיכוּהוּ עֲלֵיהֶן, טָמֵא הָרוֹכֵב, דְּכֵיוָן דְּכֹחַ הַתַּחְתּוֹן רַע, מֵחֲמַת מַשָּׂא הָעֶלְיוֹן נִסְּטוּ וְהָוֵי כְּאִלּוּ הוּא מֵסִיט הָעֶצֶם. אֲבָל אִם הָיָה כֹּחַ הַנִּרְכָּב יָפֶה, לָא חֲשִׁיב הָרוֹכֵב כְּמֵסִיט הָעֶצֶם. וְהֵיכִי דָּמֵי אָדָם שֶׁכֹּחוֹ רַע, כָּל שֶׁרוֹכְבוֹ וְאַרְכֻּבּוֹתָיו נוֹקְשׁוֹת. וּבְהֵמָה שֶׁכּ��חָהּ רַע, כָּל שֶׁרוֹכְבָהּ וּמַטִּילָה גְּלָלִים:",
+    "hebrewBody": "<b>עַל אֲבָנִים שֶׁהוּא יָכוֹל לַהֲסִיטָן.</b> כְּגוֹן עַל גַּבֵּי אֲבָנִים שֶׁאֵינָן תְּקוּעוֹת וּקְבוּעוֹת בָּאָרֶץ וְהֵן נִסָּטוֹת מֵחֲמַת הָעוֹבֵר עֲלֵיהֶן, וְעֶצֶם כַּשְּׂעֹרָה נִסָּט מִכֹּחוֹ. וְרוֹכֵב עַל גַּבֵּי אָדָם אוֹ בְּהֵמָה [שֶׁכֹּחָן] רַע וְהוֹלִיכוּהוּ עֲלֵיהֶן, טָמֵא הָרוֹכֵב, דְּכֵיוָן דְּכֹחַ הַתַּחְתּוֹן רַע, מֵחֲמַת מַשָּׂא הָעֶלְיוֹן נִסְּטוּ וְהָוֵי כְּאִלּוּ הוּא מֵסִיט הָעֶצֶם. אֲבָל אִם הָיָה כֹּחַ הַנִּרְכָּב יָפֶה, לָא חֲשִׁיב הָרוֹכֵב כְּמֵסִיט הָעֶצֶם. וְהֵיכִי דָּמֵי אָדָם שֶׁכֹּחוֹ רַע, כָּל שֶׁרוֹכְבוֹ וְאַרְכֻּבּוֹתָיו נוֹקְשׁוֹת. וּבְהֵמָה שֶׁכֹּחָהּ רַע, כָּל שֶׁרוֹכְבָהּ וּמַטִּילָה גְּלָלִים:",
     "englishDH": "על אבנים שיכול להסיטן",
     "englishBody": "as for example on top of stones that are not lodged/placed and affixed in the ground and they can be moved on account of passing over them, and a human bone the size of a barleycorn is shaken from its position of strength, or rides upon a person or an animal [which cannot endure pressure and walks/treads upon them, the rider is impure, for since the strength at the bottom is bad/poor, on account of the load above, it was moved and it is as if he shakes the bone. But if if the strength of the one being driven has a strong legal right, the rider is not considered as if he shaking the bone. But how is that to be understood – that a person has a weak legal right? All that ride it and his knees and the surrounding parts knock against each other. But an animal whose strength is weak, all that ride it cause it to empty its bowels."
   },
@@ -9071,7 +9070,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "בְּזַעְפּוֹ",
-    "hebrewBody": "<b>בְּזַעְפּוֹ.</b> כְּשֶׁהַיָּם ה��ֹלֵךְ וְסוֹעֵר:",
+    "hebrewBody": "<b>בְּזַעְפּוֹ.</b> כְּשֶׁהַיָּם הוֹלֵךְ וְסוֹעֵר:",
     "englishDH": "בזעפו",
     "englishBody": "where the sea rages."
   },

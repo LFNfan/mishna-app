@@ -325,7 +325,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "הָאוֹכֵל שֻׁמְשְׁמִין בְּאֶצְבָּעוֹ",
-    "hebrewBody": "<b>הָאוֹכֵל שֻׁמְשְׁמִין בְּאֶצְבָּעוֹ.</b> כְּגוֹן שֶׁהִנִּיחַ שֻׁמְשְׁמִין בְּיָדוֹ אַחַת, וְאֶצְבָּעוֹ שֶׁבְּיָדוֹ הַשֵּׁנִית מַכְנִיסָהּ לְתוֹךְ פִּיו לְלַחְלְחָהּ בָּרֹק וְנוֹתְנָהּ בַּשֻּׁמְשְׁמִין שֶׁבְּיָדוֹ הַשֵּׁנִית וְהֵן נִדְבָּקִין בָּהּ וּמַכְנִיס בְּפִיו וְאוֹכֵל, וּמֵחֲמַת כּ��ן נִתְלַחְלְחָה הַיָּד שֶׁהַשֻּׁמְשְׁמִין בָּהּ, וְיֵשׁ בָּהּ מַשְׁקֶה טוֹפֵחַ:",
+    "hebrewBody": "<b>הָאוֹכֵל שֻׁמְשְׁמִין בְּאֶצְבָּעוֹ.</b> כְּגוֹן שֶׁהִנִּיחַ שֻׁמְשְׁמִין בְּיָדוֹ אַחַת, וְאֶצְבָּעוֹ שֶׁבְּיָדוֹ הַשֵּׁנִית מַכְנִיסָהּ לְתוֹךְ פִּיו לְלַחְלְחָהּ בָּרֹק וְנוֹתְנָהּ בַּשֻּׁמְשְׁמִין שֶׁבְּיָדוֹ הַשֵּׁנִית וְהֵן נִדְבָּקִין בָּהּ וּמַכְנִיס בְּפִיו וְאוֹכֵל, וּמֵחֲמַת כֵּן נִתְלַחְלְחָה הַיָּד שֶׁהַשֻּׁמְשְׁמִין בָּהּ, וְיֵשׁ בָּהּ מַשְׁקֶה טוֹפֵחַ:",
     "englishDH": "האוכל שומשמין",
     "englishBody": "as for example, that he placed sesame in one hand, and a finger that was on his second hand he places into his mouth to moisten with spittle and he places it on the sesame that is in his other hand and they become attached and he brings in his finger into his mouth and eats, and on account of this, the hand that the sesame was in is moistened. And there is liquid dripping."
   },
@@ -1314,8 +1314,8 @@
     "mishnaSegment": 2,
     "chunkIndex": 7,
     "status": "succeeded",
-    "hebrewDH": "טְמֵ��ִים",
-    "hebrewBody": "<b>טְמֵ��ִים.</b> הַמַּיִם. וְאִם נָפְלוּ עַל הַפֵּרוֹת, הִכְשִׁירוּם וְטִמְּאוּם כְּאַחַת:",
+    "hebrewDH": "טְמֵאִים",
+    "hebrewBody": "<b>טְמֵאִים.</b> הַמַּיִם. וְאִם נָפְלוּ עַל הַפֵּרוֹת, הִכְשִׁירוּם וְטִמְּאוּם כְּאַחַת:",
     "englishDH": "טמאים",
     "englishBody": "the waters [are impure]. But if they fell on the fruit and made them fit for Levitical uncleanness and defiled them as one."
   },
@@ -1502,7 +1502,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "הַנּוֹגְעִים בַּקֻּפָּה טְמֵאִים",
-    "hebrewBody": "<b>הַנּוֹגְעִים בַּקֻּפָּה טְמֵאִים.</b> שֶׁהַקֻּפָּה נַעֲשֵׂית רִאשׁוֹן כְּשֶׁנָּגַע בָּהּ אָדָם טָמֵא, וְהַתֻּרְמוֹסִים הַנּוֹג��עִים בַּקֻּפָּה הָווּ שֵׁנִי:",
+    "hebrewBody": "<b>הַנּוֹגְעִים בַּקֻּפָּה טְמֵאִים.</b> שֶׁהַקֻּפָּה נַעֲשֵׂית רִאשׁוֹן כְּשֶׁנָּגַע בָּהּ אָדָם טָמֵא, וְהַתֻּרְמוֹסִים הַנּוֹגְעִים בַּקֻּפָּה הָווּ שֵׁנִי:",
     "englishDH": "הנוגעים בקופה טמאים",
     "englishBody": "that the basket is made first-degree of ritual uncleanness when an impure person touched it/came in contact with it, and the lupines that touch the basket are second-degree of ritual impurity."
   },
@@ -1568,7 +1568,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְאִם בִּשְׁבִיל שֶׁיּוּדְחוּ יָדָיו",
-    "hebrewBody": "<b>וְאִם בִּשְׁבִיל שֶׁיּוּדְחוּ יָדָיו.</b> נִתְכַּוֵּן לִטֹּל אֶת הַפֵּרוֹת מִן הַמַּיִם, הַפֵּרוֹת הֲרֵי הֵן בְּכִי יֻתַּן וּמֻכְשָׁרִים לְקַבֵּל טֻמְאָה מִכָּאן וּלְהַבָּא<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>. דְּאַחְשְׁבַהּ לְהַךְ נְפִילַת פֵּרוֹת לִטֹּל יָדָיו בְּהַגְבָּהָתָן, וְהָוֵי לֵיהּ מַשְׁקֶה שֶׁסּוֹפוֹ לְרָצוֹן, דְּאַף עַל פִּי שֶׁאֵין תְּחִלּ��תוֹ לְרָצוֹן הֲרֵי זֶה בְּכִי יֻתַּן:",
+    "hebrewBody": "<b>וְאִם בִּשְׁבִיל שֶׁיּוּדְחוּ יָדָיו.</b> נִתְכַּוֵּן לִטֹּל אֶת הַפֵּרוֹת מִן הַמַּיִם, הַפֵּרוֹת הֲרֵי הֵן בְּכִי יֻתַּן וּמֻכְשָׁרִים לְקַבֵּל טֻמְאָה מִכָּאן וּלְהַבָּא<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ח\"></i>. דְּאַחְשְׁבַהּ לְהַךְ נְפִילַת פֵּרוֹת לִטֹּל יָדָיו בְּהַגְבָּהָתָן, וְהָוֵי לֵיהּ מַשְׁקֶה שֶׁסּוֹפוֹ לְרָצוֹן, דְּאַף עַל פִּי שֶׁאֵין תְּחִלָּתוֹ לְרָצוֹן הֲרֵי זֶה בְּכִי יֻתַּן:",
     "englishDH": "ואם בשביל שיודחו ידיו (and if he gave thought that his hands should be rinsed off)",
     "englishBody": "for he had intended to take the fruit/produce from the water, the fruit/produce is under the law of “when water is put,” (Leviticus 11:38), and they are fit/susceptible to receive ritual impurity from now on. For he had considered in this falling of fruit/produce to ritually wash his hands while lifting them up [out of the water], for these for him a liquid that ultimately will be intentional, and even though it is not intentional at the outset, they are under the law of “when water is put.”"
   },
@@ -1590,7 +1590,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "מַגַּע טֻמְאוֹת טְהוֹרָה",
-    "hebrewBody": "<b>מַגַּע טֻמְאוֹת טְהוֹרָה.</b> אִם לֹא הָיָה אַב הַטֻּמְאָה שֶׁנָּגַע בָּהּ, אֶלָּא רִאשׁוֹן לַטֻּמְאָה וְהוּא הַנִּקְרָא מַגַּע טֻמְאוֹת, כְּלוֹמַר הַנּוֹגֵעַ בַּאֲבוֹת הַטֻּמְאָה, אָז טְהוֹרָה הַקְּדֵרָה, לְפִי שֶׁאֵין כְּלִי חֶרֶס מְקַבֵּל טֻמְאָה אֶלָּא מֵאַב הַטֻּמְאָה, וְנִמְצָא שֶׁלֹּא נִטְמֵאת הַקְּדֵרָה אֶלָּא מֵחֲמַת מַשְׁקִים טְמֵאִים ��ֶׁבְּתוֹכָהּ שֶׁנִּטְמְאוּ וְחוֹזְרִים וּמְטַמְּאִים אוֹתָהּ, וּמִשּׁוּם הָכִי אֵינָהּ מְטַמְּאָה, שֶׁהֲרֵי הֻשְּׁקוּ הַמַּיִם שֶׁבְּתוֹכָהּ בְּמֵי מִקְוֶה וְנִטְהֲרוּ. אֲבָל שְׁאָר מַשְׁקִים כְּגוֹן יַיִן שֶׁמֶן וְחָלָב, אֵין הַמִּקְוֶה מְטַהֵר אוֹתָם, דְּלֹא סָלְקָא לְהוּ הַשָּׁקָה, הִלְכָּךְ חוֹזְרִים וּמְטַמְּאִים אֶת הַקְּדֵרָה, דְּרַבָּנָן גָּזְרוּ עַל הַמַּשְׁקִים שֶׁיִּהְיוּ מְטַמְּאִין כֵּלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, גְּזֵרָה מִשּׁוּם מַשְׁקֶה זָב וְזָבָה:",
+    "hebrewBody": "<b>מַגַּע טֻמְאוֹת טְהוֹרָה.</b> אִם לֹא הָיָה אַב הַטֻּמְאָה שֶׁנָּגַע בָּהּ, אֶלָּא רִאשׁוֹן לַטֻּמְאָה וְהוּא הַנִּקְרָא מַגַּע טֻמְאוֹת, כְּלוֹמַר הַנּוֹגֵעַ בַּאֲבוֹת הַטֻּמְאָה, אָז טְהוֹרָה הַקְּדֵרָה, לְפִי שֶׁאֵין כְּלִי חֶרֶס מְקַבֵּל טֻמְאָה אֶלָּא מֵאַב הַטֻּמְאָה, וְנִמְצָא שֶׁלֹּא נִטְמֵאת הַקְּדֵרָה אֶלָּא מֵחֲמַת מַשְׁקִים טְמֵאִים שֶׁבְּתוֹכָהּ שֶׁנִּטְמְאוּ וְחוֹזְרִים וּמְטַמְּאִים אוֹתָהּ, וּמִשּׁוּם הָכִי אֵינָהּ מְטַמְּאָה, שֶׁהֲרֵי הֻשְּׁקוּ הַמַּיִם שֶׁבְּתוֹכָהּ בְּמֵי מִקְוֶה וְנִטְהֲרוּ. אֲבָל שְׁאָר מַשְׁקִים כְּגוֹן יַיִן שֶׁמֶן וְחָלָב, אֵין הַמִּקְוֶה מְטַהֵר אוֹתָם, דְּלֹא סָלְקָא לְהוּ הַשָּׁקָה, הִלְכָּךְ חוֹזְרִים וּמְטַמְּאִים אֶת הַקְּדֵרָה, דְּרַבָּנָן גָּזְרוּ עַל הַמַּשְׁקִים שֶׁיִּהְיוּ מְטַמְּאִין כֵּלִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>, גְּזֵרָה מִשּׁוּם מַשְׁקֶה זָב וְזָבָה:",
     "englishDH": "מגע טומאות טהורה",
     "englishBody": "If it was not a primary source of ritual impurity that touched it, but rather a first-degree of ritual impurity, and he is called unclean [only by reason of] contact with unclean things, that is to say, he comes in contact with primary sources of ritual defilement, then the dish is ritually pure, for an earthenware vessel does not receive ritual defilement other than from a primary source of ritual defilement, and it is found that the dish was not defiled other than on account of impure liquids that were within it that had been defiled, and they go back and defile it, and because of this it does not defile, for the waters that were within it were dipped in the waters of a Mikveh/ritual bath and purified. But the rest of the liquids, as for example, wine, [olive] oil and milk, the ritual bath/Mikveh does not purify them, for they do not consider it the dipping of a vessel, filled with an unclean liquid, so as to make its surface level with the surface of the water into which it is dipped/contact between liquids (i.e., a ceremony of Levitical purification), therefore they return and defile the dish, for the Rabbis decreed upon liquids that they would defile, as a decree because of the liquid of a person afflicted with gonorrhea and/or a woman with a flux."
   },
@@ -1612,7 +1612,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "רַבִּי עֲקִיבָא אוֹמֵר אִם נִגְּבוּ מִיָּד",
-    "hebrewBody": "<b>רַבִּי עֲקִיבָא אוֹמֵר אִם נִגְּבוּ מִיָּד.</b> רַבִּי עֲקִיבָא לֹא פָלֵיג אַתַּנָּא קַמָּא. דִּסְתָם קִילוֹן אֵינוֹ מִתְנַגֵּב עַד שְׁלֹשָׁה יָמִים, וְתַנָּא קַמָּא בִּסְתָם אַיְרֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יא\"></i>. וְהָכִי מוּכָח בְּהֶדְיָא ב��ַתּוֹסֶפְתָּא, דְּמוֹדֶה רַבִּי עֲקִיבָא בִּסְתָם שֶׁהוּא שְׁלֹשָׁה יָמִים:",
+    "hebrewBody": "<b>רַבִּי עֲקִיבָא אוֹמֵר אִם נִגְּבוּ מִיָּד.</b> רַבִּי עֲקִיבָא לֹא פָלֵיג אַתַּנָּא קַמָּא. דִּסְתָם קִילוֹן אֵינוֹ מִתְנַגֵּב עַד שְׁלֹשָׁה יָמִים, וְתַנָּא קַמָּא בִּסְתָם אַיְרֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יא\"></i>. וְהָכִי מוּכָח בְּהֶדְיָא בַּתּוֹסֶפְתָּא, דְּמוֹדֶה רַבִּי עֲקִיבָא בִּסְתָם שֶׁהוּא שְׁלֹשָׁה יָמִים:",
     "englishDH": "רבי עקיבא אומר אם נגבו מיד",
     "englishBody": "Rabbi Akiba does not argue with the first Tanna/teacher, for a mere קילון/swipe and bucket for drawing water does not dry until three days. And the first Tanna/teacher is speaking about a mere קילון/swipe and bucket. But this is found explicitly in the Tosefta (Tractate Makhshirin, Chapter 2, Halakha 9) that Rabbi Akiba admits that with a mere קילון/swape-pipe it is three days."
   },
@@ -1699,8 +1699,8 @@
     "mishnaSegment": 10,
     "chunkIndex": 8,
     "status": "succeeded",
-    "hebrewDH": "טְהוֹרִי��",
-    "hebrewBody": "<b>טְהוֹרִי��.</b> שֶׁבִּטְּלוּ אוֹתָן. וְאֵין הֲלָכָה כְּרַבִּי שִׁמְעוֹן:",
+    "hebrewDH": "טְהוֹרִין",
+    "hebrewBody": "<b>טְהוֹרִין.</b> שֶׁבִּטְּלוּ אוֹתָן. וְאֵין הֲלָכָה כְּרַבִּי שִׁמְעוֹן:",
     "englishDH": "טהורין",
     "englishBody": "that they nullified them. But the Halakha is not according to Rabbi Shimon."
   },
@@ -1777,7 +1777,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "טִהֲרוּ שְׁנִיִּים",
-    "hebrewBody": "<b>טִהֲרוּ שְׁנִיִּים.</b> שֶׁהָיוּ עַל יְדֵי שִׁכְרוּת וְ��ֹא לְרָצוֹן:",
+    "hebrewBody": "<b>טִהֲרוּ שְׁנִיִּים.</b> שֶׁהָיוּ עַל יְדֵי שִׁכְרוּת וְלֹא לְרָצוֹן:",
     "englishDH": "טיהרו שניים",
     "englishBody": "that were [upon him] through the drunkenness [of his fellow] and not acceptable/intentional."
   },
@@ -2063,7 +2063,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְהַצַּפָּחַת",
-    "hebrewBody": "<b>וְהַצַּפָּחַת.</b> מַאֲכָל עָשׂוּי מִקֶּמַח וּדְבַשׁ וְהוּא רַךְ כָּל כָּךְ שֶׁיְּכוֹלִים לְהַצִּיקוֹ. וְדוֹמֶה לוֹ כְּצ��פִּיחִית בִּדְבַשׁ [שְׁמוֹת טז]:",
+    "hebrewBody": "<b>וְהַצַּפָּחַת.</b> מַאֲכָל עָשׂוּי מִקֶּמַח וּדְבַשׁ וְהוּא רַךְ כָּל כָּךְ שֶׁיְּכוֹלִים לְהַצִּיקוֹ. וְדוֹמֶה לוֹ כְּצַפִּיחִית בִּדְבַשׁ [שְׁמוֹת טז]:",
     "englishDH": "והצפחת (or a tenacious batter dripped on a hot griddle/a sort of waffle)",
     "englishBody": "food made from flour and הhoney and it is so soft that they are able to pour it and similar to it (Exodus 16:31): “it tasted like wafers in honey.”"
   },
@@ -2195,7 +2195,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "הַיַּיִן שֶׁבַּכַּף טָהוֹר",
-    "hebrewBody": "<b>הַיַּיִן שֶׁבַּכַּף טָהוֹר.</b> וְאֵינוֹ מַכְשִׁ��ר, דְּלֹא הֻחְשַׁב לִהְיוֹת מַשְׁקֶה עַד שֶׁיְּעָרֶה אוֹתוֹ לְתוֹךְ הַכְּלִי. וּכְמוֹ שֶׁאֵין לוֹ תּוֹרַת מַשְׁקֶה לְעִנְיַן הֶכְשֵׁר, כָּךְ אֵין לוֹ תּוֹרַת מַשְׁקֶה לְעִנְיַן טֻמְאָה וּלְעִנְיַן יֵין נֶסֶךְ:",
+    "hebrewBody": "<b>הַיַּיִן שֶׁבַּכַּף טָהוֹר.</b> וְאֵינוֹ מַכְשִׁיר, דְּלֹא הֻחְשַׁב לִהְיוֹת מַשְׁקֶה עַד שֶׁיְּעָרֶה אוֹתוֹ לְתוֹךְ הַכְּלִי. וּכְמוֹ שֶׁאֵין לוֹ תּוֹרַת מַשְׁקֶה לְעִנְיַן הֶכְשֵׁר, כָּךְ אֵין לוֹ תּוֹרַת מַשְׁקֶה לְעִנְיַן טֻמְאָה וּלְעִנְיַן יֵין נֶסֶךְ:",
     "englishDH": "היין שבכף טהור",
     "englishBody": "and it doesn’t make it susceptible/fit [to receive ritual defilement], but it was not considered to be a liquid until he would empty it into the [other] vessel. And it is like he lacks a designation of liquids in regard to susceptibility [for ritual impurity, so also he lacks a designation of liquids regarding defilement and regarding wine poured as a libation."
   },
@@ -2294,7 +2294,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "שֶׁל בֵּית הַשְּׁוָקִים טְמֵאִין",
-    "hebrewBody": "<b>שֶׁל בֵּית הַשְּׁוָקִים טְמֵאִין.</b> לְפִי שֶׁהַמּוֹכְרִים רְגִילִים לְזַלֵּף עֲלֵיהֶן מַיִם כְּדֵי לְלַחְלְחָן, וְהֵן מֻכְשָׁרִין לְקַבֵּל טֻמְאָה, וְהַיָּדַיִם מְמַשְׁמְשִׁים בָּהֶן תָּמִיד, הִלְכָּךְ הֵן בְּחֶז��קַת טֻמְאָה:",
+    "hebrewBody": "<b>שֶׁל בֵּית הַשְּׁוָקִים טְמֵאִין.</b> לְפִי שֶׁהַמּוֹכְרִים רְגִילִים לְזַלֵּף עֲלֵיהֶן מַיִם כְּדֵי לְלַחְלְחָן, וְהֵן מֻכְשָׁרִין לְקַבֵּל טֻמְאָה, וְהַיָּדַיִם מְמַשְׁמְשִׁים בָּהֶן תָּמִיד, הִלְכָּךְ הֵן בְּחֶזְקַת טֻמְאָה:",
     "englishDH": "של בית השוקים טמאים",
     "englishBody": "because he sellers are accustomed to sprinkle upon them water in order to moisten them and they are made fit to receive ritual defilement, and the hands always handle/touch them. Therefore, they are presumed to be defiled."
   },
@@ -2327,7 +2327,7 @@
     "chunkIndex": 9,
     "status": "succeeded",
     "hebrewDH": "הַחִילְקָה",
-    "hebrewBody": "<b>הַחִילְקָה.</b> חִטּ��ה כְתוּשָׁה וְנֶחְלַק כָּל גַּרְעִין לִשְׁנַיִם:",
+    "hebrewBody": "<b>הַחִילְקָה.</b> חִטָּה כְתוּשָׁה וְנֶחְלַק כָּל גַּרְעִין לִשְׁנַיִם:",
     "englishDH": "החילקה (split grain, grist, grits)",
     "englishBody": "wheat that is pounded and each kernel/stone is divided into two."
   },
@@ -2503,7 +2503,7 @@
     "chunkIndex": 1,
     "status": "succeeded",
     "hebrewDH": "שִׁבְעָה מַשְׁקִין הֵן",
-    "hebrewBody": "<b>שִׁבְעָה מַשְׁקִין הֵן.</b> לְפִי שֶׁנֶּאֱמַר בְּטֻמְאַת אֳכָלִים (ויקרא יא) מִכָּל הָאֹכֶל אֲשֶׁר יֵאָכֵל אֲשֶׁר יָבֹא עָלָיו מַיִם יִטְמָא, אֵין לִי אֶלָּא מַיִם, מִנַּיִן לְרַבּוֹת הַיַּיִן וְהַשֶּׁמֶן וְהֶחָלָב וְהַדְּבַשׁ וְהַדָּם וְהַטַּל, תַּלְמוּד לוֹמַר וְכָל מַשְׁקֶה אֲשֶׁר יִשָּׁתֶה. וְאִי וְכָל מַשְׁקֶה, יָכוֹל מֵי תוּתִים מֵי רִמּוֹנִים וּשְׁאָר כָּל מֵי פֵרוֹת, תַּלְמוּד לוֹמַר מַיִם, מַה מַּיִם מְיֻחָדִים שֶׁאֵין לָהֶם שֵׁם לְוַי, אַף הַיַּיִן וְהַשֶּׁמֶן וְהֶחָלָב וְהַדְּבַשׁ וְהַדָּם וְהַטַּל שֶׁאֵין לָהֶם שֵׁם לְוַי, יָצְאוּ מֵי תוּתִים מֵי רִמּוֹנִים וּשְׁאָר כָּל מֵי פֵרוֹת שֶׁיֵּשׁ לָהֶם שֵׁם לְוַי, וּדְבַשׁ דְּבוֹרִים אֵין לוֹ שׁ��ם לְוַי, דִּדְבַשׁ סְתָם אִקְּרֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ט\"></i>. וְעוֹד שָׁנִינוּ בַתּוֹסֶפְתָּא דְשַׁבָּת פֶּרֶק ט', מִנַּיִן לְדָם שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (במדבר כג) וְדַם חֲלָלִים יִשְׁתֶּה. מִנַּיִן לְיַיִן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (דברים לב) וְדַם עֵנָב תִּשְׁתֶּה חָמֶר. מִנַּיִן לִדְבַשׁ שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שם) וַיֵּנִקֵהוּ דְבַשׁ מִסֶּלַע. מִנַּיִן לְשֶׁמֶן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (ישעיה כה) מִשְׁתֵּה שְׁמָנִים. מִנַּיִן לְחָלָב שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שופטים ד) וַתִּפְתַּח אֶת נֹאוד הֶחָלָב וַתַּשְׁקֵהוּ. מִנַּיִן לְטַל שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שם ו) וַיִּמֶץ טַל מִן הַגִּזָּה מְלוֹא הַסֵּפֶל מָיִם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>. מִנַּיִן לְדִמְעוֹת הָעַיִן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (תהלים פ) וַתַּשְׁקֵמוֹ בִּדְמָעוֹת שָׁלִישׁ. מִנַּיִן לְמֵי הָאַף שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (ירמיה ט) וְעַפְעַפֵּינוּ יִזְּלוּ מָיִם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יא\"></i>:",
+    "hebrewBody": "<b>שִׁבְעָה מַשְׁקִין הֵן.</b> לְפִי שֶׁנֶּאֱמַר בְּטֻמְאַת אֳכָלִים (ויקרא יא) מִכָּל הָאֹכֶל אֲשֶׁר יֵאָכֵל אֲשֶׁר יָבֹא עָלָיו מַיִם יִטְמָא, אֵין לִי אֶלָּא מַיִם, מִנַּיִן לְרַבּוֹת הַיַּיִן וְהַשֶּׁמֶן וְהֶחָלָב וְהַדְּבַשׁ וְהַדָּם וְהַטַּל, תַּלְמוּד לוֹמַר וְכָל מַשְׁקֶה אֲשֶׁר יִשָּׁתֶה. וְאִי וְכָל מַשְׁקֶה, יָכוֹל מֵי תוּתִים מֵי רִמּוֹנִים וּשְׁאָר כָּל מֵי פֵרוֹת, תַּלְמוּד לוֹמַר מַיִם, מַה מַּיִם מְיֻחָדִים שֶׁאֵין לָהֶם שֵׁם לְוַי, אַף הַיַּיִן וְהַשֶּׁמֶן וְהֶחָלָב וְהַדְּבַשׁ וְהַדָּם וְהַטַּל שֶׁאֵין לָהֶם שֵׁם לְוַי, יָצְאוּ מֵי תוּתִים מֵי רִמּוֹנִים וּשְׁאָר כָּל מֵי פֵרוֹת שֶׁיֵּשׁ לָהֶם שֵׁם לְוַי, וּדְבַשׁ דְּבוֹרִים אֵין לוֹ שֵׁם לְוַי, דִּדְבַשׁ סְתָם אִקְּרֵי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ט\"></i>. וְעוֹד שָׁנִינוּ בַתּוֹסֶפְתָּא דְשַׁבָּת פֶּרֶק ט', מִנַּיִן לְדָם שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (במדבר כג) וְדַם חֲלָלִים יִשְׁתֶּה. מִנַּיִן לְיַיִן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (דברים לב) וְדַם עֵנָב תִּשְׁתֶּה חָמֶר. מִנַּיִן לִדְבַשׁ שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שם) וַיֵּנִקֵהוּ דְבַשׁ מִסֶּלַע. מִנַּיִן לְשֶׁמֶן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (ישעיה כה) מִשְׁתֵּה שְׁמָנִים. מִנַּיִן לְחָלָב שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שופטים ד) וַתִּפְתַּח אֶת נֹאוד הֶחָלָב וַתַּשְׁקֵהוּ. מִנַּיִן לְטַל שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (שם ו) וַיִּמֶץ טַל מִן הַגִּזָּה מְלוֹא הַסֵּפֶל מָיִם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"י\"></i>. מִנַּיִן לְדִמְעוֹת הָעַיִן שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (תהלים פ) וַתַּשְׁקֵמוֹ בִּדְמָעוֹת שָׁלִישׁ. מִנַּיִן לְמֵי הָאַף שֶׁהוּא מַשְׁקֶה, שֶׁנֶּאֱמַר (ירמיה ט) וְעַפְעַפֵּינוּ יִזְּלוּ מָיִם<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יא\"></i>:",
     "englishDH": "שבעה משקין הן",
     "englishBody": "because it is stated regarding ritual impurity of foods (Leviticus 11:34): “As to any food that may be eaten, it shall become impure if it came in contact with water,” I have [established] only water, from where [do I learn] to include wine and [olive] oil, and milk and honey and blood and dew? The inference teaches us (Leviticus 11:34): “as to any liquid that may be drunk/וכל משקה אשר ישתה\",” and if \"וכל משקה\"/as to any liquid, I might think, mulberry juice, pomegranate juice and the rest of all the fruit juices, the inference teaches us, “[if it came in contact with] water;” just as water is particular that it lacks an epithet, even wine and [olive] oil and milk and honey and blood and dew, lack an epithet, excluding mulberry juice and pomegranate juice and the rest of fruit juices that have an epithet, but bees honey lacks an epithet, for it is called merely honey. And further, we learned in the Tosefta of [Tractate] Shabbat in chapter 9 (Halakhot 24-28): From where do we learn [in the Torah] that blood is a liquid? As it states (Numbers 23:24): “And drink the blood of the slain.” From where [in the Torah] do we learn that wine is a liquid? As it states (Deuteronomy 32:14): “And foaming grape-blood was your drink.” From where [in the Torah] do we learn that honey is a liquid? As it states (Deuteronomy 32:13): “He fed him honey from the crag.” From where [in the Bible] do we learn that [olive] oil is a liquid? As it states (Isaiah 25:6): “A banquet of rich viands/liquid oils.” From where [in the Bible] do we learn that milk is a liquid? As it states (Judges 4:19): “She opened a skin of milk and gave him some to drink.” From where [in the Bible] do we learn that dew is a liquid? As it states (Judges 6:38): “He squeezed the fleece and wrong out the dew from the fleece, a bowlful of water.” From where [in the Bible] do we learn that the tears of the eye are a liquid? As it states (Psalms 80:6): “Made them drink great measures of tears.” From where [in the Bible] do we learn that the water of the nose is a liquid? As it states (Jeremiah 9:17): “That our eyes may run with tears, our pupils flow with water.”"
   },
@@ -2525,7 +2525,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וּמֻתָּר בַּאֲכִילָה",
-    "hebrewBody": "<b>וּמֻתָּר בַּאֲכִילָה.</b> דְּלֹא תֵימָא הוֹאִיל וְהַצִּרְעָה שֶׁרֶץ הָעוֹף הוּא וְטָמֵא, הַדְּבַשׁ הַיּוֹצֵא מִמֶּנּוּ נַמִּי יְהֵא טָמֵא, דְּסָלְקָא דַעְתָּךְ אֲמֵינָא דְּדַוְקָא דְבַשׁ דְּבוֹרִים רַבְּיֵהּ קְרָא לְהֶתֵּרָא שֶׁאֵין לוֹ שֵׁם לְוַי, אֲבָל דְּבַשׁ צְרָעִים שֶׁיֵּשׁ לוֹ שֵׁם לְוַי לֹא יְהֵא מֻתָּר, קָא מַשְׁמַע לָן דְּבַשׁ צִרְעָה טָהוֹר וּמֻתָּר. דְּמִפְּנֵי מָה אָמְרוּ דְּבַשׁ דְּבוֹרִים מֻתָּר, מִפְּנֵי שֶׁמַּכְנִיסוֹת אוֹתָן לְגוּפָן וְאֵ��נָן מְמַצּוֹת אוֹתוֹ מִגּוּפָן, דְּבַשׁ צְרָעִים נַמִּי מַכְנִיסוֹת אוֹתוֹ לְגוּפָן וְאֵין מְמַצּוֹת אוֹתוֹ מִגּוּפָן:",
+    "hebrewBody": "<b>וּמֻתָּר בַּאֲכִילָה.</b> דְּלֹא תֵימָא הוֹאִיל וְהַצִּרְעָה שֶׁרֶץ הָעוֹף הוּא וְטָמֵא, הַדְּבַשׁ הַיּוֹצֵא מִמֶּנּוּ נַמִּי יְהֵא טָמֵא, דְּסָלְקָא דַעְתָּךְ אֲמֵינָא דְּדַוְקָא דְבַשׁ דְּבוֹרִים רַבְּיֵהּ קְרָא לְהֶתֵּרָא שֶׁאֵין לוֹ שֵׁם לְוַי, אֲבָל דְּבַשׁ צְרָעִים שֶׁיֵּשׁ לוֹ שֵׁם לְוַי לֹא יְהֵא מֻתָּר, קָא מַשְׁמַע לָן דְּבַשׁ צִרְעָה טָהוֹר וּמֻתָּר. דְּמִפְּנֵי מָה אָמְרוּ דְּבַשׁ דְּבוֹרִים מֻתָּר, מִפְּנֵי שֶׁמַּכְנִיסוֹת אוֹתָן לְגוּפָן וְאֵינָן מְמַצּוֹת אוֹתוֹ מִגּוּפָן, דְּבַשׁ צְרָעִים נַמִּי מַכְנִיסוֹת אוֹתוֹ לְגוּפָן וְאֵין מְמַצּוֹת אוֹתוֹ מִגּוּפָן:",
     "englishDH": "ומותר באכילה",
     "englishBody": "that you should not say that since the hornet is the creeping insect of the fowl and it is impure, the honey that comes from it would also be impure, for you might think that I would say that specifically the honey of bees is included by Scripture to be permitted, for it lacks an epithet, but the honey of hornets which has an epithet would not be permitted, it comes to teach us that the honey of hornets is pure and permitted, because of what they said: the honey of bees is permitted because they bring them into their bodies and they don’t furnish it from their bodies, the honey of hornets also brings them into their bodies but does not furnish it from their bodies."
   },

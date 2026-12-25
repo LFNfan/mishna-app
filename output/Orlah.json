@@ -226,7 +226,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "חָזְרָה הַזְּקֵנָה לִהְיוֹת כַּבְּרֵכָה",
-    "hebrewBody": "<b>חָזְרָה הַזְּקֵנָה לִהְיוֹת כַּבְּרֵכָה.</b> וּשְׁנֵיהֶם, הַזְּקֵנָה וְהַבְּרֵכָה הֲווֹ כְּאִלּוּ נִטְּעוּ עַתָּה, וּמוֹנִים ל��הֶם שָׁלֹשׁ שָׁנִים מִשָּׁעָה שֶׁנֶּעֱקַר הָאִילָן:",
+    "hebrewBody": "<b>חָזְרָה הַזְּקֵנָה לִהְיוֹת כַּבְּרֵכָה.</b> וּשְׁנֵיהֶם, הַזְּקֵנָה וְהַבְּרֵכָה הֲווֹ כְּאִלּוּ נִטְּעוּ עַתָּה, וּמוֹנִים לָהֶם שָׁלֹשׁ שָׁנִים מִשָּׁעָה שֶׁנֶּעֱקַר הָאִילָן:",
     "englishDH": "חזרה הזקנה להיות כבריכה",
     "englishBody": "and both of them – the old [tree] and the young shoot- are as if they were planted now and we count for the three years from the time when the tree was uprooted."
   },
@@ -260,7 +260,7 @@
     "status": "succeeded",
     "hebrewDH": "סִפּוּק גְּפָנִים",
     "hebrewBody": "<b>סִפּוּק גְּפָנִים.</b> דֶּרֶךְ עוֹבְדֵי אֲדָמָה שֶׁלּוֹקְחִים זְמוֹרָה אֲרֻכָּהּ מִגֶּפֶן זוֹ וּמוֹשְׁכִים אוֹתָהּ לַגֶּפֶן שֶׁבְּצִדָּהּ וּמַרְכִּיבִין הַזְּמוֹרָה בַּגֶּפֶן, וְזֶהוּ הַנִּקְרָא סִפּוּק<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יא\"></i>, וּפָטוּר מִן הָעָרְלָה. וְהָא דִתְנַן אֶחָד הַנּוֹטֵעַ וְאֶחָד הַמַּבְרִיךְ וְאֶחָד הַמַּרְכִּיב חַיָּב בָּעָרְלָה, הָתָם מַיְרֵי כְּשֶׁחָתַךְ הַזְּמוֹרָה מִן הַגֶּפֶן אוֹ הַיִּחוּר מִן הָאִילָן, וְאַחַר כָּךְ הִבְרִיכָן אוֹ הִרְכִּיבָן:",
-    "englishDH": "ספוק ג��נים",
+    "englishDH": "ספוק גפנים",
     "englishBody": "[the connection of grape vines (by training and engrafting)] – it is the manner of those who work the ground that they take a long vine-shoot from this grape-vine and stretch it to the grape-vine that is by its side and engraft the vine-shoot on to the grape-vine. That is what is called “engrafting,” and it is exempt from the laws of Orlah. But that which is taught in the Mishnah (Tractate Sotah, Chapter 8, Mishnah 2 and Tosefta Rosh Hashanah 1:4) – that all are the same are the ones who plant such a tree, who sink them into the ground, and who graft them – are liable for Orlah. There they are speaking about when he severs the vine-shoot from the vine or the young shoot from the tree and afterwards sinks them or engrafts them."
   },
   {
@@ -567,7 +567,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "וּמִצְטָרְפִין זֶה עִם זֶה",
-    "hebrewBody": "<b>וּמִצְטָרְפִין זֶה עִם זֶה.</b> אִם נָפְלָה סְאָה אַחַת מִכֻּלָּן לְפָחוֹת מִמֵּאָה חֻלִּין מְקַדַּשְׁתָּן. וּבְהָא מוֹדוּ כֻּלֵּי עַלְמָא דְּמִצְטָרְפִין, דְּשֵׁם אֶחָד נִינ��הוּ וְכוּלְהוּ מִקַּרְיָן תְּרוּמָה דְּבַחַלָּה כְּתִיב (שם טו) חַלָּה תָּרִימוּ תְרוּמָה, וּבִכּוּרִים נַמִּי אִקְרוּ תְּרוּמָה, דְּאָמַר מַר וּתְרוּמַת יָדֶךָ אֵלּוּ בִּכּוּרִים דִּכְתִיב בְּהוּ (דברים כו) וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ:",
+    "hebrewBody": "<b>וּמִצְטָרְפִין זֶה עִם זֶה.</b> אִם נָפְלָה סְאָה אַחַת מִכֻּלָּן לְפָחוֹת מִמֵּאָה חֻלִּין מְקַדַּשְׁתָּן. וּבְהָא מוֹדוּ כֻּלֵּי עַלְמָא דְּמִצְטָרְפִין, דְּשֵׁם אֶחָד נִינְהוּ וְכוּלְהוּ מִקַּרְיָן תְּרוּמָה דְּבַחַלָּה כְּתִיב (שם טו) חַלָּה תָּרִימוּ תְרוּמָה, וּבִכּוּרִים נַמִּי אִקְרוּ תְּרוּמָה, דְּאָמַר מַר וּתְרוּמַת יָדֶךָ אֵלּוּ בִּכּוּרִים דִּכְתִיב בְּהוּ (דברים כו) וְלָקַח הַכֹּהֵן הַטֶּנֶא מִיָּדֶךָ:",
     "englishDH": "ומצטרפין זה עם זה",
     "englishBody": "if one Seah fell from all of them to less than one-hundred parts of non-consecrated produce, It sanctifies them, and in this everyone admits that they combine, for they are one denomination and they are all called Terumah/heave offering. For regarding Hallah, It is written (Numbers 15:20): “you shall set aside a loaf as a gift,” and the First Fruits/Bikkurim are also called Terumah, as the Master stated (Deuteronomy 12:17): “or your contributions/ותרומת ידך – these are First Fruits/Bikkurim, as it is written regarding them (Deuteronomy 26:4): “The priest shall take the basket from you hand [and set it in front of the altar of the LORD your God].”"
   },
@@ -591,7 +591,7 @@
     "hebrewDH": "עוֹלִין בְּאֶחָד וּמָאתַיִם",
     "hebrewBody": "<b>עוֹלִין בְּאֶחָד וּמָאתַיִם.</b> דְּגַבֵּי תְּרוּמָה כְּתִיב מְלֵאָה, (שמות כב) מְלֵאָתְךָ וְדִמְעֲךָ לֹא תְאַחֵר, וּבְכִלְאֵי הַכֶּרֶם כְּתִיב מְלֵאָה, (דברים כב) פֶּן תִּקְדַּשׁ הַמְּלֵאָה, מַה מְּלֵאָה הָאָמוּר לְהַלָּן עוֹלָה, כִּדְיָלְפִינַן מֵאֶת מִקְדְּשׁוֹ מִמֶּנּוּ, אַף כָּאן עוֹלָה. וּלְפִי שֶׁכָּפַל אִסּוּרוֹ, שֶׁהוּא אָסוּר בַּהֲנָאָה, כָּפְלוּ עֲלִיָּתוֹ וְצָרִיךְ מָאתַיִם. וְעָרְלָה יָלְפִינַן לַהּ מִכִּלְאַיִם לְפִי שֶׁהִיא אֲסוּרָה בַּהֲנָאָה כְּמוֹתָן:",
     "englishDH": "עולין באחד ומאתי'",
-    "englishBody": "regarding the heave offering, it is written \"מלאה\" (Exodus 22:28) “You shall not put off the skimming of the first yield of your vats. [You shall give Me the first-born of your sons],” and in the mixed seeds of the fields/כלאי הכרם, it is written \"מלא��\" (Deuteronomy 22:9): “[You shall not sow your vineyard with a second kind of seed,] else the crop – from the seed that you have sown [and the yield of the vineyard may not be used].” Just as [the word] \"מלאה\" that is stated further on (Deuteronomy 22:9) is offered up as we derive (Numbers 18:29): “the part thereof that is to be consecrated,” also here it is offered up, and because its prohibition is doubled for it is forbidden to derive benefit from it, they doubled its offering up, and it requires two-hundred [parts]. But Orlah we derive from Kilayim/the forbidden junction of heterogeneous animals by hybridization or by harnessing together, because it is prohibited to derive benefit like them."
+    "englishBody": "regarding the heave offering, it is written \"מלאה\" (Exodus 22:28) “You shall not put off the skimming of the first yield of your vats. [You shall give Me the first-born of your sons],” and in the mixed seeds of the fields/כלאי הכרם, it is written \"מלאה\" (Deuteronomy 22:9): “[You shall not sow your vineyard with a second kind of seed,] else the crop – from the seed that you have sown [and the yield of the vineyard may not be used].” Just as [the word] \"מלאה\" that is stated further on (Deuteronomy 22:9) is offered up as we derive (Numbers 18:29): “the part thereof that is to be consecrated,” also here it is offered up, and because its prohibition is doubled for it is forbidden to derive benefit from it, they doubled its offering up, and it requires two-hundred [parts]. But Orlah we derive from Kilayim/the forbidden junction of heterogeneous animals by hybridization or by harnessing together, because it is prohibited to derive benefit like them."
   },
   {
     "tractate": "Orlah",
@@ -666,7 +666,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְאַחַר כָּךְ נָפְלוּ שְׁלֹשָׁה קַבִּין שֶׁל עָרְלָה",
-    "hebrewBody": "<b>וְאַחַר כָּךְ נָפְלוּ שְׁלֹשָׁה קַבִּין שֶׁל עָרְלָה.</b> סְתָם מַתְנִיתִין כְּרַבִּי יְהוֹשֻׁעַ דְּאָמַר בְּפֶרֶק קַמָּא דִתְרוּמוֹת דִּתְרוּמָה עוֹלָה בְּמֵאָה וְעוֹד, הִלְכָּךְ כְּשֶׁנָּפְלָה סְאָה שֶׁל תְּרוּמָה לְתִשְׁעִים וָתֵשַׁע שֶׁל חֻלִּין, וְחָזְרוּ וְנָפְלוּ שָׁם שְׁלֹשָׁה קַבִּין ש��ֶל עָרְלָה וּמִצְטָרְפִין עִם הַחֻלִּין, שֶׁנִּמְצְאוּ שָׁם תִּשְׁעִים וָתֵשַׁע וְעוֹד שְׁלֹשָׁה קַבִּין חֻלִּין, הֲרֵי סְאָה שֶׁל תְּרוּמָה בְּטֵלָה בְּמֵאָה וְעוֹד. אִי נַמִּי מָצִינַן לְאוֹקְמָהּ כְּרַבִּי אֱלִיעֶזֶר דְּהִלְכְתָא כְּוָתֵיהּ דְּאָמַר תְּרוּמָה עוֹלָה בְּאֶחָד וּמֵאָה, וּכְגוֹן שֶׁנָּפְלָה סְאָה שֶׁל תְּרוּמָה לְתוֹךְ תִּשְׁעִים וְתֵשַׁע סְאִין וָחֵצִי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i> סְאָה שֶׁל חֻלִּין, וּשְׁלֹשָׁה קַבִּין הַלָּלוּ שֶׁל עָרְלָה שֶׁהוּא חֲצִי סְאָה מִצְטָרְפִין עִם הַחֻלִּין לְהַשְׁלִים לְשִׁעוּר מֵאָה שֶׁל חֻלִּין כְּדֵי שֶׁתַּעֲלֶה בְּאֶחָד וּמֵאָה:",
+    "hebrewBody": "<b>וְאַחַר כָּךְ נָפְלוּ שְׁלֹשָׁה קַבִּין שֶׁל עָרְלָה.</b> סְתָם מַתְנִיתִין כְּרַבִּי יְהוֹשֻׁעַ דְּאָמַר בְּפֶרֶק קַמָּא דִתְרוּמוֹת דִּתְרוּמָה עוֹלָה בְּמֵאָה וְעוֹד, הִלְכָּךְ כְּשֶׁנָּפְלָה סְאָה שֶׁל תְּרוּמָה לְתִשְׁעִים וָתֵשַׁע שֶׁל חֻלִּין, וְחָזְרוּ וְנָפְלוּ שָׁם שְׁלֹשָׁה קַבִּין שֶׁל עָרְלָה וּמִצְטָרְפִין עִם הַחֻלִּין, שֶׁנִּמְצְאוּ שָׁם תִּשְׁעִים וָתֵשַׁע וְעוֹד שְׁלֹשָׁה קַבִּין חֻלִּין, הֲרֵי סְאָה שֶׁל תְּרוּמָה בְּטֵלָה בְּמֵאָה וְעוֹד. אִי נַמִּי מָצִינַן לְאוֹקְמָהּ כְּרַבִּי אֱלִיעֶזֶר דְּהִלְכְתָא כְּוָתֵיהּ דְּאָמַר תְּרוּמָה עוֹלָה בְּאֶחָד וּמֵאָה, וּכְגוֹן שֶׁנָּפְלָה סְאָה שֶׁל תְּרוּמָה לְתוֹךְ תִּשְׁעִים וְתֵשַׁע סְאִין וָחֵצִי<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ד\"></i> סְאָה שֶׁל חֻלִּין, וּשְׁלֹשָׁה קַבִּין הַלָּלוּ שֶׁל עָרְלָה שֶׁהוּא חֲצִי סְאָה מִצְטָרְפִין עִם הַחֻלִּין לְהַשְׁלִים לְשִׁעוּר מֵאָה שֶׁל חֻלִּין כְּדֵי שֶׁתַּעֲלֶה בְּאֶחָד וּמֵאָה:",
     "englishDH": "ואח\"כ נפלו שלשה קבין של ערלה",
     "englishBody": "[and afterwards, three kabs/one-half a Seah of Orlah fell into it] – the anonymous Mishnah is according to Rabbi Yehoshua who stated in the first chapter of [Tractate] Terumot (Actually it is not in found in the first chapter, but rather, it is in the fourth chapter of Tractate Terumot, Mishnah 7). Therefore, when a Seah of Terumah fell into ninety-nine parts of unconsecrated produce, and then afterwards three Kabs (i.e., one half-a Seah) of Orlah fell there and combined with the unconsecrated produce, there were found there ninety-nine and another three kabs of unconsecrated produce, the Seah of heave-offering is nullified in one-hundred and a bit more. Alternatively, we have found to establish it according to Rabbi Eliezer (also quoted in Tractate Terumot, Chapter Four, Mishnah 7 who said one and one-hundred) and the Halakha is according to him who stated that Terumah raises up with one and one-hundred, such as the example where a Seah of Terumah that fell into ninety-nine Seah and one-half a Seah of unconsecrated produce, and these three Kab of Orlah – which is one-half of a Seah – combines with the Hullin/unconsecrated produce to complete the measurement of one hundred of unconsecrated produce so that it can be neutralized in one hundred and one."
   },
@@ -1062,7 +1062,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "וַחֲכָמִים אוֹמְרִים יַעֲלֶה בְּאֶחָד וּמָאתָיִם",
-    "hebrewBody": "<b>וַחֲכָמִים אוֹמְרִים יַעֲלֶה בְּאֶחָד וּמָאתָיִם.</b> לְטַעֲמַיְהוּ, דְּאָמְרֵי לְקַמָּן בְּפִרְקִין אֵין מְקַדֵּשׁ אֶלָּא ��ִׁשָּׁה דְבָרִים בִּלְבָד. וַהֲלָכָה כַּחֲכָמִים:",
+    "hebrewBody": "<b>וַחֲכָמִים אוֹמְרִים יַעֲלֶה בְּאֶחָד וּמָאתָיִם.</b> לְטַעֲמַיְהוּ, דְּאָמְרֵי לְקַמָּן בְּפִרְקִין אֵין מְקַדֵּשׁ אֶלָּא שִׁשָּׁה דְבָרִים בִּלְבָד. וַהֲלָכָה כַּחֲכָמִים:",
     "englishDH": "וחכ\"א יעלה באחד ומאתים",
     "englishBody": "according to their reasoning as they say further on in our chapter (see Mishnah 7)only six foods render [other foods] sanctified. And the Halakha is according to the Sages."
   },
@@ -1117,7 +1117,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "בְּשַׂק",
-    "hebrewBody": "<b>בְּשַׂק.</b> גַּבֵּי צֶמֶר תְּנָא בֶּגֶד וְגַבֵּי שֵׂעָר תְּנָא שַׂק דְּ��ָכִי אוֹרְחֵיהּ:",
+    "hebrewBody": "<b>בְּשַׂק.</b> גַּבֵּי צֶמֶר תְּנָא בֶּגֶד וְגַבֵּי שֵׂעָר תְּנָא שַׂק דְּהָכִי אוֹרְחֵיהּ:",
     "englishDH": "בשק",
     "englishBody": "concerning the wool, it teaches [in the Mishnah] the cloth, and concerning the hair, it teaches [in the Mishnah], sack, for this is the [normal] manner."
   },
@@ -1249,7 +1249,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "וְהָרָאוּי לְכִלְאֵי הַכֶּרֶם",
-    "hebrewBody": "<b>וְהָרָאוּי לְכִלְאֵי הַכֶּרֶם.</b> כְּגוֹן חֻלְפֵי תְּרָדִין וְקֻלְסֵי כְרוּב וּדְלַעַת יְוָנִ��ת. וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר וְלֹא כְרַבִּי עֲקִיבָא:",
+    "hebrewBody": "<b>וְהָרָאוּי לְכִלְאֵי הַכֶּרֶם.</b> כְּגוֹן חֻלְפֵי תְּרָדִין וְקֻלְסֵי כְרוּב וּדְלַעַת יְוָנִית. וְאֵין הֲלָכָה כְּרַבִּי מֵאִיר וְלֹא כְרַבִּי עֲקִיבָא:",
     "englishDH": "הראוי לכלאי הכרם",
     "englishBody": "such as beet shoots and cabbage stalks and Greek gourds, but the Halakha is not according to Rabbi Meir nor according to Rabbi Akiva."
   },
@@ -1326,7 +1326,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "וּבְחוּצָה לָאָרֶץ יוֹרֵד וְלוֹקֵט",
-    "hebrewBody": "<b>וּבְחוּצָה לָאָרֶץ יוֹרֵד וְלוֹקֵט.</b> הָעוֹבֵד כּוֹכָבִים יוֹרֵד וְלוֹקֵט בִּפְנֵי הַיִּשְׂרָאֵל וְיִשְׂרָאֵל קוֹנֶה מִמֶּנּוּ, וּבִלְבַד שֶׁלֹּא יִלְקֹט יִש��ְרָאֵל בַּיָּד:",
+    "hebrewBody": "<b>וּבְחוּצָה לָאָרֶץ יוֹרֵד וְלוֹקֵט.</b> הָעוֹבֵד כּוֹכָבִים יוֹרֵד וְלוֹקֵט בִּפְנֵי הַיִּשְׂרָאֵל וְיִשְׂרָאֵל קוֹנֶה מִמֶּנּוּ, וּבִלְבַד שֶׁלֹּא יִלְקֹט יִשְׂרָאֵל בַּיָּד:",
     "englishDH": "ובחו\"ל יורד ולוקט",
     "englishBody": "the idolater goes down and harvests in the presence of the Israelite, and the Israelite purchases it from him, as long is the Israelite does not harvest it by [his own] hand."
   },
@@ -1359,7 +1359,7 @@
     "chunkIndex": 8,
     "status": "succeeded",
     "hebrewDH": "וְהַכִּלְאַיִם מִדִּבְרֵי סוֹפְרִים",
-    "hebrewBody": "<b>וְהַכִּלְאַיִם מִדִּבְרֵי סוֹפְרִים.</b> דַּוְקָא כִּלְאֵי הַכֶּרֶם, כֵּיוָן דְּבָאָרֶץ חֲמִירֵי וַאֲסוּרִים בַּהֲנָאָה מִן הַתּוֹרָה, בְּחוּצָה לָאָרֶץ גָּזְרוּ בָהּ רַבָּנָן, אֲבָל כִּלְאֵי זְרָעִים דְּבָאָרֶץ שָׁרוּ בַּהֲנָאָה, בְּחוּצָה לָאָרֶץ לֹא גָזְרוּ בְּהוּ רַבָּנָן. וְהַרְכָּבַת הָאִילָן אֲסוּרָה בְּחוּצָה לָאָרֶץ מִן הַתּוֹרָה, דִּכְתִיב (שם יט) בְּהֶמְתּ��ךָ לֹא תַרְבִּיעַ כִּלְאַיִם שָׂדְךָ לֹא תִזְרַע כִּלְאָיִם, מַה בְּהֶמְתְּךָ בְּהַרְבָּעָה אַף שָׂדְךָ בְּהַרְכָּבָה, וּמַה בְּהֶמְתְּךָ בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ, אַף שָׂדְךָ בְּהַרְכָּבָה בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יח\"></i>:",
+    "hebrewBody": "<b>וְהַכִּלְאַיִם מִדִּבְרֵי סוֹפְרִים.</b> דַּוְקָא כִּלְאֵי הַכֶּרֶם, כֵּיוָן דְּבָאָרֶץ חֲמִירֵי וַאֲסוּרִים בַּהֲנָאָה מִן הַתּוֹרָה, בְּחוּצָה לָאָרֶץ גָּזְרוּ בָהּ רַבָּנָן, אֲבָל כִּלְאֵי זְרָעִים דְּבָאָרֶץ שָׁרוּ בַּהֲנָאָה, בְּחוּצָה לָאָרֶץ לֹא גָזְרוּ בְּהוּ רַבָּנָן. וְהַרְכָּבַת הָאִילָן אֲסוּרָה בְּחוּצָה לָאָרֶץ מִן הַתּוֹרָה, דִּכְתִיב (שם יט) בְּהֶמְתְּךָ לֹא תַרְבִּיעַ כִּלְאַיִם שָׂדְךָ לֹא תִזְרַע כִּלְאָיִם, מַה בְּהֶמְתְּךָ בְּהַרְבָּעָה אַף שָׂדְךָ בְּהַרְכָּבָה, וּמַה בְּהֶמְתְּךָ בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ, אַף שָׂדְךָ בְּהַרְכָּבָה בֵּין בָּאָרֶץ בֵּין בְּחוּצָה לָאָרֶץ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יח\"></i>:",
     "englishDH": "והכלאים מדברי סופרים",
     "englishBody": "especially mixed seeds from the vineyard, since in the Land [of Israel] they are strict and prohibit [deriving from it] benefit from the Torah; outside the Land [of Israel], the Rabbis decreed regarding this. But mixed seeds that are in the Land [of Israel] they permitted in deriving benefit; outside the Land [of Israel] the Rabbis did not decree regarding them. But the grafting of the tree is forbidden outside the Land [of Israel] from the Torah, as it is written (Leviticus 19:19): “[You shall observe My laws.] You shall not let your cattle mate with a different kind; you shall not sow your field with two kinds of seed.” Just as your cattle with mating, so your seed with grafting; just as your cattle whether in the Land [of Israel] or outside the Land [of Israel], even your field with regard to grafting, whether in the Land [of Israel] or outside the Land [of Israel]."
   }

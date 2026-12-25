@@ -138,7 +138,7 @@
     "chunkIndex": 13,
     "status": "succeeded",
     "hebrewDH": "בִּשְׁאָר כָּל הַטֻּמְאוֹת",
-    "hebrewBody": "<b>בִּשְׁאָר כָּל הַטֻּמְאוֹת.</b> דַּהֲוֵי ��ִבּוּר:",
+    "hebrewBody": "<b>בִּשְׁאָר כָּל הַטֻּמְאוֹת.</b> דַּהֲוֵי חִבּוּר:",
     "englishDH": "בשאר כל הטומאות",
     "englishBody": "that it is an attachment/connection."
   },
@@ -215,7 +215,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "טְמֵאִים בִּטְבוּל יוֹם",
-    "hebrewBody": "<b>טְמֵאִים בִּטְבוּל יוֹם.</b> מִשּׁוּם סֵיפָא דְּתָנֵי וְאֵין צָרִיךְ לוֹמַר בְּכָל הַטֻּמְאוֹת, נָקַט טְמֵאִים אֵצֶל טְבוּל יוֹם, וְאַף עַל גַּב דְּלֹא שַׁיָּךְ טֻמְאָה גַּבֵּי ��ְבוּל יוֹם, לְפִי שֶׁאֵינוֹ מְטַמֵּא אֶלָּא פּוֹסֵל בַּתְּרוּמָה בִּלְבַד:",
+    "hebrewBody": "<b>טְמֵאִים בִּטְבוּל יוֹם.</b> מִשּׁוּם סֵיפָא דְּתָנֵי וְאֵין צָרִיךְ לוֹמַר בְּכָל הַטֻּמְאוֹת, נָקַט טְמֵאִים אֵצֶל טְבוּל יוֹם, וְאַף עַל גַּב דְּלֹא שַׁיָּךְ טֻמְאָה גַּבֵּי טְבוּל יוֹם, לְפִי שֶׁאֵינוֹ מְטַמֵּא אֶלָּא פּוֹסֵל בַּתְּרוּמָה בִּלְבַד:",
     "englishDH": "טמאין בטבול יום",
     "englishBody": "because of the concluding clause [of the Mishnah] that teaches “and it is not necessary to say, By all [other] sources of uncleanness”/\"ואין צריך לומר בכל הטומאות\", it took [the phrase]: \"טמאים בטבול יום\"/”are made unclean by a person who immersed himself that day/Tevul Yom,” and even though defilement/uncleanness does not belong regarding a person who immersed himself that day/Tevul Yom, because he doesn’t defile, but rather invalidates heave-offering/priest’s due/Terumah alone."
   },
@@ -292,7 +292,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "רַבִּי יוֹסֵי אוֹמֵר כֹּל שֶׁאֵינוֹ נֶאֱכָל עִמּוֹ",
-    "hebrewBody": "<b>רַבִּי יוֹסֵי אוֹמֵר כֹּל שֶׁאֵינוֹ נֶאֱכָל עִמּוֹ.</b> לֹא הָוֵי חִבּוּר. וְלֹא מְשַׁעֲרִי��ַן בָּעֳבִי אֶצְבַּע כְּתַנָּא קַמָּא. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewBody": "<b>רַבִּי יוֹסֵי אוֹמֵר כֹּל שֶׁאֵינוֹ נֶאֱכָל עִמּוֹ.</b> לֹא הָוֵי חִבּוּר. וְלֹא מְשַׁעֲרִינַן בָּעֳבִי אֶצְבַּע כְּתַנָּא קַמָּא. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "ר' יוסי אומר כל שאינו נאכל עמו",
     "englishBody": "is not a connection/junction. And We don’t estimate the width of a finger like the first Tanna/teacher [of the Mishnah]. But the Halakha is not according to Rabbi Yossi."
   },
@@ -445,8 +445,8 @@
     "mishnaSegment": 1,
     "chunkIndex": 6,
     "status": "succeeded",
-    "hebrewDH": "חוּץ מִן הַמַּשְׁקֶה שֶׁהוּא אַב הַטֻּמ��אָה",
-    "hebrewBody": "<b>חוּץ מִן הַמַּשְׁקֶה שֶׁהוּא אַב הַטֻּמ��אָה.</b> כְּגוֹן זוֹבוֹ שֶׁל זָב וּמַעְיְנוֹתָיו:",
+    "hebrewDH": "חוּץ מִן הַמַּשְׁקֶה שֶׁהוּא אַב הַטֻּמְאָה",
+    "hebrewBody": "<b>חוּץ מִן הַמַּשְׁקֶה שֶׁהוּא אַב הַטֻּמְאָה.</b> כְּגוֹן זוֹבוֹ שֶׁל זָב וּמַעְיְנוֹתָיו:",
     "englishDH": "חוץ מן המשקה שהוא אב הטומאה",
     "englishBody": "as for example the flux of a person with gonorrhea and his digestive organs/bowels."
   },
@@ -589,7 +589,7 @@
     "chunkIndex": 9,
     "status": "succeeded",
     "hebrewDH": "אוֹ דְבָרִים שֶׁדַּרְכָּן לָדוּךְ בְּמַשְׁקִין",
-    "hebrewBody": "<b>אוֹ דְבָרִים שֶׁדַּרְכָּן לָדוּךְ בְּמַשְׁקִין.</b> וְדָכָן שֶׁלֹּא בְמַשְׁקִין וְהֵן גּוּשׁ בַּקְּעָרָה, הֲרֵי הֵן כְּעִגּוּלֵי דְבֵלָה. דְּאִם נָגַע טְבוּל יוֹם בְּמִקְצָתָן, לֹא פָּסַל אֶת כֻּלָּן. כָּךְ מָצ��אתִי בְּפֵרוּשׁ רַבּוֹתַי. וְרַמְבַּ\"ם מְפָרֵשׁ, וּשְׁאָר כָּל הַנִּדּוֹכִין שֶׁדָּכָן בְּמַשְׁקִין [כְּלוֹמַר, וְכֵן שְׁאָר כָּל הַנִּדּוֹכִים שֶׁדָּכָן בְּמַשְׁקִין], דִּינָם כַּשּׁוּם, שֶׁאִם נָגַע טְבוּל יוֹם בְּמִקְצָתוֹ כְּשֶׁכּוֹתֵשׁ אוֹתוֹ [בַּמְּדוֹכָה], לֹא פָּסַל אֶלָּא מְקוֹם מַגָּעוֹ, מִפְּנֵי שֶׁהוּא רוֹצֶה בְּפִזּוּרוֹ. וְאִם נָגַע בּוֹ כְּשֶׁנַּעֲשָׂה גּוּשׁ בַּקְּעָרָה, הָוֵי חִבּוּר, וּכְשֶׁנָּגַע בְּמִקְצָת פָּסַל אֶת הַכֹּל:",
+    "hebrewBody": "<b>אוֹ דְבָרִים שֶׁדַּרְכָּן לָדוּךְ בְּמַשְׁקִין.</b> וְדָכָן שֶׁלֹּא בְמַשְׁקִין וְהֵן גּוּשׁ בַּקְּעָרָה, הֲרֵי הֵן כְּעִגּוּלֵי דְבֵלָה. דְּאִם נָגַע טְבוּל יוֹם בְּמִקְצָתָן, לֹא פָּסַל אֶת כֻּלָּן. כָּךְ מָצָאתִי בְּפֵרוּשׁ רַבּוֹתַי. וְרַמְבַּ\"ם מְפָרֵשׁ, וּשְׁאָר כָּל הַנִּדּוֹכִין שֶׁדָּכָן בְּמַשְׁקִין [כְּלוֹמַר, וְכֵן שְׁאָר כָּל הַנִּדּוֹכִים שֶׁדָּכָן בְּמַשְׁקִין], דִּינָם כַּשּׁוּם, שֶׁאִם נָגַע טְבוּל יוֹם בְּמִקְצָתוֹ כְּשֶׁכּוֹתֵשׁ אוֹתוֹ [בַּמְּדוֹכָה], לֹא פָּסַל אֶלָּא מְקוֹם מַגָּעוֹ, מִפְּנֵי שֶׁהוּא רוֹצֶה בְּפִזּוּרוֹ. וְאִם נָגַע בּוֹ כְּשֶׁנַּעֲשָׂה גּוּשׁ בַּקְּעָרָה, הָוֵי חִבּוּר, וּכְשֶׁנָּגַע בְּמִקְצָת פָּסַל אֶת הַכֹּל:",
     "englishDH": "או דברים שדרכן לדוך במשקין ודכן שלא במשקין והן גוש בקערה הרי הן בעיגולי דבילה",
     "englishBody": "that if a person who had immersed himself that day/Tevul Yom had touched part of them, he did not invalidate all of them. Such is what I found in the commentary/explanation of my Rabbis/teachers. But Maimonides explains [the phrase]: \"ושאר כל הנדוכים שדכן במשקין\"/”And [so is the rule in the case of] all other things which one crushed, which one crushed together with liquids,” their law is like that of garlic. That if a person who had immersed himself that day/Tevul Yom had touched part of what he pounds, he only made unfit/invalid the place of his contact, because the scattering (of the garlic in the mortar) is welcome to him. But if he did not touch it when it became a clod/clump in the bowl, it is connection/junction, and when he touched part of it, he invalidated/made unfit everything."
   },
@@ -699,7 +699,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "מַעֲשֵׂה קְדֵרָה בַקִּטְנִיּוֹת",
-    "hebrewBody": "<b>מַעֲשֵׂה קְדֵרָה בַקִּטְנִיּוֹת.</b> כְּלוֹמַר, קִטְנִיּוֹת שֶׁנִּתְבַּשְּׁלוּ בִּקְדֵרָה וְדַרְכָּן לְהִתְבַּקֵּעַ, וּכְשֶׁמִּתְבַּשְּׁלוֹ�� יָפֶה מִתְחַבְּרוֹת וְנַעֲשׂוֹת כְּמִין גּוּשׁ. וְיֵשׁ שֶׁגּוֹרְסִין, מַעֲשֵׂה קְדֵרָה וְקִטְנִיּוֹת:",
+    "hebrewBody": "<b>מַעֲשֵׂה קְדֵרָה בַקִּטְנִיּוֹת.</b> כְּלוֹמַר, קִטְנִיּוֹת שֶׁנִּתְבַּשְּׁלוּ בִּקְדֵרָה וְדַרְכָּן לְהִתְבַּקֵּעַ, וּכְשֶׁמִּתְבַּשְּׁלוֹת יָפֶה מִתְחַבְּרוֹת וְנַעֲשׂוֹת כְּמִין גּוּשׁ. וְיֵשׁ שֶׁגּוֹרְסִין, מַעֲשֵׂה קְדֵרָה וְקִטְנִיּוֹת:",
     "englishDH": "מעשה קדרה בקטניות (that which is cooked in the cooking pot and pulse)",
     "englishBody": "that is to say, pulse that was cooked in a cooking pot, and it is their manner to be split/burst apart. And when they cook well, they attach/connect and become a kind of lump/clod. And there are those who have the reading (instead of \"מעשה קדרה בקטניות\" /”that which is cooked in the cooking pot in pulse,” [the reading}: \"מעשה קדירה וקטניות\"/”that which is cooked in the cooking pot and pulse."
   },
@@ -809,7 +809,7 @@
     "chunkIndex": 1,
     "status": "succeeded",
     "hebrewDH": "בִּעְבּוּעַ שֶׁבֶּחָבִית",
-    "hebrewBody": "<b>בִּעְבּוּעַ שֶׁבֶּחָבִית.</b> כְּשֶׁמְּצָרְפִין כְּלֵי חֶרֶס בְּכִבְשָׁן יוֹצְאִין בְּדָפְנוֹתֵיהֶן כְּמִין אֲבַעְבּוּעוֹת, שֶׁיֵּשׁ לָהֶן שְׁתֵּי דְּפָנוֹת, אַחַת לְצַד פְּנִים שֶׁל חָבִית וְאַחַת לְצַד חוּץ, וְחָלוּל בָּאֶמְצַע, וּפְעָמִים שֶׁיֵּשׁ בְּאוֹתוֹ בִּעְבּוּעַ שְׁתֵּי נְקָבִים, אֶחָד בְּדֹפֶן הַבִּעְבּוּעַ שֶׁל צַד פְּנִים שֶׁהוּא לְצַד חֲלַל הֶחָבִית, וְאֶחָד בַּדֹּפֶן שֶׁל צַד חוּץ, וּכְשֶׁהֶחָבִית מְלֵאָה מַשְׁקִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ט\"></i>, נִכְנָס הַמַּשְׁקֶה דֶּרֶךְ הַנֶּקֶב שֶׁבַּדֹּפֶן הַפְּנִימִי וּמְבַצְבֵּץ וְיוֹצֵא דֶּרֶךְ הַנֶּקֶב שֶׁבַּדֹּפֶן הַחִיצוֹן. וְאִם הַנְּקָבִים שֶׁבִּשְׁתֵּי דָּפְנוֹת הַבִּעְבּוּעַ ��ֵן מְכֻוָּנִים וּמְפֻלָּשִׁים זֶה כְּנֶגֶד זֶה, אוֹ אֲפִלּוּ אֵינָן מְכֻוָּנִים אֶלָּא שֶׁהָיָה הַנֶּקֶב שֶׁבַּדֹּפֶן הַפְּנִימִי לְמַטָּה לְצַד שׁוּלֵי הַכְּלִי וְהַנֶּקֶב שֶׁבַּדֹּפֶן הַחִיצוֹן מִלְּמַעְלָה, אִם הָיְתָה אוֹתָהּ חָבִית מֻנַּחַת בְּאֹהֶל הַמֵּת וּמֻקֶּפֶת צָמִיד פָּתִיל בְּפִיהָ וְאֵינָהּ מֻקֶּפֶת בַּנְּקָבִים שֶׁל הַבִּעְבּוּעַ, אוֹ שֶׁנָּגַע אַב הַטֻּמְאָה בַּמַּשְׁקֶה שֶׁבַּנֶּקֶב הַחִיצוֹן, נִטְמְאוּ כָּל הַמַּשְׁקִים שֶׁבֶּחָבִית. אֲבָל אִם הַפְּנִימִי מִלְּמַעְלָן וְהַחִיצוֹן מִלְּמַטָּן, נְהִי דִּבְאֹהֶל הַמֵּת מִטַּמֵּא, שֶׁאֹהֶל הַטֻּמְאָה נִכְנַס לְתוֹךְ הֶחָבִית דֶּרֶךְ הַנְּקָבִים, בְּאַב הַטֻּמְאָה מִיהָא טָהוֹר, דְּאִם נָגַע אַב הַטֻּמְאָה בַּמַּשְׁקִין שֶׁבַּנֶּקֶב הַחִיצוֹן שֶׁבַּבִּעְ��ּוּעַ מִלְּמַטָּן, מֵאַחַר שֶׁהַפְּנִימִי מִלְּמַעְלָן, הֲוֵי לֵיהּ כְּנִצּוֹק וּקְטַפְרֵס, וְלֹא הָוֵי חִבּוּר:",
+    "hebrewBody": "<b>בִּעְבּוּעַ שֶׁבֶּחָבִית.</b> כְּשֶׁמְּצָרְפִין כְּלֵי חֶרֶס בְּכִבְשָׁן יוֹצְאִין בְּדָפְנוֹתֵיהֶן כְּמִין אֲבַעְבּוּעוֹת, שֶׁיֵּשׁ לָהֶן שְׁתֵּי דְּפָנוֹת, אַחַת לְצַד פְּנִים שֶׁל חָבִית וְאַחַת לְצַד חוּץ, וְחָלוּל בָּאֶמְצַע, וּפְעָמִים שֶׁיֵּשׁ בְּאוֹתוֹ בִּעְבּוּעַ שְׁתֵּי נְקָבִים, אֶחָד בְּדֹפֶן הַבִּעְבּוּעַ שֶׁל צַד פְּנִים שֶׁהוּא לְצַד חֲלַל הֶחָבִית, וְאֶחָד בַּדֹּפֶן שֶׁל צַד חוּץ, וּכְשֶׁהֶחָבִית מְלֵאָה מַשְׁקִים<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ט\"></i>, נִכְנָס הַמַּשְׁקֶה דֶּרֶךְ הַנֶּקֶב שֶׁבַּדֹּפֶן הַפְּנִימִי וּמְבַצְבֵּץ וְיוֹצֵא דֶּרֶךְ הַנֶּקֶב שֶׁבַּדֹּפֶן הַחִיצוֹן. וְאִם הַנְּקָבִים שֶׁבִּשְׁתֵּי דָּפְנוֹת הַבִּעְבּוּעַ הֵן מְכֻוָּנִים וּמְפֻלָּשִׁים זֶה כְּנֶגֶד זֶה, אוֹ אֲפִלּוּ אֵינָן מְכֻוָּנִים אֶלָּא שֶׁהָיָה הַנֶּקֶב שֶׁבַּדֹּפֶן הַפְּנִימִי לְמַטָּה לְצַד שׁוּלֵי הַכְּלִי וְהַנֶּקֶב שֶׁבַּדֹּפֶן הַחִיצוֹן מִלְּמַעְלָה, אִם הָיְתָה אוֹתָהּ חָבִית מֻנַּחַת בְּאֹהֶל הַמֵּת וּמֻקֶּפֶת צָמִיד פָּתִיל בְּפִיהָ וְאֵינָהּ מֻקֶּפֶת בַּנְּקָבִים שֶׁל הַבִּעְבּוּעַ, אוֹ שֶׁנָּגַע אַב הַטֻּמְאָה בַּמַּשְׁקֶה שֶׁבַּנֶּקֶב הַחִיצוֹן, נִטְמְאוּ כָּל הַמַּשְׁקִים שֶׁבֶּחָבִית. אֲבָל אִם הַפְּנִימִי מִלְּמַעְלָן וְהַחִיצוֹן מִלְּמַטָּן, נְהִי דִּבְאֹהֶל הַמֵּת מִטַּמֵּא, שֶׁאֹהֶל הַטֻּמְאָה נִכְנַס לְתוֹךְ הֶחָבִית דֶּרֶךְ הַנְּקָבִים, בְּאַב הַטֻּמְאָה מִיהָא טָהוֹר, דְּאִם נָגַע אַב הַטֻּמְאָה בַּמַּשְׁקִין שֶׁבַּנֶּקֶב הַחִיצוֹן שֶׁבַּבִּעְבּוּעַ מִלְּמַטָּן, מֵאַחַר שֶׁהַפְּנִימִי מִלְּמַעְלָן, הֲוֵי לֵיהּ כְּנִצּוֹק וּקְטַפְרֵס, וְלֹא הָוֵי חִבּוּר:",
     "englishDH": "בעבוע שבחבית",
     "englishBody": "when they smelt an earthenware vessel in a furnace/kiln, kinds of bubbles go out in their walls, that they have two walls – one to the inner side of the jar and one to the outer side, and an empty cavity in the middle, and sometimes, there is in a bubble of two incisions/holes, one in the wall of the bubble of the inner side which is to the side of the hollow cavity of the jar, and one in the wall of the outer side, and the jar is filled with liquids, the liquids enter through the incision that is in the inner wall and it breaks through/bursts forth and leaves through the incision that is in the outer wall from above, if it was a jar placed in the tent of a corpse, and is surrounded by a closely covered lid in its mouth and is not surrounded with incisions of bubbles, or that someone who is a primary source of ritual defilement touched/came in contact with the liquid that is in the outer incision, all the liquids are defiled that in the jug, but if the inner part from above them and the outer part from below them, assuming that in a tent of a corpse it becomes defiled, that the tent of the defilement enters into the jar through the incisions, however with a primary source of ritual defilement it is ritually pure, for if a primary source of ritual defilement came in contact with liquids that are in the outer incision that is in the bubble from below, after the inner part from above was like an uninterrupted flow of a liquid poured from vessel to vessel and like blows/lashes (i.e., downward strokes) and it is not a connection."
   },
@@ -984,8 +984,8 @@
     "mishnaSegment": 2,
     "chunkIndex": 5,
     "status": "succeeded",
-    "hebrewDH": "אִם הָיָ�� כְמִין כּוֹבַע",
-    "hebrewBody": "<b>אִם הָיָ�� כְמִין כּוֹבַע.</b> שֶׁמֵּחֲמַת הַבִּשּׁוּל נִתְנַפְּחָה הַבֵּיצָה וְנַעֲשֵׂית כְּמִין כּוֹבַע עַל הַיָּרָק וַחֲלוּלָה תַּחְתֶּיהָ:",
+    "hebrewDH": "אִם הָיָה כְמִין כּוֹבַע",
+    "hebrewBody": "<b>אִם הָיָה כְמִין כּוֹבַע.</b> שֶׁמֵּחֲמַת הַבִּשּׁוּל נִתְנַפְּחָה הַבֵּיצָה וְנַעֲשֵׂית כְּמִין כּוֹבַע עַל הַיָּרָק וַחֲלוּלָה תַּחְתֶּיהָ:",
     "englishDH": "ואם היה כמין כובע",
     "englishBody": "that on account of the cooking, the egg became swollen and became like the hat of a vegetable and it is hollow underneath it."
   },
@@ -1403,7 +1403,7 @@
     "chunkIndex": 4,
     "status": "succeeded",
     "hebrewDH": "הֲרֵי אֵלּוּ יִכְתְּבוּ וְיִתְּנוּ",
-    "hebrewBody": "<b>הֲרֵי אֵלּוּ יִכְתְּבוּ וְיִתְּנוּ.</b> וְאַף עַל גַּב שֶׁלֹּא אָמַר תְּנוּ, וַדַּאי בָּעֵי לְמֵימַר כִּתְבוּ וּתְנוּ, ו��אַגַּב בְּעָתוֹתֵיהּ לֹא פַּסְקֵיהּ לְמִלְּתֵיהּ:",
+    "hebrewBody": "<b>הֲרֵי אֵלּוּ יִכְתְּבוּ וְיִתְּנוּ.</b> וְאַף עַל גַּב שֶׁלֹּא אָמַר תְּנוּ, וַדַּאי בָּעֵי לְמֵימַר כִּתְבוּ וּתְנוּ, וְאַגַּב בְּעָתוֹתֵיהּ לֹא פַּסְקֵיהּ לְמִלְּתֵיהּ:",
     "englishDH": "הרי אלו יכתבו ויתנו",
     "englishBody": "and even though he did not say, “and give it [to my wife],” he certainly wanted to say, “write it and give it,” and amidst/subsidiary to his terror/agitation, he didn’t interrupt his words."
   },
@@ -1469,7 +1469,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "הַמַּעְבֵּר וְהַמַּזְרֶה וְהַמַּגּוֹב",
-    "hebrewBody": "<b>הַמַּעְבֵּר וְהַמַּזְרֶה וְהַמַּגּוֹב.</b> כֵּלִים עֲשׂוּיִין לְנַקּוֹת הַתְּבוּאָה מִן הַתֶּבֶן וּלְהַעֲבִיר הַתֶּבֶן מִמָּקוֹם לְמָקוֹם. הַמַּעְבֵּר, יֵשׁ לוֹ שִׁנַּיִם דּוֹמֶה לַיָּד שֶׁל בְּנֵי אָדָם, וּבוֹ מַעֲבִירִין הַתֶּבֶן מִמָּקוֹם לְמָקוֹם. וְהַמַּזְרֶה, בּוֹ זוֹרִים הַחִטִּין בַּג��ֹרֶן, לְפִיכָךְ נִקְרָא מַזְרֶה. וְשִׁנָּיו מְרֻבּוֹת מִשִּׁנֵּי הַמַּעְבֵּר. וְהַמַּגּוֹב, שִׁנָּיו מְרֻבּוֹת מִשִּׁנֵּי הַמַּזְרֶה, וּבוֹ בּוֹרְרִים הַתְּבוּאָה אַחַר שֶׁזָּרוּ אוֹתָהּ בַּמַּזְרֶה:",
+    "hebrewBody": "<b>הַמַּעְבֵּר וְהַמַּזְרֶה וְהַמַּגּוֹב.</b> כֵּלִים עֲשׂוּיִין לְנַקּוֹת הַתְּבוּאָה מִן הַתֶּבֶן וּלְהַעֲבִיר הַתֶּבֶן מִמָּקוֹם לְמָקוֹם. הַמַּעְבֵּר, יֵשׁ לוֹ שִׁנַּיִם דּוֹמֶה לַיָּד שֶׁל בְּנֵי אָדָם, וּבוֹ מַעֲבִירִין הַתֶּבֶן מִמָּקוֹם לְמָקוֹם. וְהַמַּזְרֶה, בּוֹ זוֹרִים הַחִטִּין בַּגֹּרֶן, לְפִיכָךְ נִקְרָא מַזְרֶה. וְשִׁנָּיו מְרֻבּוֹת מִשִּׁנֵּי הַמַּעְבֵּר. וְהַמַּגּוֹב, שִׁנָּיו מְרֻבּוֹת מִשִּׁנֵּי הַמַּזְרֶה, וּבוֹ בּוֹרְרִים הַתְּבוּאָה אַחַר שֶׁזָּרוּ אוֹתָהּ בַּמַּזְרֶה:",
     "englishDH": "המעבר והמזרה והמגוב (the pitchfork",
     "englishBody": "for the first stage of winnowing- passing the grain from one side to the other, the winnowing fan and the rake – an agricultural implement with many teeth, forming a sort of sieve to separate the grain from the chaff or to dry the grain) – utensils used to clean grain from the straw and to remove the straw from place to place. The מעבר/pitchfork, has teeth\" and is similar to a human hand, and they remove the straw from place to place. And the מזרה/winnowing fan, with it they winnow/sift the wheat in the granary/threshing floor. Therefore, it is called a מזרה, and its teeth are greater [in number] than the teeth of the מעבר/pitchfork. But the מגוב/rake – its teeth are greater [in number] than that of the teeth of the מזרה/winnowing fan, and with it they sift/assort the grain after the winnowing fan winnowed them."
   },
@@ -1580,7 +1580,7 @@
     "status": "succeeded",
     "hebrewDH": "שֶׁהָיָה בוֹ דַעַת לְהַתְנוֹת",
     "hebrewBody": "<b>שֶׁהָיָה בוֹ דַעַת לְהַתְנוֹת.</b> כְּלוֹמַר שֶׁהָיָה בְּדַעְתּוֹ וְחָשַׁב בְּלִבּוֹ לְהַתְנוֹת, וְשָׁכַח וְלֹא הִתְנָה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ז\"></i>. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
-    "englishDH": "שהיה בו ��עת להתנות",
+    "englishDH": "שהיה בו דעת להתנות",
     "englishBody": "meaning to say that it was in his mind and he thought in his heart (i.e., to himself) to make a condition, but forgot and did not make the condition. But the Halakha is not according to Rabbi Yossi."
   }
 ]

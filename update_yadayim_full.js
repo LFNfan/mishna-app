@@ -35,11 +35,11 @@ function fetchSefariaText(ref, versionParam = '') {
       url += `?version=${encodeURIComponent(versionParam)}`;
     }
     https.get(url, (res) => {
-      let body = '';
-      res.on('data', chunk => body += chunk);
+      const chunks = [];
+      res.on('data', chunk => chunks.push(chunk));
       res.on('end', () => {
         try {
-          resolve(JSON.parse(body));
+          resolve(JSON.parse(Buffer.concat(chunks).toString('utf8')));
         } catch (e) {
           reject(e);
         }

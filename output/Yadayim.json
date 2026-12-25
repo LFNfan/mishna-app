@@ -38,8 +38,8 @@
     "mishnaSegment": 1,
     "chunkIndex": 4,
     "status": "succeeded",
-    "hebrewDH": "וּבִלְבַד שֶׁלֹּא יִפְחֹת לָאַחֲרוֹן שֶׁבָּהֶן מֵרְבִי��ִית",
-    "hebrewBody": "<b>וּבִלְבַד שֶׁלֹּא יִפְחֹת לָאַחֲרוֹן שֶׁבָּהֶן מֵרְבִי��ִית.</b> שֶׁיִּהְיֶה בַּכְּלִי בְּשָׁעָה שֶׁהָאַחֲרוֹן נוֹטֵל אֶת יָדָיו, רְבִיעִית. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
+    "hebrewDH": "וּבִלְבַד שֶׁלֹּא יִפְחֹת לָאַחֲרוֹן שֶׁבָּהֶן מֵרְבִיעִית",
+    "hebrewBody": "<b>וּבִלְבַד שֶׁלֹּא יִפְחֹת לָאַחֲרוֹן שֶׁבָּהֶן מֵרְבִיעִית.</b> שֶׁיִּהְיֶה בַּכְּלִי בְּשָׁעָה שֶׁהָאַחֲרוֹן נוֹטֵל אֶת יָדָיו, רְבִיעִית. וְאֵין הֲלָכָה כְּרַבִּי יוֹסֵי:",
     "englishDH": "ובלבד שלא יפחות לאחרון שבהן מרביעית",
     "englishBody": "that there will be in the vessel one-quarter of a LOG at the time when the last person pours water on his hands/ritually washes them. But the Halakha is not according to Rabbi Yossi."
   },
@@ -127,7 +127,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "וְאֵין מַזִּין",
-    "hebrewBody": "<b>וְאֵין מַזִּין.</b> שֶׁטּוֹבֵל הָאֵזוֹב ב��ִכְלִי כְּדֵי לְהַזּוֹת:",
+    "hebrewBody": "<b>וְאֵין מַזִּין.</b> שֶׁטּוֹבֵל הָאֵזוֹב בִּכְלִי כְּדֵי לְהַזּוֹת:",
     "englishDH": "ואין מזין",
     "englishBody": "that the hyssop is immersed in a vessel in order to sprinkle it."
   },
@@ -325,7 +325,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "וְהַקּוֹף",
-    "hebrewBody": "<b>וְהַקּוֹף.</b> חַיָּה שֶׁשְּׁמָהּ מונ\"א בְּלַעַ\"ז. וְיֵשׁ לָהּ ��ָדַיִם כִּידֵי אָדָם:",
+    "hebrewBody": "<b>וְהַקּוֹף.</b> חַיָּה שֶׁשְּׁמָהּ מונ\"א בְּלַעַ\"ז. וְיֵשׁ לָהּ יָדַיִם כִּידֵי אָדָם:",
     "englishDH": "והקוף",
     "englishBody": "a beast whose name is MONA (APE) in the foreign tongue. And it has hands like the hands of a human."
   },
@@ -490,7 +490,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "נָטַל אֶת הָרִאשׁוֹנִים",
-    "hebrewBody": "<b>נָטַל אֶת הָרִאשׁוֹנִים.</b> לְיָדוֹ אַחַת, שֶׁנָּטַל בְּמַיִם רִאשׁוֹנִים כָּל יָד וְיָד בִּפְנֵי עַצְמָהּ, וְאַחַר כָּךְ צֵרֵף שְׁתֵּי יָדָיו לִשְׁפֹּךְ עֲלֵיהֶם מַיִם שְׁנִיִּים, יָדָיו טְמֵאוֹת. דִּכְשֶׁצֵּרֵף יָדָיו, נִטְמְאוּ יָדָיו בִּנְגִיעָתָן זוֹ בָּזוֹ, דְּמַיִם שֶׁעַל גַּב זוֹ מְטַמְּאִים מַיִם שֶׁעַל גַּבֵּי חֲבֶרְתָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יב\"></i>, כְּמוֹ שֶׁהָיוּ מְטַמְּאִים כִּכָּר שֶׁל תְּרוּמָה, וְנִטְמְאוּ הַיָּדַיִם מֵחֲמַת מַשְׁקִין טְמֵאִים. וּכְשֶׁנָּטַל אֶת הַשְּׁנִיִּים, לֹא טִהֲרוּ אֶת הָרִאשׁוֹנִים, כֵּיוָן שֶׁנִּטְמְאוּ מֵחֲמַת מַיִם שֶׁל חֲבֶרְתָּהּ, אֶלָּא אַדְּרַבָּא גַּם הַשְּׁנִיִּים נִטְמְאוּ בָהֶן. וְדַוְקָא כְּשֶׁנָּטַל אֶת הָרִאשׁוֹנִים זוֹ לְעַצְמָהּ וְזוֹ לְעַצְמָהּ. אֲבָל אִם נָטַל אֶת הָרִאשׁוֹנִים לִשְׁתֵּי יָדָיו כְּאַחַת, נֶחֱשָׁבוֹת שְׁתֵּי יָדַיִם כְּיָד אַחַת וְאֵין מְטַמְּאוֹת זוֹ בָּזוֹ. כָּךְ מָצָאתִי פֵּרוּשׁ מִשְׁנָה זוֹ בְּפֵרוּשֵׁי רַבּוֹתַי. וְרַמְבַּ\"ם פֵּרֵש��, נָטַל אֶת הָרִאשׁוֹנִים לְיָדוֹ אַחַת, שֶׁנָּתַן מַיִם רִאשׁוֹנִים עַל גַּבֵּי יָד אַחַת בִּלְבַד, וְאַחַר כָּךְ צֵרֵף שְׁתֵּיהֶן לִשְׁפֹּךְ עֲלֵיהֶן מַיִם שְׁנִיִּים, יָדָיו טְמֵאוֹת. שֶׁהַמַּיִם שְׁנִיִּים מִטַּמְּאִין בְּאוֹתָהּ הַיָּד שֶׁלֹּא נִטְהֲרָה, וְחוֹזְרִים וּמְטַמְּאִים הַיָּד הַטְּהוֹרָה:",
+    "hebrewBody": "<b>נָטַל אֶת הָרִאשׁוֹנִים.</b> לְיָדוֹ אַחַת, שֶׁנָּטַל בְּמַיִם רִאשׁוֹנִים כָּל יָד וְיָד בִּפְנֵי עַצְמָהּ, וְאַחַר כָּךְ צֵרֵף שְׁתֵּי יָדָיו לִשְׁפֹּךְ עֲלֵיהֶם מַיִם שְׁנִיִּים, יָדָיו טְמֵאוֹת. דִּכְשֶׁצֵּרֵף יָדָיו, נִטְמְאוּ יָדָיו בִּנְגִיעָתָן זוֹ בָּזוֹ, דְּמַיִם שֶׁעַל גַּב זוֹ מְטַמְּאִים מַיִם שֶׁעַל גַּבֵּי חֲבֶרְתָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"יב\"></i>, כְּמוֹ שֶׁהָיוּ מְטַמְּאִים כִּכָּר שֶׁל תְּרוּמָה, וְנִטְמְאוּ הַיָּדַיִם מֵחֲמַת מַשְׁקִין טְמֵאִים. וּכְשֶׁנָּטַל אֶת הַשְּׁנִיִּים, לֹא טִהֲרוּ אֶת הָרִאשׁוֹנִים, כֵּיוָן שֶׁנִּטְמְאוּ מֵחֲמַת מַיִם שֶׁל חֲבֶרְתָּהּ, אֶלָּא אַדְּרַבָּא גַּם הַשְּׁנִיִּים נִטְמְאוּ בָהֶן. וְדַוְקָא כְּשֶׁנָּטַל אֶת הָרִאשׁוֹנִים זוֹ לְעַצְמָהּ וְזוֹ לְעַצְמָהּ. אֲבָל אִם נָטַל אֶת הָרִאשׁוֹנִים לִשְׁתֵּי יָדָיו כְּאַחַת, נֶחֱשָׁבוֹת שְׁתֵּי יָדַיִם כְּיָד אַחַת וְאֵין מְטַמְּאוֹת זוֹ בָּזוֹ. כָּךְ מָצָאתִי פֵּרוּשׁ מִשְׁנָה זוֹ בְּפֵרוּשֵׁי רַבּוֹתַי. וְרַמְבַּ\"ם פֵּרֵשׁ, נָטַל אֶת הָרִאשׁוֹנִים לְיָדוֹ אַחַת, שֶׁנָּתַן מַיִם רִאשׁוֹנִים עַל גַּבֵּי יָד אַחַת בִּלְבַד, וְאַחַר כָּךְ צֵרֵף שְׁתֵּיהֶן לִשְׁפֹּךְ עֲלֵיהֶן מַיִם שְׁנִיִּים, יָדָיו טְמֵאוֹת. שֶׁהַמַּיִם שְׁנִיִּים מִטַּמְּאִין בְּאוֹתָהּ הַיָּד שֶׁלֹּא נִטְהֲרָה, וְחוֹזְרִים וּמְטַמְּאִים הַיָּד הַטְּהוֹרָה:",
     "englishDH": "נטל את הראשונים לידו אחת",
     "englishBody": "that he poured the first [rinsing of the hands] on each individual hand separately, and afterwards combined the two hands to pour upon them the second [rinsing of the hands], his hands are impure. For when he combined his hands, his hands wee defiled through their contact/touching one another, for eh water that was on this one defiles the water that was on top of its fellow [hand], like that they defiled a loaf of heave-offerings, and the hands were defiled on account of the impure liquids. But when he poured the second [rinsing of the hands], they did not purify the first [rinsing of the hands], because they were defiled on account of the waters of its partner, but on the contrary also the second [rinsing of the hands] were defiled by them. And especially when he poured the first [rinsing of the hands] this one (i.e., one hand) for itself and that one (i.e., the other hand) for itself, but if he poured the first [rinsing of the hands] for the two hands as one, the two hands are considered as one hand and hey don’t defile one another. Such is what I found as an explanation of this Mishnah in the explanations/commentaries of my Rabbis/Teachers. But Maimonides explained, that if he poured the first [rinsing of the hands] on only one hand alone, and afterwards combined both hands to pour upon them the second [rinsing of the hands], his hands are impure, for the second [rinsing of the hands] are defiled by the hand that was not purified, and they return and defile the pure hand."
   },
@@ -523,7 +523,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "טְהוֹרָה",
-    "hebrewBody": "<b>טְהוֹרָה.</b> וְאִם לְאַחַר שֶׁשִּׁפְשֵׁף חָזַר וְנָגַע בְּאוֹתָן הַמַּיִם שֶׁבָּאוּ מִיָּדוֹ לְרֹאשׁוֹ אוֹ לַכֹּתֶל, טְמֵאָה. שֶׁאוֹתָן מַיִם טְמֵאִין הֵן וְחוֹזְ��ִים וּמְטַמְּאִים הַיָּד שֶׁנָּגְעָה בָּהֶן. אַף עַל גַּב דְּכָל כַּמָּה דְּלֹא שִׁפְשֵׁף לֹא (מטמאים) [מְטַהֲרִין] בְּשִׁפְשׁוּף, כִּי שִׁפְשֵׁף וְחָזַר וְנָגַע, גָּרַע טְפֵי:",
+    "hebrewBody": "<b>טְהוֹרָה.</b> וְאִם לְאַחַר שֶׁשִּׁפְשֵׁף חָזַר וְנָגַע בְּאוֹתָן הַמַּיִם שֶׁבָּאוּ מִיָּדוֹ לְרֹאשׁוֹ אוֹ לַכֹּתֶל, טְמֵאָה. שֶׁאוֹתָן מַיִם טְמֵאִין הֵן וְחוֹזְרִים וּמְטַמְּאִים הַיָּד שֶׁנָּגְעָה בָּהֶן. אַף עַל גַּב דְּכָל כַּמָּה דְּלֹא שִׁפְשֵׁף לֹא (מטמאים) [מְטַהֲרִין] בְּשִׁפְשׁוּף, כִּי שִׁפְשֵׁף וְחָזַר וְנָגַע, גָּרַע טְפֵי:",
     "englishDH": "טהורה",
     "englishBody": "but if after he rubbed it he returned and touched the same water that had come from his hand to his head or to the wall, it is defiled.. For those waters are defiled and they return and defile the hand that touched them. Even though that all the while that he did not rub, they are [purified/ as we need to say] with the rubbing, for when he rubbed and went back and touched, he made it worse."
   },
@@ -611,7 +611,7 @@
     "chunkIndex": 6,
     "status": "succeeded",
     "hebrewDH": "שְׁנֵי כִכָּרִים טְהוֹרִים",
-    "hebrewBody": "<b>שְׁנֵי כִכָּרִים טְהוֹרִים.</b> בְּשֶׁל תְּרו��מָה אַיְרֵי. שֶׁהַיָּדַיִם פּוֹסְלוֹת אֶת הַתְּרוּמָה:",
+    "hebrewBody": "<b>שְׁנֵי כִכָּרִים טְהוֹרִים.</b> בְּשֶׁל תְּרוּמָה אַיְרֵי. שֶׁהַיָּדַיִם פּוֹסְלוֹת אֶת הַתְּרוּמָה:",
     "englishDH": "שני ככרים טהורים",
     "englishBody": "we are speaking of Terumah/heave-offering, that the hands invalidate the heave-offering."
   },
@@ -655,7 +655,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְכִי הֵיאַךְ אֶפְשָׁר לָהֶם לִהְיוֹת תְּחִלָּה",
-    "hebrewBody": "<b>וְכִי הֵיאַךְ אֶפְשָׁר לָהֶם לִהְיוֹת תְּחִלָּה.</b> שֶׁאֵין רָאוּי לִהְיוֹת תְּחִלָּה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> אֶלָּא הַנּוֹגֵעַ בְּאַב הַטֻּמְאָה. וְאִם נָגַע בְּיָדָיו בְּאַב הַטֻּמְאָה, נִטְמָא כָּל גּוּפוֹ. הִלְכָּךְ אֵין בְּיָד��י לִמְצֹא [לָכֶם] יָדַיִם תְּחִלָּה, חוּץ מֵהַמַּכְנִיס יָדָיו לְבַיִת הַמְנֻגָּע, שֶׁאִם הִכְנִיס יָדָיו לֹא נִטְמָא כֻּלּוֹ. וְהַמְטַמֵּא בְּגָדִים בִּשְׁעַת מַגָּעוֹ, שֶׁאַף עַל פִּי שֶׁהוּא חָשׁוּב אַב הַטֻּמְאָה לְטַמֵּא בְּגָדִים וְלַעֲשׂוֹת רִאשׁוֹן וְשֵׁנִי, אֵינוֹ חָשׁוּב אַב הַטֻּמְאָה לְטַמֵּא אָדָם, אֲבָל מְטַמֵּא אֶת הַיָּדַיִם שֶׁנָּגְעוּ בוֹ לִהְיוֹת תְּחִלּוֹת. וְאֵין הֲלָכָה כְּרַבִּי עֲקִיבָא:",
+    "hebrewBody": "<b>וְכִי הֵיאַךְ אֶפְשָׁר לָהֶם לִהְיוֹת תְּחִלָּה.</b> שֶׁאֵין רָאוּי לִהְיוֹת תְּחִלָּה<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"ב\"></i> אֶלָּא הַנּוֹגֵעַ בְּאַב הַטֻּמְאָה. וְאִם נָגַע בְּיָדָיו בְּאַב הַטֻּמְאָה, נִטְמָא כָּל גּוּפוֹ. הִלְכָּךְ אֵין בְּיָדִי לִמְצֹא [לָכֶם] יָדַיִם תְּחִלָּה, חוּץ מֵהַמַּכְנִיס יָדָיו לְבַיִת הַמְנֻגָּע, שֶׁאִם הִכְנִיס יָדָיו לֹא נִטְמָא כֻּלּוֹ. וְהַמְטַמֵּא בְּגָדִים בִּשְׁעַת מַגָּעוֹ, שֶׁאַף עַל פִּי שֶׁהוּא חָשׁוּב אַב הַטֻּמְאָה לְטַמֵּא בְּגָדִים וְלַעֲשׂוֹת רִאשׁוֹן וְשֵׁנִי, אֵינוֹ חָשׁוּב אַב הַטֻּמְאָה לְטַמֵּא אָדָם, אֲבָל מְטַמֵּא אֶת הַיָּדַיִם שֶׁנָּגְעוּ בוֹ לִהְיוֹת תְּחִלּוֹת. וְאֵין הֲלָכָה כְּרַבִּי עֲקִיבָא:",
     "englishDH": "וכי היאך אשפר להן להיות תחילה",
     "englishBody": "for it is not worthy to become first degree of uncleanness other than if that person came in contact with a primary source of ritual uncleanness. But if his hands came in contact with a primary source of ritual uncleanness, all of his body is defiled. Therefore, it is not in my hands to find the hands as a first-degree of ritual uncleanness, other than one pokes his hands into a leprous house, for if he poked his hands, he was not defied entirely, but if he defiles his clothing at the time of his contact, even though he is considered a primary source of ritual uncleanness to defile clothing and make something first-degree and second-degree of ritual uncleanness, he is not considered a primary source of uncleanness to defile a person, but he defiles the hands that came in contact with it to be first-degree of ritual uncleanness. But the Halakha is not according to Rabbi Akiva."
   },
@@ -875,7 +875,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "טְמֵאָה מִדְרָס",
-    "hebrewBody": "<b>טְמֵאָה מִדְרָס.</b> דַּעֲרֵבָה קֹדֶם שֶׁנִּסְדְּקָה נַמִּי הָיוּ רְגִילִים לֵישֵׁב בָּהּ, וְהָיְתָה מְשַׁמ��ֶשֶׁת יְשִׁיבָה עִם מְלַאכְתָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"א\"></i>:",
+    "hebrewBody": "<b>טְמֵאָה מִדְרָס.</b> דַּעֲרֵבָה קֹדֶם שֶׁנִּסְדְּקָה נַמִּי הָיוּ רְגִילִים לֵישֵׁב בָּהּ, וְהָיְתָה מְשַׁמֶּשֶׁת יְשִׁיבָה עִם מְלַאכְתָּהּ<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"א\"></i>:",
     "englishDH": "טמאה מדרס",
     "englishBody": "for a tub made for a foot-bath prior its becoming cracked also was customary to sit in it, and it served [as a place] to sit while working."
   },
@@ -919,7 +919,7 @@
     "chunkIndex": 2,
     "status": "succeeded",
     "hebrewDH": "לֹא שִׁנִּיתִי מִסֵּדֶר הַשָּׁנִים",
-    "hebrewBody": "<b>לֹא שִׁנִּיתִי מִסֵּדֶר הַשָּׁנִים.</b> שֶׁל עוֹלָם. אַחַר הַשָּׁנָה שֶׁל ��ַעֲשַׂר עָנִי מְבִיאִין מַעֲשֵׂר שֵׁנִי, וַהֲרֵי בַּשִּׁשִּׁית מַעֲשַׂר עָנִי, לְפִיכָךְ רָאוּי בַּשְּׁבִיעִית מַעֲשֵׂר שֵׁנִי:",
+    "hebrewBody": "<b>לֹא שִׁנִּיתִי מִסֵּדֶר הַשָּׁנִים.</b> שֶׁל עוֹלָם. אַחַר הַשָּׁנָה שֶׁל מַעֲשַׂר עָנִי מְבִיאִין מַעֲשֵׂר שֵׁנִי, וַהֲרֵי בַּשִּׁשִּׁית מַעֲשַׂר עָנִי, לְפִיכָךְ רָאוּי בַּשְּׁבִיעִית מַעֲשֵׂר שֵׁנִי:",
     "englishDH": "ולא שניתי מסדר השנים (I have not changed the order of the years)",
     "englishBody": "of the world. After the year of [bringing] the Poor Man’s Tithe (i.e., year six of the cycle), we bring the Second Tithe [which is consumed in Jerusalem]. Therefore, it is appropriate in the Seventh Year [to bring] Second Tithe"
   },
@@ -974,7 +974,7 @@
     "chunkIndex": 7,
     "status": "succeeded",
     "hebrewDH": "וּבָבֶל מַעֲשֶׂה יָשָׁן",
-    "hebrewBody": "<b>וּבָבֶל מַעֲשֶׂה יָשָׁן.</b> תַּקָּנַת נְבִיאִים שֶׁהָיוּ קֹדֶם חֻרְבַּן הַבַּיִת, וְנִשְׁכַּח הַדָּבָר, דְּשֶׁמָּא לֹא הָיָה צֹרֶךְ עֲנִי��ִים בְּאוֹתָהּ שָׁעָה:",
+    "hebrewBody": "<b>וּבָבֶל מַעֲשֶׂה יָשָׁן.</b> תַּקָּנַת נְבִיאִים שֶׁהָיוּ קֹדֶם חֻרְבַּן הַבַּיִת, וְנִשְׁכַּח הַדָּבָר, דְּשֶׁמָּא לֹא הָיָה צֹרֶךְ עֲנִיִּים בְּאוֹתָהּ שָׁעָה:",
     "englishDH": "ובבבל מעשה ישן",
     "englishBody": "it is the ordinance of the Prophets who existed prior to the Destruction of the Temple, but the matter was forgotten, for perhaps there wasn’t a need for the poor at that particular hour/time."
   },
@@ -1029,7 +1029,7 @@
     "chunkIndex": 3,
     "status": "succeeded",
     "hebrewDH": "וְהִתִּירוּהוּ לָבֹא בַקָּהָל",
-    "hebrewBody": "<b>וְהִתִּירוּהוּ לָבֹא בַקָּהָל.</b> דְּכֵיוָן דְּמִשִּׁבְעִים הָאֻמּוֹת אֵין אָסוּר לָבֹא בַּקָּהָל אֶלָּא עַמּוֹנִי וּמוֹאָבִי עַד עוֹלָם, וּמִצְרִי וַאֲדוֹמִי דּוֹר רִאשׁוֹן וְשֵׁנִי, הַשְׁתָּא שֶׁאֵין אֵלּוּ הָאֻמּוֹת יְדוּעִים, שֶׁכְּבָר נִתְבַּלְבְּלוּ וְנִתְעָרְבוּ בֵּין שְׁאָר הָאֻמּוֹת, אָמְרִינַן כָּל דְּפָרֵישׁ מֵרֻבָּא פָּרֵישׁ, וְכָל הַמִּתְגַּיֵּ�� מֻתָּר לָבֹא בַּקָּהָל מִיָּד:",
+    "hebrewBody": "<b>וְהִתִּירוּהוּ לָבֹא בַקָּהָל.</b> דְּכֵיוָן דְּמִשִּׁבְעִים הָאֻמּוֹת אֵין אָסוּר לָבֹא בַּקָּהָל אֶלָּא עַמּוֹנִי וּמוֹאָבִי עַד עוֹלָם, וּמִצְרִי וַאֲדוֹמִי דּוֹר רִאשׁוֹן וְשֵׁנִי, הַשְׁתָּא שֶׁאֵין אֵלּוּ הָאֻמּוֹת יְדוּעִים, שֶׁכְּבָר נִתְבַּלְבְּלוּ וְנִתְעָרְבוּ בֵּין שְׁאָר הָאֻמּוֹת, אָמְרִינַן כָּל דְּפָרֵישׁ מֵרֻבָּא פָּרֵישׁ, וְכָל הַמִּתְגַּיֵּר מֻתָּר לָבֹא בַּקָּהָל מִיָּד:",
     "englishDH": "והתירו לבוא בקהל",
     "englishBody": "for since that [members] from the seventy nations [of the known world] it is not forbidden for them to join/enter into the [Israelite] community other than the Ammonite and Moabite for all time, and an Egyptian and an Edomite for the first and second generations [it is forbidden for them to enter the Israelite community] (see Deuteronomy 23:8-9), here where these nations are not known for they (i.e., Ammonites and Moabites) have already been mixed up and combined among the rest of the other nations, we state: “he who separates [himself] - separates from a majority,” and all who convert are permitted to enter the [Israelite] community."
   },
@@ -1062,7 +1062,7 @@
     "chunkIndex": 1,
     "status": "succeeded",
     "hebrewDH": "אוֹמְרִים צְדוֹקִין",
-    "hebrewBody": "<b>אוֹמְרִים צְדוֹקִין.</b> הַמַּכְחִישִׁין תּוֹרָה שֶׁבְּעַל פֶּה נִקְרָאִים צְדוֹקִים, עַל שֵׁם צָדוֹק וּבַיְתּוֹס תַּלְמִידָיו שֶׁל אַנְטִיגְנוֹס אִישׁ סוֹכוֹ שֶׁהִתְחִילוּ בְּקַלְקָלָה זוֹ תְּחִלָּה. לְפִי שֶׁשָּׁמְעוּ מֵאַנְטִיגְנוֹס רַבָּן אַל תִּהְיוּ כָּעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס. אָמְרוּ, אֶפְשָׁר פּוֹעֵל טוֹרֵחַ וְעוֹשֶׂה מְלָאכָה כָּל הַיּוֹם כֻּלּוֹ וְלָעֶרֶב אֵינוֹ מְקַבֵּל שָׂכָר, וּפָרְשׁוּ מִדִּבְרֵי חֲכָמִים, וְנִתְחַבְּרוּ עִמָּהֶם כִּתּוֹת מִיִּשְׂרָאֵל, וְעַד הַיּוֹם הַזֶּה נִשְׁאֲרוּ מֵהֶם פְּלִיטִים בְּמִצְרַיִם בְּדַמֶּשֶׂק וּבְקוֹסְטַאנְטִינָ\"א, וְהֵם לְשִׂכִּים בְּעֵינֵינוּ וְלִצְנִי��ִים בְּצִדֵּנוּ, וְאָנוּ קוֹרִים לָהֶם קָרָאִים, לְפִי שֶׁאֵין לָהֶם אֶלָּא הַמִּקְרָא בִּלְבַד:",
+    "hebrewBody": "<b>אוֹמְרִים צְדוֹקִין.</b> הַמַּכְחִישִׁין תּוֹרָה שֶׁבְּעַל פֶּה נִקְרָאִים צְדוֹקִים, עַל שֵׁם צָדוֹק וּבַיְתּוֹס תַּלְמִידָיו שֶׁל אַנְטִיגְנוֹס אִישׁ סוֹכוֹ שֶׁהִתְחִילוּ בְּקַלְקָלָה זוֹ תְּחִלָּה. לְפִי שֶׁשָּׁמְעוּ מֵאַנְטִיגְנוֹס רַבָּן אַל תִּהְיוּ כָּעֲבָדִים הַמְשַׁמְּשִׁין אֶת הָרַב עַל מְנָת לְקַבֵּל פְּרָס. אָמְרוּ, אֶפְשָׁר פּוֹעֵל טוֹרֵחַ וְעוֹשֶׂה מְלָאכָה כָּל הַיּוֹם כֻּלּוֹ וְלָעֶרֶב אֵינוֹ מְקַבֵּל שָׂכָר, וּפָרְשׁוּ מִדִּבְרֵי חֲכָמִים, וְנִתְחַבְּרוּ עִמָּהֶם כִּתּוֹת מִיִּשְׂרָאֵל, וְעַד הַיּוֹם הַזֶּה נִשְׁאֲרוּ מֵהֶם פְּלִיטִים בְּמִצְרַיִם בְּדַמֶּשֶׂק וּבְקוֹסְטַאנְטִינָ\"א, וְהֵם לְשִׂכִּים בְּעֵינֵינוּ וְלִצְנִינִים בְּצִדֵּנוּ, וְאָנוּ קוֹרִים לָהֶם קָרָאִים, לְפִי שֶׁאֵין לָהֶם אֶלָּא הַמִּקְרָא בִּלְבַד:",
     "englishDH": "אומרין צדוקין",
     "englishBody": "those who contradict the Oral Torah are called Sadducees, on account of Tzadok and Baitus, students of Antigonos the man of Sokho (see Tractate Avot, Chapter 1, Mishnah 3 and Avot D’Rabbi Nathan, Chapter 5) that they began this disgrace/corruption initially. Because they heard from Antigonos the man of Sokho their Rabbi/Teacher, “Do not be like servants who serve the master in order to receive a reward.” They said, is it possible for a worker who goes to the trouble and engages in work all day long and in the evening, he doesn’t receive a reward? And they interpreted from the words of the Sages, and many sects from Israel joined with them, and until this day, there remains remnants of them in Egypt, in Damascus and in Constantine, and they are like sore in our eyes and a thorn in our sides, and we call them Karaites, because they don’t have anything other than the Bible alone."
   },
@@ -1205,7 +1205,7 @@
     "chunkIndex": 5,
     "status": "succeeded",
     "hebrewDH": "מַה הוּא אוֹמֵר ה'‏ הַצַּדִּיק",
-    "hebrewBody": "<b>מַה הוּא אוֹמֵר ה'‏ הַצַּדִּיק.</b> כְּדֵי שֶׁלֹּא לְהַשְׁלִים הַמַּסֶּכְתָּא בְּמִי ה'‏ אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ, מִשּׁוּם אַל תַּעֲמֹד בְּדָבָר רַע<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i>, הִשְׁלִים בַּה'‏ הַצַּדִּ��ק:",
+    "hebrewBody": "<b>מַה הוּא אוֹמֵר ה'‏ הַצַּדִּיק.</b> כְּדֵי שֶׁלֹּא לְהַשְׁלִים הַמַּסֶּכְתָּא בְּמִי ה'‏ אֲשֶׁר אֶשְׁמַע בְּקֹלוֹ, מִשּׁוּם אַל תַּעֲמֹד בְּדָבָר רַע<i data-commentator=\"IkkarTosfotYomTov\" data-label=\"טו\"></i>, הִשְׁלִים בַּה'‏ הַצַּדִּיק:",
     "englishDH": "מה הוא אומר ה' הצדיק",
     "englishBody": "in order not to complete the Tractate with [the words], “Who is the LORD that I should heed him,” because you do not remain/endure with a negative matter, it (i.e., the Tractate] concludes with (Exodus 9:27): “The LORD is in the right [and I am my people are in the wrong].”"
   }
