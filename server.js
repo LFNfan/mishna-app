@@ -7,6 +7,7 @@ const path = require('path');
 const SHAS_STRUCTURE = require('./shas_structure');
 
 const app = express();
+app.set('trust proxy', 1);
 const PORT = process.env.PORT || 3001;
 
 // Process Safety Listeners to prevent silent exits
